@@ -1,28 +1,35 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-11-27
-
-The market is currently exhibiting **bearish sentiment**, with the majority of the watchlist failing to hold their opening ranges. No stocks met the criteria for a "Buy" signal today, as the momentum remains weak across the board.
-
-#### 🎯 Top Entry Candidates (Watchlist)
-*   **RELIANCE.NS:** The only stock currently trading above its average price. It is hovering near its opening low; watch for a reversal and a breakout above the **₹1,397.90** opening high.
-*   **POWERGRID.NS:** Currently consolidating tightly within its opening range (₹266.00–₹268.60). A clean break above ₹268.60 with a volume spike is the trigger to watch.
-
-#### ⚠️ Critical Warnings & Risk Management
-*   **No Active Positions:** The strategy correctly stayed sidelined today due to lack of bullish confirmation. **Do not force trades** in a weak market.
-*   **Bearish Bias:** Several stocks (ADANIENT, BAJFINANCE, TMPV) showed significant volume on the downside, indicating selling pressure. Avoid "bottom fishing" these stocks.
-*   **Strict Discipline:** 
-    *   **Max Risk:** Never exceed a ₹100 loss per trade.
-    *   **No Overnight:** All positions must be closed by 15:10 IST.
-    *   **Volume Rule:** Only enter if the breakout is accompanied by a volume surge of **≥1.8×** the average.
-
-**Bottom Line:** The market is in a "wait-and-see" mode. Focus exclusively on **RELIANCE** and **POWERGRID** for potential breakouts, but only if they clear their opening highs with strong volume.
+### **Market Overview: Bullish Momentum Lacking "Oomph"**
+The market is showing a clear upward bias, with several heavyweights breaking above their 15-minute opening ranges. However, the **conviction is low**—none of the stocks have met the required 1.8× volume surge needed to trigger a high-probability "Buy" signal. We are in a "wait-and-see" mode.
 
 ---
 
-# 📈 Intraday Report — 2026-11-27
+### **⭐ Top Watchlist Candidates**
+While no trades are active yet, these two are the closest to a valid entry:
 
-> Auto-generated at **23:23 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+*   **SBIN.NS (State Bank of India):** 
+    *   **Status:** Strongest momentum (91/100). 
+    *   **Gap:** Needs a significant volume spike; currently at 1.1× (Target: 1.8×).
+*   **BAJFINANCE.NS:** 
+    *   **Status:** Highest "Action Score" (25.5) and trading well above its opening high.
+    *   **Gap:** Volume is lagging at 1.1×.
+
+---
+
+### **⚠️ Critical Warnings & Action Plan**
+*   **The "Volume Trap":** Do not be fooled by the price breaking out. Without the **1.8× volume surge**, these moves are prone to "fake-outs" (where the price reverses quickly). 
+*   **Capital Protection:** With a small ₹5,000 bankroll, your max loss is capped at **₹100 per trade**. If a stop-loss hits, exit immediately—no exceptions.
+*   **Hard Deadline:** All positions **must be closed by 15:10 IST**. Do not carry any trades overnight, regardless of profit or loss.
+*   **Focus:** Limit yourself to a maximum of **2 active trades** to ensure you can manage the volatility effectively.
+
+**Current Stance:** 🛑 **Neutral / Monitoring.** Wait for the volume to confirm the price move before committing capital.
+
+---
+
+# 📈 Intraday Report — 2026-11-30
+
+> Auto-generated at **20:16 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -39,18 +46,18 @@ The market is currently exhibiting **bearish sentiment**, with the majority of t
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **POWERGRID.NS** | ₹268.20 | ▶ Inside Range ▶ | 2.3/100 | 43 | ❌ No | — | — |
-| **RELIANCE.NS** | ₹1,382.60 | ▶ Inside Range ▶ | 1.5/100 | 51 | ✅ Yes | — | — |
-| **TCS.NS** | ₹2,572.50 | ▶ Inside Range ▶ | -8.2/100 | 27 | ❌ No | — | — |
-| **WIPRO.NS** | ₹192.10 | ▶ Inside Range ▶ | -9.7/100 | 25 | ❌ No | — | — |
-| **ADANIENT.NS** | ₹2,640.40 | 🔽 Broken Down 🔽 | -10.4/100 | 61 | ❌ No | 1.9× | — |
-| **BAJFINANCE.NS** | ₹1,080.00 | 🔽 Broken Down 🔽 | -12.2/100 | 40 | ❌ No | 2.3× | — |
-| **HDFCBANK.NS** | ₹857.25 | ▶ Inside Range ▶ | -13.7/100 | 23 | ❌ No | — | — |
-| **TMPV.NS** | ₹258.00 | 🔽 Broken Down 🔽 | -13.8/100 | 15 | ❌ No | 7.2× | — |
-| **ICICIBANK.NS** | ₹1,593.40 | 🔽 Broken Down 🔽 | -17.0/100 | 53 | ❌ No | 0.8× | — |
-| **INFY.NS** | ₹1,151.30 | 🔽 Broken Down 🔽 | -22.8/100 | 10 | ❌ No | 1.2× | — |
-| **SBIN.NS** | ₹1,123.90 | 🔽 Broken Down 🔽 | -22.8/100 | 29 | ❌ No | 1.1× | — |
-| **AXISBANK.NS** | ₹1,380.10 | 🔽 Broken Down 🔽 | -26.8/100 | 34 | ❌ No | 0.5× | — |
+| **BAJFINANCE.NS** | ₹1,097.45 | 🔼 Broken Out 🔼 | 25.5/100 | 68 | ✅ Yes | 1.1× | — |
+| **HDFCBANK.NS** | ₹874.30 | 🔼 Broken Out 🔼 | 18.8/100 | 66 | ✅ Yes | 0.7× | — |
+| **SBIN.NS** | ₹1,164.50 | 🔼 Broken Out 🔼 | 18.2/100 | 91 | ✅ Yes | 1.1× | — |
+| **TCS.NS** | ₹2,600.20 | 🔼 Broken Out 🔼 | 17.8/100 | 56 | ✅ Yes | 0.9× | — |
+| **ICICIBANK.NS** | ₹1,685.10 | 🔼 Broken Out 🔼 | 17.1/100 | 88 | ✅ Yes | 0.8× | — |
+| **POWERGRID.NS** | ₹279.75 | 🔼 Broken Out 🔼 | 16.5/100 | 93 | ✅ Yes | 0.5× | — |
+| **INFY.NS** | ₹1,184.40 | 🔼 Broken Out 🔼 | 14.7/100 | 47 | ✅ Yes | 0.8× | — |
+| **TMPV.NS** | ₹260.85 | ▶ Inside Range ▶ | 0.4/100 | 30 | ❌ No | — | — |
+| **WIPRO.NS** | ₹193.56 | ▶ Inside Range ▶ | -0.4/100 | 36 | ❌ No | — | — |
+| **RELIANCE.NS** | ₹1,383.40 | ▶ Inside Range ▶ | -2.2/100 | 41 | ❌ No | — | — |
+| **AXISBANK.NS** | ₹1,391.00 | ▶ Inside Range ▶ | -10.0/100 | 25 | ❌ No | — | — |
+| **ADANIENT.NS** | ₹2,639.10 | 🔽 Broken Down 🔽 | -26.8/100 | 20 | ❌ No | 0.7× | — |
 
 ---
 
@@ -64,11 +71,12 @@ The market is currently exhibiting **bearish sentiment**, with the majority of t
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| POWERGRID.NS | ₹268.20 | ₹268.60 | ₹266.00 | 42.7 | 🔴 No |
-| RELIANCE.NS | ₹1,382.60 | ₹1397.90 | ₹1382.80 | 51.1 | 🟢 Yes |
-| TCS.NS | ₹2,572.50 | ₹2628.10 | ₹2564.80 | 27.0 | 🔴 No |
-| WIPRO.NS | ₹192.10 | ₹196.65 | ₹192.22 | 25.5 | 🔴 No |
-| HDFCBANK.NS | ₹857.25 | ₹864.45 | ₹858.00 | 22.7 | 🔴 No |
+| BAJFINANCE.NS | ₹1,097.45 | ₹1091.95 | ₹1084.45 | 68.0 | 🟢 Yes |
+| HDFCBANK.NS | ₹874.30 | ₹870.00 | ₹863.20 | 65.9 | 🟢 Yes |
+| SBIN.NS | ₹1,164.50 | ₹1131.95 | ₹1125.80 | 90.6 | 🟢 Yes |
+| TCS.NS | ₹2,600.20 | ₹2580.20 | ₹2541.30 | 56.0 | 🟢 Yes |
+| ICICIBANK.NS | ₹1,685.10 | ₹1627.90 | ₹1611.30 | 88.0 | 🟢 Yes |
+| POWERGRID.NS | ₹279.75 | ₹269.70 | ₹268.50 | 92.6 | 🟢 Yes |
 
 ---
 
