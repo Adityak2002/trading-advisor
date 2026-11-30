@@ -1,51 +1,42 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Trading Summary: 2026-11-28
+### 📊 **Trading Summary: November 30, 2026**
 
-The market is currently in a **"Wait and Watch"** phase. While global cues are bullish, your momentum-pullback strategy requires stocks to cool down from their current overbought levels before deploying capital.
+#### **🌍 Market Context**
+*   **Signal:** 🟡 **Mildly Bullish.** While the Nifty 50 saw a strong +2.12% surge, the India VIX (volatility index) remains at 16.2. This suggests the market is optimistic but nervous.
+*   **Global Cues:** Positive. US markets (S&P 500/NASDAQ) are green, and Crude Oil is rising (+1.91%), which provides a supportive backdrop for Indian equities.
 
-#### **Market Context**
-*   **Sentiment:** Bullish (Nifty +0.25%, strong overnight US market performance).
-*   **Volatility:** India VIX at 16.8 (Moderate); suggests cautious position sizing (70% of capital).
-*   **Currency:** USD/INR is rising (+0.81%), which typically favors international-linked assets.
-
-#### **Top Entry Candidates**
-*   **Primary Watch:** **BAJFINANCE.NS** is your closest candidate. It is currently the highest-ranked stock, but it is still too "hot" (RSI 65). 
-*   **Strategy Note:** You are waiting for an RSI dip into the **42–55 range** and a price correction closer to the **21-day EMA**. Do not force entries while these stocks are extended.
-
-#### **Critical Warnings & Status**
-*   **Capital Status:** 100% Cash (₹10,000). No active positions.
-*   **Overbought Alert:** Most of your watchlist (ICICIBANK, RELIANCE, HDFCBANK) is currently overextended with RSI levels between 73–79. Buying now would violate your "Momentum Pullback" discipline.
-*   **Performance Check:** Your previous trade resulted in a loss (-7.14%). Ensure your stop-loss discipline remains strict as you look for the next entry.
-
-**Action Plan:** Stay patient. The current market is trending upward, but your strategy specifically requires a **pullback** to enter safely. Keep monitoring the watchlist for the RSI to drop below 55.
+#### **🎯 Top Entry Candidate**
+*   **BAJFINANCE (Bajaj Finance)**
+    *   **Action:** **BUY 4 shares** at or near **₹1,097.45**.
+    *   **Target:** **₹1,207.19** (+1
 
 ---
 
-# 📈 Stock Delivery Report — 2026-11-28
-> *Auto-generated at 00:48 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+# 📈 Stock Delivery Report — 2026-11-30
+> *Auto-generated at 20:14 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
 ## 🌍 Market Context
 
-**Overall Signal:** 🟢 Bullish — Good day for entries
+**Overall Signal:** 🟡 Mildly Bullish — Proceed with caution
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,884.50 | 📈 +0.25% |
-| India VIX | 16.84 | 📉 -4.70% |
-| S&P 500 (overnight) | 7,297.49 | 📈 +1.60% |
-| NASDAQ | 24,129.50 | 📈 +2.31% |
-| WTI Crude Oil | $83.06 | 📉 -0.74% |
-| USD / INR | 92.9800 | 📈 +0.81% |
+| Nifty 50 | 26,150.55 | 📈 +2.12% |
+| India VIX | 16.16 | 📉 -2.39% |
+| S&P 500 (overnight) | 7,330.24 | 📈 +0.45% |
+| NASDAQ | 24,303.52 | 📈 +0.72% |
+| WTI Crude Oil | $84.67 | 📈 +1.91% |
+| USD / INR | 92.3200 | 📉 -0.14% |
 
 **Key Factors:**
-- VIX 16.8 — Moderate 🟡 (70% sizing)
-- S&P 500 +1.60% — Positive overnight cues 📈
-- NASDAQ +2.31% — Tech bullish (N100/MAFANG +ve)
-- WTI Crude $83.06 (-0.74%) — Neutral for OILIETF
-- USD/INR 92.98 (+0.805%) — Dollar rising → intl ETFs gain in INR terms 📈
+- VIX 16.2 — Moderate 🟡 (70% sizing)
+- S&P 500 +0.45% — Neutral
+- Nifty +2.12% — Domestic market bullish
+- WTI Crude $84.67 (+1.91%) — Bullish for OILIETF 📈
+- USD/INR 92.32 (-0.141%) — USD stable
 
 ---
 ## 💼 Portfolio Status — Stock Delivery
@@ -67,23 +58,43 @@ The market is currently in a **"Wait and Watch"** phase. While global cues are b
 ---
 ## 🎯 Entry Candidates
 
-*No entry candidates right now. All conditions not met or max positions reached.*
+### 📁 Category A: Long-Term Hold
+Premium, highly stable blue-chip companies suitable for longer holding periods.
 
-**🔍 Monitor These (Getting Closer):**
+*No long-term candidates currently meeting entry conditions.*
 
-#### 📁 Long-Term Hold Watchlist
-| Ticker | Score | Blocking Reason |
-|--------|-------|-----------------|
-| ICICIBANK.NS | 23.8 | RSI=73 (need 42–55) · Price +4.4% from EMA21 (need ±4%) · Score=24 (need ≥50) |
-| RELIANCE.NS | 23.8 | RSI=79 (need 42–55) · Price +5.5% from EMA21 (need ±4%) · Score=24 (need ≥50) |
-| HDFCBANK.NS | 14.2 | RSI=79 (need 42–55) · Price +8.8% from EMA21 (need ±4%) · Score=14 (need ≥50) |
+### 📁 Category B: Short-Term Fundamentally Strong
+High-growth quality stocks entering a strong pullback/momentum setup.
 
-#### 📁 Short-Term Fundamentally Strong Watchlist
-| Ticker | Score | Blocking Reason |
-|--------|-------|-----------------|
-| BAJFINANCE.NS | 35.8 | RSI=65 (need 42–55) · Score=36 (need ≥50) |
-| PIDILITIND.NS | 29.8 | RSI=64 (need 42–55) · Score=30 (need ≥50) |
-| HAVELLS.NS | 29.8 | RSI=69 (need 42–55) · Score=30 (need ≥50) |
+#### #1 — BAJFINANCE.NS
+**Action Rating:** Strong (Score: 69.2/100)
+
+> ⚠️ Position size reduced to **70%** due to elevated market volatility (VIX)
+
+| Action Details | Value | Notes |
+|---|---|---|
+| 🟢 **Buy Price** | **₹1,097.45** | Buy at market or limit |
+| **Shares to Buy** | **4** | Sized to limit your risk |
+| **Investment Amount** | **₹4,389.80** | Total capital to deploy |
+| 🎯 **Target Price (+10%)** | **₹1,207.19** | Target exit for profit |
+| 🛑 **Stop-Loss** | **₹1,021.18** | Hard exit to cut losses |
+| Max Risk | ₹305.07 | Only 6.95% of investment at risk |
+| Holding Time | ~20 trading days (~4 weeks) | Expected duration |
+
+**Simple Buying Checklist:**
+- ✅ Stock is not too expensive / overbought *(Momentum RSI: 51.7)*
+- ✅ Medium-term trend is upward *(EMA21: ₹1,069.53 > EMA50: ₹1,038.21)*
+- ✅ Price is in a good buying zone (near 21-day average) *(distance: +2.61%)*
+- ✅ No panic selling / volume is stable *(Volume multiplier: -0.09)*
+- ✅ Overall setup is strong *(Score: 69.2/100)*
+- ✅ Overall market trend is stable (Nifty above 20-day average)
+- ✅ Sector is performing well compared to Nifty
+
+> **Action on Groww:**
+> 1. Search `BAJFINANCE` ➔ Buy **4 shares** at market
+> 2. Immediately place GTT sell order at **₹1,207.19** (Target)
+> 3. Place GTT Stop-Loss sell order at **₹1,021.18**
+> 4. Run `python scripts/update_position.py --mode stock` to log this trade
 
 ---
 ## 📰 News & Sentiment
@@ -95,17 +106,17 @@ The market is currently in a **"Wait and Watch"** phase. While global cues are b
 
 | # | Ticker | Score | RSI | EMA Align | Near EMA21 | Vol-Z | Action |
 |---|--------|-------|-----|-----------|------------|-------|--------|
-| 1 | BAJFINANCE.NS | 35.8 | 65 | 🟢 | ✅ | -0.4 | 👀 Watch |
-| 2 | PIDILITIND.NS | 29.8 | 64 | 🟢 | ✅ | -1.0 | ⏸ Skip |
-| 3 | HAVELLS.NS | 29.8 | 69 | 🟢 | ✅ | -1.1 | ⏸ Skip |
-| 4 | ICICIBANK.NS | 23.8 | 73 | 🟢 | — | -0.2 | ⏸ Skip |
-| 5 | RELIANCE.NS | 23.8 | 79 | 🟢 | — | -0.1 | ⏸ Skip |
-| 6 | CDSL.NS | 23.8 | 71 | 🟢 | — | 0.1 | ⏸ Skip |
-| 7 | TITAN.NS | 16.2 | 44 | 🟢 | — | -0.3 | ⏸ Skip |
-| 8 | HDFCBANK.NS | 14.2 | 79 | 🟢 | — | 1.4 | ⏸ Skip |
-| 9 | ANGELONE.NS | 11.2 | 74 | 🟢 | — | -0.1 | ⏸ Skip |
-| 10 | POLYCAB.NS | -60.8 | 33 | 🔴 | — | 0.7 | ⏸ Skip |
-| 11 | KEI.NS | -74.2 | 32 | 🔴 | — | 1.6 | ⏸ Skip |
+| 1 | BAJFINANCE.NS | 69.2 | 52 | 🟢 | ✅ | -0.1 | 🎯 ENTRY |
+| 2 | PIDILITIND.NS | 64.2 | 49 | 🟢 | ✅ | 3.1 | 👀 Watch |
+| 3 | TITAN.NS | 59.2 | 33 | 🟢 | ✅ | 0.3 | 👀 Watch |
+| 4 | RELIANCE.NS | 22.8 | 71 | 🟢 | ✅ | -0.4 | ⏸ Skip |
+| 5 | ICICIBANK.NS | 22.2 | 66 | 🟢 | — | 0.3 | ⏸ Skip |
+| 6 | ANGELONE.NS | 13.2 | 76 | 🟢 | — | 0.8 | ⏸ Skip |
+| 7 | CDSL.NS | 12.2 | 74 | 🟢 | — | 1.7 | ⏸ Skip |
+| 8 | HDFCBANK.NS | 10.2 | 73 | 🟢 | — | -0.1 | ⏸ Skip |
+| 9 | HAVELLS.NS | -5.8 | 47 | 🟢 | — | 3.2 | ⏸ Skip |
+| 10 | POLYCAB.NS | -44.8 | 43 | 🔴 | — | -0.6 | ⏸ Skip |
+| 11 | KEI.NS | -56.8 | 39 | 🔴 | — | -0.1 | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — Stock Delivery (Closed Trades)
@@ -122,6 +133,6 @@ The market is currently in a **"Wait and Watch"** phase. While global cues are b
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-11-28 00:48 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-11-30 20:14 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
