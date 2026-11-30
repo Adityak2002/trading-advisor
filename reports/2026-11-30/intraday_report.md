@@ -2,35 +2,33 @@
 
 ### 📊 Market Summary: 2026-11-30
 
-The market is currently in a **"Wait and See"** phase. While several stocks have technically broken above their opening range, the strategy’s strict volume filter (requiring a 1.8× surge) has prevented any entries. The market is showing moderate momentum but lacks the aggressive institutional buying volume required to trigger a high-probability trade.
+The market is currently in a **"Wait and See"** phase. While several stocks have technically breached their opening price range, the **lack of volume confirmation** (none of the stocks met the required 1.8× volume surge) means the breakout lacks conviction.
 
 ---
 
 ### 🚀 Top Entry Candidates
-*These stocks have cleared their opening highs and are showing strong momentum. Monitor these for a sudden volume spike to trigger an entry:*
+*No trades are currently active.* The following stocks are showing the strongest momentum and are closest to meeting your criteria if volume spikes:
 
-*   **SBIN.NS (Momentum: 90.6):** Strongest momentum in the watchlist; currently trading well above its opening high.
-*   **POWERGRID.NS (Momentum: 92.6):** High momentum, though volume remains thin.
-*   **ICICIBANK.NS (Momentum: 88.0):** Solid breakout candidate with consistent price action.
-*   **BAJFINANCE.NS (Momentum: 68.0):** Stable breakout, currently the most balanced candidate.
+*   **SBIN.NS (Momentum: 91):** Strongest trend strength; keep a close eye for a volume surge.
+*   **POWERGRID.NS (Momentum: 93):** Highest momentum score, though currently lacking the necessary volume to trigger an entry.
+*   **ICICIBANK.NS (Momentum: 88):** Solid secondary candidate if the banking sector gains traction.
 
 ---
 
 ### ⚠️ Critical Warnings & Rules
-*   **No Trades Triggered:** Do not force entries. The 1.8× volume surge is a mandatory filter to avoid "fake-out" breakouts.
-*   **Risk Management:** If you do enter, your **maximum loss per trade is ₹100**. Do not exceed this.
-*   **The "No-Go" Zone:** Avoid **ADANIENT.NS**; it has broken below its opening range and is showing negative momentum.
-*   **Hard Exit:** Regardless of performance, all positions **must be closed by 15:10 IST**. No exceptions.
+*   **Volume is King:** Do not enter any trade unless the volume is **≥1.8× the average**. Current breakouts are "false" or "weak" without this confirmation.
+*   **Strict Risk Cap:** You are limited to **₹100 max loss per trade**. If a trade hits your -0.4% stop loss, exit immediately—do not hold and hope for a reversal.
+*   **Position Limit:** Do not exceed **2 active trades** simultaneously.
+*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
+*   **Avoid:** Do not trade stocks currently "Inside Range" (e.g., Reliance, Wipro) or those breaking down (e.g., Adani Enterprises).
 
----
-
-**Action Plan:** Keep the watchlist open. If volume surges on the top candidates (SBIN or ICICIBANK), look for a clean break of the current price level to initiate a position. If volume stays flat, stay on the sidelines.
+**Action Plan:** Stay patient. Wait for a clear volume spike on the top momentum candidates before deploying capital.
 
 ---
 
 # 📈 Intraday Report — 2026-11-30
 
-> Auto-generated at **21:59 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **23:29 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
