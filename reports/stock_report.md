@@ -1,42 +1,55 @@
 # 🤖 Gemini AI Insights
 
-### 📊 **Trading Summary: November 30, 2026**
+### 📊 Trading Summary: 2026-11-30
 
-#### **🌍 Market Context**
-*   **Signal:** 🟡 **Mildly Bullish.** While the Nifty 50 saw a strong +2.12% surge, the India VIX (volatility index) remains at 16.2. This suggests the market is optimistic but nervous.
-*   **Global Cues:** Positive. US markets (S&P 500/NASDAQ) are green, and Crude Oil is rising (+1.91%), which provides a supportive backdrop for Indian equities.
+The market is showing strong bullish momentum, providing a favorable environment for new entries. With Nifty up over 2% and positive global cues, the system is signaling a "Green" light for deployment.
 
-#### **🎯 Top Entry Candidate**
-*   **BAJFINANCE (Bajaj Finance)**
-    *   **Action:** **BUY 4 shares** at or near **₹1,097.45**.
-    *   **Target:** **₹1,207.19** (+1
+#### **Market Context**
+*   **Bullish Sentiment:** Nifty (+2.12%) and NASDAQ (+1.18%) indicate strong market breadth.
+*   **Volatility:** India VIX at 16.2 is moderate; the system has automatically adjusted position sizing to 70% to manage risk.
+*   **Currency:** USD/INR is stable, reducing immediate macro-economic pressure on imports.
+
+#### **Top Entry Candidate**
+*   **BAJFINANCE.NS:** The primary focus for this session.
+    *   **Action:** Buy 4 shares at ~₹1,097.
+    *   **Strategy:** Momentum pullback; the stock is currently trading near its 21-day moving average, suggesting a healthy entry point.
+    *   **Risk Management:** Target set at **₹1,207** (+10%) and Stop-Loss at **₹1,021** (-6.95%).
+
+#### **Critical Warnings & Notes**
+*   **Capital Allocation:** You have ₹10,000 idle; only ₹4,390 is recommended for this trade to maintain a conservative risk profile.
+*   **Execution:** Ensure you set **GTT (Good Till Triggered) orders** on Groww immediately after buying to automate your exit and protect your capital.
+*   **Performance Check:** The strategy is currently recovering from a previous loss (-2.43% on total corpus). Discipline with the stop-loss is essential to prevent further drawdown.
+*   **Watchlist:** Keep an eye on **PIDILITIND** and **TITAN**; they are currently in the "Watch" zone and may trigger if momentum continues.
+
+***Disclaimer:** This is an automated analysis. Always verify prices on your trading platform before executing.*
 
 ---
 
 # 📈 Stock Delivery Report — 2026-11-30
-> *Auto-generated at 20:14 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 23:09 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
 ## 🌍 Market Context
 
-**Overall Signal:** 🟡 Mildly Bullish — Proceed with caution
+**Overall Signal:** 🟢 Bullish — Good day for entries
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
 | Nifty 50 | 26,150.55 | 📈 +2.12% |
 | India VIX | 16.16 | 📉 -2.39% |
-| S&P 500 (overnight) | 7,330.24 | 📈 +0.45% |
-| NASDAQ | 24,303.52 | 📈 +0.72% |
-| WTI Crude Oil | $84.67 | 📈 +1.91% |
-| USD / INR | 92.3200 | 📉 -0.14% |
+| S&P 500 (overnight) | 7,339.52 | 📈 +0.58% |
+| NASDAQ | 24,413.83 | 📈 +1.18% |
+| WTI Crude Oil | $83.65 | 📈 +0.69% |
+| USD / INR | 92.2900 | 📉 -0.17% |
 
 **Key Factors:**
 - VIX 16.2 — Moderate 🟡 (70% sizing)
-- S&P 500 +0.45% — Neutral
+- S&P 500 +0.58% — Positive overnight cues 📈
+- NASDAQ +1.18% — Tech bullish (N100/MAFANG +ve)
 - Nifty +2.12% — Domestic market bullish
-- WTI Crude $84.67 (+1.91%) — Bullish for OILIETF 📈
-- USD/INR 92.32 (-0.141%) — USD stable
+- WTI Crude $83.65 (+0.69%) — Neutral for OILIETF
+- USD/INR 92.29 (-0.173%) — USD stable
 
 ---
 ## 💼 Portfolio Status — Stock Delivery
@@ -67,7 +80,7 @@ Premium, highly stable blue-chip companies suitable for longer holding periods.
 High-growth quality stocks entering a strong pullback/momentum setup.
 
 #### #1 — BAJFINANCE.NS
-**Action Rating:** Strong (Score: 69.2/100)
+**Action Rating:** Strong (Score: 71.0/100)
 
 > ⚠️ Position size reduced to **70%** due to elevated market volatility (VIX)
 
@@ -86,7 +99,7 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 - ✅ Medium-term trend is upward *(EMA21: ₹1,069.53 > EMA50: ₹1,038.21)*
 - ✅ Price is in a good buying zone (near 21-day average) *(distance: +2.61%)*
 - ✅ No panic selling / volume is stable *(Volume multiplier: -0.09)*
-- ✅ Overall setup is strong *(Score: 69.2/100)*
+- ✅ Overall setup is strong *(Score: 71.0/100)*
 - ✅ Overall market trend is stable (Nifty above 20-day average)
 - ✅ Sector is performing well compared to Nifty
 
@@ -106,17 +119,17 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 
 | # | Ticker | Score | RSI | EMA Align | Near EMA21 | Vol-Z | Action |
 |---|--------|-------|-----|-----------|------------|-------|--------|
-| 1 | BAJFINANCE.NS | 69.2 | 52 | 🟢 | ✅ | -0.1 | 🎯 ENTRY |
-| 2 | PIDILITIND.NS | 64.2 | 49 | 🟢 | ✅ | 3.1 | 👀 Watch |
-| 3 | TITAN.NS | 59.2 | 33 | 🟢 | ✅ | 0.3 | 👀 Watch |
-| 4 | RELIANCE.NS | 22.8 | 71 | 🟢 | ✅ | -0.4 | ⏸ Skip |
-| 5 | ICICIBANK.NS | 22.2 | 66 | 🟢 | — | 0.3 | ⏸ Skip |
-| 6 | ANGELONE.NS | 13.2 | 76 | 🟢 | — | 0.8 | ⏸ Skip |
-| 7 | CDSL.NS | 12.2 | 74 | 🟢 | — | 1.7 | ⏸ Skip |
-| 8 | HDFCBANK.NS | 10.2 | 73 | 🟢 | — | -0.1 | ⏸ Skip |
-| 9 | HAVELLS.NS | -5.8 | 47 | 🟢 | — | 3.2 | ⏸ Skip |
-| 10 | POLYCAB.NS | -44.8 | 43 | 🔴 | — | -0.6 | ⏸ Skip |
-| 11 | KEI.NS | -56.8 | 39 | 🔴 | — | -0.1 | ⏸ Skip |
+| 1 | BAJFINANCE.NS | 71.0 | 52 | 🟢 | ✅ | -0.1 | 🎯 ENTRY |
+| 2 | PIDILITIND.NS | 66.0 | 49 | 🟢 | ✅ | 3.1 | 👀 Watch |
+| 3 | TITAN.NS | 61.0 | 33 | 🟢 | ✅ | 0.3 | 👀 Watch |
+| 4 | RELIANCE.NS | 24.5 | 71 | 🟢 | ✅ | -0.4 | ⏸ Skip |
+| 5 | ICICIBANK.NS | 24.0 | 66 | 🟢 | — | 0.3 | ⏸ Skip |
+| 6 | ANGELONE.NS | 15.0 | 76 | 🟢 | — | 0.8 | ⏸ Skip |
+| 7 | CDSL.NS | 14.0 | 74 | 🟢 | — | 1.7 | ⏸ Skip |
+| 8 | HDFCBANK.NS | 12.0 | 73 | 🟢 | — | -0.1 | ⏸ Skip |
+| 9 | HAVELLS.NS | -4.0 | 47 | 🟢 | — | 3.2 | ⏸ Skip |
+| 10 | POLYCAB.NS | -43.0 | 43 | 🔴 | — | -0.6 | ⏸ Skip |
+| 11 | KEI.NS | -55.0 | 39 | 🔴 | — | -0.1 | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — Stock Delivery (Closed Trades)
@@ -133,6 +146,6 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-11-30 20:14 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-11-30 23:09 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
