@@ -1,32 +1,34 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary & Action Plan (2026-12-02)
+### 📊 Market Snapshot: 2026-12-02
 
-The market is currently in a **"Wait and See"** phase. While global cues (US markets) are positive, domestic sentiment (Nifty) is dragging, leading to a cautious outlook.
+The market is currently in a **"Wait and See"** phase. While global cues (US markets) are positive, the domestic Nifty is showing weakness, necessitating a cautious, risk-managed approach.
 
-#### **Market Context**
+#### 🌍 Market Context
 *   **Sentiment:** Mildly Bullish (Proceed with caution).
-*   **Volatility:** India VIX is at 16.0; keep position sizes reduced to **70%** to manage risk.
-*   **Key Driver:** Strong overnight tech gains in the US are being offset by local selling pressure.
+*   **Volatility:** India VIX is at 16.2; keep position sizes restricted to **70%** to protect capital.
+*   **Trend:** Global tech is rallying, but domestic indices are under pressure. Use the current dip to enter quality stocks at better valuations.
 
-#### **Top Entry Candidates**
-*   **RELIANCE (Score: 73.5/100):** The strongest setup. Buy at **₹1,345.50**.
-    *   *Target:* ₹1,480.05 | *Stop-Loss:* ₹1,275.89
-*   **BAJFINANCE (Score: 63.5/100):** A solid secondary pick. Buy at **₹1,084.30**.
-    *   *Target:* ₹1,192.73 | *Stop-Loss:* ₹1,012.00
+#### 🎯 Top Entry Candidates
+*   **RELIANCE (Reliance Industries):** 
+    *   **Why:** Strong momentum and stable trend.
+    *   **Action:** Buy 5 shares (~₹6,736). Target: ₹1,481 | Stop-Loss: ₹1,277.
+*   **PIDILITIND (Pidilite Industries):** 
+    *   **Why:** Solid fundamental growth with a favorable pullback setup.
+    *   **Action:** Buy 3 shares (~₹4,747). Target: ₹1,740 | Stop-Loss: ₹1,488.
 
-#### **Critical Warnings & Execution**
-*   **Position Sizing:** Do not deploy 100% of your capital. Stick to the **70% allocation** rule due to current market volatility.
-*   **Automation:** Always set your **GTT (Good Till Triggered)** orders for both Target and Stop-Loss immediately after buying to automate your exit strategy.
-*   **Discipline:** The system has a 0% win rate on the last trade; strictly adhere to the Stop-Loss levels to prevent further capital erosion.
-*   **Tax Note:** Remember that short-term gains (held < 1 year) are subject to a 20% STCG tax.
+#### ⚠️ Critical Warnings & Execution
+*   **Capital Management:** Your total capital is ₹10,000. **Do not execute both trades simultaneously** if you cannot afford to exceed your total corpus. Choose the one that fits your risk appetite best.
+*   **Risk Control:** Always place your **GTT (Good Till Triggered) orders** for both Target and Stop-Loss immediately after buying. This removes emotional decision-making.
+*   **Market Discipline:** The strategy is currently 0/1 on closed trades. Stick to the Stop-Loss levels strictly to prevent small losses from becoming major drawdowns.
+*   **Tax Note:** Remember that short-term capital gains (STCG) are taxed at 20% for holdings under one year.
 
-***Disclaimer:** This is a quantitative report for informational purposes. Ensure you verify all trade details on your brokerage platform before execution.*
+***Disclaimer:** This is an automated analysis for informational purposes. Ensure you verify all data on your trading platform before executing.*
 
 ---
 
 # 📈 Stock Delivery Report — 2026-12-02
-> *Auto-generated at 10:42 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 13:00 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
@@ -36,20 +38,20 @@ The market is currently in a **"Wait and See"** phase. While global cues (US mar
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,598.75 | 📉 -1.14% |
-| India VIX | 16.04 | 📈 +1.68% |
+| Nifty 50 | 25,621.85 | 📉 -1.05% |
+| India VIX | 16.22 | 📈 +2.85% |
 | S&P 500 (overnight) | 7,404.20 | 📈 +0.81% |
 | NASDAQ | 24,800.05 | 📈 +1.31% |
-| WTI Crude Oil | $86.74 | 📈 +0.38% |
-| USD / INR | 92.8875 | 📈 +0.67% |
+| WTI Crude Oil | $87.21 | 📈 +0.93% |
+| USD / INR | 93.0900 | 📈 +0.89% |
 
 **Key Factors:**
-- VIX 16.0 — Moderate 🟡 (70% sizing)
+- VIX 16.2 — Moderate 🟡 (70% sizing)
 - S&P 500 +0.81% — Positive overnight cues 📈
 - NASDAQ +1.31% — Tech bullish (N100/MAFANG +ve)
-- Nifty -1.14% — Domestic market bearish
-- WTI Crude $86.74 (+0.38%) — Neutral for OILIETF
-- USD/INR 92.89 (+0.670%) — Dollar rising → intl ETFs gain in INR terms 📈
+- Nifty -1.05% — Domestic market bearish
+- WTI Crude $87.21 (+0.93%) — Neutral for OILIETF
+- USD/INR 93.09 (+0.889%) — Dollar rising → intl ETFs gain in INR terms 📈
 
 ---
 ## 💼 Portfolio Status — Stock Delivery
@@ -81,60 +83,60 @@ Premium, highly stable blue-chip companies suitable for longer holding periods.
 
 | Action Details | Value | Notes |
 |---|---|---|
-| 🟢 **Buy Price** | **₹1,345.50** | Buy at market or limit |
+| 🟢 **Buy Price** | **₹1,347.20** | Buy at market or limit |
 | **Shares to Buy** | **5** | Sized to limit your risk |
-| **Investment Amount** | **₹6,727.50** | Total capital to deploy |
-| 🎯 **Target Price (+10%)** | **₹1,480.05** | Target exit for profit |
-| 🛑 **Stop-Loss** | **₹1,275.89** | Hard exit to cut losses |
+| **Investment Amount** | **₹6,736.00** | Total capital to deploy |
+| 🎯 **Target Price (+10%)** | **₹1,481.92** | Target exit for profit |
+| 🛑 **Stop-Loss** | **₹1,277.59** | Hard exit to cut losses |
 | Max Risk | ₹348.04 | Only 5.17% of investment at risk |
 | Holding Time | ~20 trading days (~4 weeks) | Expected duration |
 
 **Simple Buying Checklist:**
-- ✅ Stock is not too expensive / overbought *(Momentum RSI: 52.9)*
-- ✅ Medium-term trend is upward *(EMA21: ₹1,337.60 > EMA50: ₹1,297.92)*
-- ✅ Price is in a good buying zone (near 21-day average) *(distance: +0.59%)*
-- ✅ No panic selling / volume is stable *(Volume multiplier: -1.77)*
+- ✅ Stock is not too expensive / overbought *(Momentum RSI: 53.4)*
+- ✅ Medium-term trend is upward *(EMA21: ₹1,337.75 > EMA50: ₹1,297.99)*
+- ✅ Price is in a good buying zone (near 21-day average) *(distance: +0.71%)*
+- ✅ No panic selling / volume is stable *(Volume multiplier: -1.34)*
 - ✅ Overall setup is strong *(Score: 73.5/100)*
 - ✅ Overall market trend is stable (Nifty above 20-day average)
 - ✅ Sector is performing well compared to Nifty
 
 > **Action on Groww:**
 > 1. Search `RELIANCE` ➔ Buy **5 shares** at market
-> 2. Immediately place GTT sell order at **₹1,480.05** (Target)
-> 3. Place GTT Stop-Loss sell order at **₹1,275.89**
+> 2. Immediately place GTT sell order at **₹1,481.92** (Target)
+> 3. Place GTT Stop-Loss sell order at **₹1,277.59**
 > 4. Run `python scripts/update_position.py --mode stock` to log this trade
 
 ### 📁 Category B: Short-Term Fundamentally Strong
 High-growth quality stocks entering a strong pullback/momentum setup.
 
-#### #1 — BAJFINANCE.NS
-**Action Rating:** Moderate (Score: 63.5/100)
+#### #1 — PIDILITIND.NS
+**Action Rating:** Strong (Score: 69.5/100)
 
 > ⚠️ Position size reduced to **70%** due to elevated market volatility (VIX)
 
 | Action Details | Value | Notes |
 |---|---|---|
-| 🟢 **Buy Price** | **₹1,084.30** | Buy at market or limit |
-| **Shares to Buy** | **4** | Sized to limit your risk |
-| **Investment Amount** | **₹4,337.20** | Total capital to deploy |
-| 🎯 **Target Price (+10%)** | **₹1,192.73** | Target exit for profit |
-| 🛑 **Stop-Loss** | **₹1,012.00** | Hard exit to cut losses |
-| Max Risk | ₹289.21 | Only 6.67% of investment at risk |
+| 🟢 **Buy Price** | **₹1,582.60** | Buy at market or limit |
+| **Shares to Buy** | **3** | Sized to limit your risk |
+| **Investment Amount** | **₹4,747.80** | Total capital to deploy |
+| 🎯 **Target Price (+10%)** | **₹1,740.86** | Target exit for profit |
+| 🛑 **Stop-Loss** | **₹1,488.19** | Hard exit to cut losses |
+| Max Risk | ₹283.23 | Only 5.97% of investment at risk |
 | Holding Time | ~20 trading days (~4 weeks) | Expected duration |
 
 **Simple Buying Checklist:**
-- ✅ Stock is not too expensive / overbought *(Momentum RSI: 51.1)*
-- ✅ Medium-term trend is upward *(EMA21: ₹1,072.23 > EMA50: ₹1,041.77)*
-- ✅ Price is in a good buying zone (near 21-day average) *(distance: +1.13%)*
-- ✅ No panic selling / volume is stable *(Volume multiplier: -1.52)*
-- ✅ Overall setup is strong *(Score: 63.5/100)*
+- ✅ Stock is not too expensive / overbought *(Momentum RSI: 49.2)*
+- ✅ Medium-term trend is upward *(EMA21: ₹1,561.65 > EMA50: ₹1,547.57)*
+- ✅ Price is in a good buying zone (near 21-day average) *(distance: +1.34%)*
+- ✅ No panic selling / volume is stable *(Volume multiplier: -0.97)*
+- ✅ Overall setup is strong *(Score: 69.5/100)*
 - ✅ Overall market trend is stable (Nifty above 20-day average)
 - ✅ Sector is performing well compared to Nifty
 
 > **Action on Groww:**
-> 1. Search `BAJFINANCE` ➔ Buy **4 shares** at market
-> 2. Immediately place GTT sell order at **₹1,192.73** (Target)
-> 3. Place GTT Stop-Loss sell order at **₹1,012.00**
+> 1. Search `PIDILITIND` ➔ Buy **3 shares** at market
+> 2. Immediately place GTT sell order at **₹1,740.86** (Target)
+> 3. Place GTT Stop-Loss sell order at **₹1,488.19**
 > 4. Run `python scripts/update_position.py --mode stock` to log this trade
 
 ---
@@ -147,17 +149,17 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 
 | # | Ticker | Score | RSI | EMA Align | Near EMA21 | Vol-Z | Action |
 |---|--------|-------|-----|-----------|------------|-------|--------|
-| 1 | RELIANCE.NS | 73.5 | 53 | 🟢 | ✅ | -1.8 | 🎯 ENTRY |
-| 2 | BAJFINANCE.NS | 63.5 | 51 | 🟢 | ✅ | -1.5 | 🎯 ENTRY |
-| 3 | PIDILITIND.NS | 63.5 | 51 | 🟢 | ✅ | -1.3 | 🎯 ENTRY |
-| 4 | ICICIBANK.NS | 39.0 | 59 | 🟢 | — | -1.6 | 👀 Watch |
-| 5 | CDSL.NS | 39.0 | 58 | 🟢 | ✅ | -1.4 | 👀 Watch |
-| 6 | HDFCBANK.NS | 29.0 | 62 | 🟢 | — | -2.0 | ⏸ Skip |
-| 7 | ANGELONE.NS | 4.5 | 71 | 🟢 | — | -0.8 | ⏸ Skip |
-| 8 | HAVELLS.NS | -8.5 | 40 | 🟢 | — | -1.2 | ⏸ Skip |
-| 9 | KEI.NS | -62.5 | 39 | 🔴 | — | -1.4 | ⏸ Skip |
-| 10 | POLYCAB.NS | -70.5 | 37 | 🔴 | — | -1.6 | ⏸ Skip |
-| 11 | TITAN.NS | -86.5 | 30 | 🟢 | — | -0.9 | ⏸ Skip |
+| 1 | RELIANCE.NS | 73.5 | 53 | 🟢 | ✅ | -1.3 | 🎯 ENTRY |
+| 2 | PIDILITIND.NS | 69.5 | 49 | 🟢 | ✅ | -1.0 | 🎯 ENTRY |
+| 3 | CDSL.NS | 63.5 | 54 | 🟢 | ✅ | -1.1 | 🎯 ENTRY |
+| 4 | BAJFINANCE.NS | 63.5 | 51 | 🟢 | ✅ | -1.0 | 🎯 ENTRY |
+| 5 | ICICIBANK.NS | 39.0 | 60 | 🟢 | — | -1.3 | 👀 Watch |
+| 6 | HDFCBANK.NS | 29.0 | 63 | 🟢 | — | -1.8 | ⏸ Skip |
+| 7 | ANGELONE.NS | 4.5 | 70 | 🟢 | — | -0.7 | ⏸ Skip |
+| 8 | HAVELLS.NS | -8.5 | 41 | 🟢 | — | -1.1 | ⏸ Skip |
+| 9 | POLYCAB.NS | -70.5 | 37 | 🔴 | — | -1.3 | ⏸ Skip |
+| 10 | KEI.NS | -70.5 | 37 | 🔴 | — | -1.1 | ⏸ Skip |
+| 11 | TITAN.NS | -86.5 | 30 | 🟢 | — | -0.5 | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — Stock Delivery (Closed Trades)
@@ -174,6 +176,6 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-02 10:42 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-02 13:00 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
