@@ -1,34 +1,32 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-11-30
+### 📉 Market Update: Dec 02, 10:57 IST
 
-The market is currently in a **"Wait and See"** phase. While several stocks have technically breached their opening price range, the **lack of volume confirmation** (none of the stocks met the required 1.8× volume surge) means the breakout lacks conviction.
+The market is currently showing **significant weakness**. Most major stocks have failed to hold their opening levels and are trading below their morning lows. Patience is required as no "Buy" signals have triggered yet.
 
----
+#### 🔍 Market Context
+*   **Bearish Sentiment:** 8 out of 12 stocks on the watchlist have "Broken Down" (dropped below their 9:30 AM low).
+*   **Sector Weakness:** Heavyweights like **RELIANCE**, **INFY**, and **WIPRO** are seeing high selling volume, dragging the overall sentiment down.
+*   **Wait-and-Watch:** Since the strategy only buys on *upside* breakouts, we are currently in "Cash Mode" to protect your capital.
 
-### 🚀 Top Entry Candidates
-*No trades are currently active.* The following stocks are showing the strongest momentum and are closest to meeting your criteria if volume spikes:
+#### 🏆 Top Entry Candidates (On Watch)
+*   **POWERGRID.NS (Top Pick):** The only stock showing relative strength. It is trading above its average price with a momentum score of **65**. 
+    *   *Trigger:* Needs to break above **₹272.65** with high volume to enter.
+*   **ICICIBANK.NS:** Currently stable inside its range but lacks the momentum for a breakout. Watching for a move above **₹1,646.40**.
 
-*   **SBIN.NS (Momentum: 91):** Strongest trend strength; keep a close eye for a volume surge.
-*   **POWERGRID.NS (Momentum: 93):** Highest momentum score, though currently lacking the necessary volume to trigger an entry.
-*   **ICICIBANK.NS (Momentum: 88):** Solid secondary candidate if the banking sector gains traction.
+#### ⚠️ Critical Warnings & Action Plan
+*   **No Active Trades:** Do not force an entry. The strategy requires a breakout + volume surge, neither of which has happened for the "Buy" side.
+*   **Avoid IT Stocks:** **WIPRO** and **INFY** are seeing massive volume (3.0x and 2.8x) on the **downside**. Do not attempt to "buy the dip" here; the trend is firmly negative.
+*   **Capital Protection:** With a small capital base of ₹5,000, your max risk is **₹100 per trade**. Stick to this strictly.
+*   **Reminder:** All positions will be automatically closed at **15:10 IST**. No overnight holding allowed.
 
----
-
-### ⚠️ Critical Warnings & Rules
-*   **Volume is King:** Do not enter any trade unless the volume is **≥1.8× the average**. Current breakouts are "false" or "weak" without this confirmation.
-*   **Strict Risk Cap:** You are limited to **₹100 max loss per trade**. If a trade hits your -0.4% stop loss, exit immediately—do not hold and hope for a reversal.
-*   **Position Limit:** Do not exceed **2 active trades** simultaneously.
-*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Avoid:** Do not trade stocks currently "Inside Range" (e.g., Reliance, Wipro) or those breaking down (e.g., Adani Enterprises).
-
-**Action Plan:** Stay patient. Wait for a clear volume spike on the top momentum candidates before deploying capital.
+**Summary:** The market is "red." Stay on the sidelines until **POWERGRID** or **ICICIBANK** clears their morning highs. **No action is the best action right now.**
 
 ---
 
-# 📈 Intraday Report — 2026-11-30
+# 📈 Intraday Report — 2026-12-02
 
-> Auto-generated at **23:29 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **10:57 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -45,18 +43,18 @@ The market is currently in a **"Wait and See"** phase. While several stocks have
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **BAJFINANCE.NS** | ₹1,097.45 | 🔼 Broken Out 🔼 | 25.5/100 | 68 | ✅ Yes | 1.1× | — |
-| **HDFCBANK.NS** | ₹874.30 | 🔼 Broken Out 🔼 | 18.8/100 | 66 | ✅ Yes | 0.7× | — |
-| **SBIN.NS** | ₹1,164.50 | 🔼 Broken Out 🔼 | 18.2/100 | 91 | ✅ Yes | 1.1× | — |
-| **TCS.NS** | ₹2,600.20 | 🔼 Broken Out 🔼 | 17.8/100 | 56 | ✅ Yes | 0.9× | — |
-| **ICICIBANK.NS** | ₹1,685.10 | 🔼 Broken Out 🔼 | 17.1/100 | 88 | ✅ Yes | 0.8× | — |
-| **POWERGRID.NS** | ₹279.75 | 🔼 Broken Out 🔼 | 16.5/100 | 93 | ✅ Yes | 0.5× | — |
-| **INFY.NS** | ₹1,184.40 | 🔼 Broken Out 🔼 | 14.7/100 | 47 | ✅ Yes | 0.8× | — |
-| **TMPV.NS** | ₹260.85 | ▶ Inside Range ▶ | 0.4/100 | 30 | ❌ No | — | — |
-| **WIPRO.NS** | ₹193.56 | ▶ Inside Range ▶ | -0.4/100 | 36 | ❌ No | — | — |
-| **RELIANCE.NS** | ₹1,383.40 | ▶ Inside Range ▶ | -2.2/100 | 41 | ❌ No | — | — |
-| **AXISBANK.NS** | ₹1,391.00 | ▶ Inside Range ▶ | -10.0/100 | 25 | ❌ No | — | — |
-| **ADANIENT.NS** | ₹2,639.10 | 🔽 Broken Down 🔽 | -26.8/100 | 20 | ❌ No | 0.7× | — |
+| **POWERGRID.NS** | ₹270.30 | ▶ Inside Range ▶ | 11.5/100 | 65 | ✅ Yes | — | — |
+| **ICICIBANK.NS** | ₹1,638.50 | ▶ Inside Range ▶ | -6.1/100 | 40 | ❌ No | — | — |
+| **AXISBANK.NS** | ₹1,402.70 | ▶ Inside Range ▶ | -7.1/100 | 33 | ❌ No | — | — |
+| **BAJFINANCE.NS** | ₹1,080.10 | ▶ Inside Range ▶ | -16.2/100 | 22 | ❌ No | — | — |
+| **RELIANCE.NS** | ₹1,345.20 | 🔽 Broken Down 🔽 | -19.6/100 | 61 | ❌ No | 1.4× | — |
+| **WIPRO.NS** | ₹191.97 | 🔽 Broken Down 🔽 | -22.1/100 | 26 | ❌ No | 3.0× | — |
+| **INFY.NS** | ₹1,152.80 | 🔽 Broken Down 🔽 | -27.6/100 | 35 | ❌ No | 2.8× | — |
+| **SBIN.NS** | ₹1,124.00 | 🔽 Broken Down 🔽 | -34.3/100 | 31 | ❌ No | 1.0× | — |
+| **TCS.NS** | ₹2,518.40 | 🔽 Broken Down 🔽 | -39.9/100 | 16 | ❌ No | 1.0× | — |
+| **TMPV.NS** | ₹264.45 | 🔽 Broken Down 🔽 | -39.9/100 | 32 | ❌ No | 1.1× | — |
+| **HDFCBANK.NS** | ₹850.90 | 🔽 Broken Down 🔽 | -41.3/100 | 24 | ❌ No | 1.0× | — |
+| **ADANIENT.NS** | ₹2,600.10 | 🔽 Broken Down 🔽 | -46.9/100 | 27 | ❌ No | 1.0× | — |
 
 ---
 
@@ -70,12 +68,10 @@ The market is currently in a **"Wait and See"** phase. While several stocks have
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| BAJFINANCE.NS | ₹1,097.45 | ₹1091.95 | ₹1084.45 | 68.0 | 🟢 Yes |
-| HDFCBANK.NS | ₹874.30 | ₹870.00 | ₹863.20 | 65.9 | 🟢 Yes |
-| SBIN.NS | ₹1,164.50 | ₹1131.95 | ₹1125.80 | 90.6 | 🟢 Yes |
-| TCS.NS | ₹2,600.20 | ₹2580.20 | ₹2541.30 | 56.0 | 🟢 Yes |
-| ICICIBANK.NS | ₹1,685.10 | ₹1627.90 | ₹1611.30 | 88.0 | 🟢 Yes |
-| POWERGRID.NS | ₹279.75 | ₹269.70 | ₹268.50 | 92.6 | 🟢 Yes |
+| POWERGRID.NS | ₹270.30 | ₹272.65 | ₹269.15 | 65.2 | 🟢 Yes |
+| ICICIBANK.NS | ₹1,638.50 | ₹1646.40 | ₹1636.00 | 40.1 | 🔴 No |
+| AXISBANK.NS | ₹1,402.70 | ₹1407.40 | ₹1396.80 | 33.0 | 🔴 No |
+| BAJFINANCE.NS | ₹1,080.10 | ₹1086.60 | ₹1080.00 | 21.8 | 🔴 No |
 
 ---
 
