@@ -1,34 +1,25 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Pulse: 2026-12-03 (11:30 IST)
+### 📉 Market Context: Bearish Sentiment
+The market is currently showing significant weakness. Out of the 12 stocks on the watchlist, **10 have broken below their opening range**, indicating a downward trend for the day. High-volume selling is visible in heavyweights like ICICI Bank and Infosys.
 
-The market is currently exhibiting **bearish sentiment**, with the majority of the watchlist trading below their opening range lows. No "Opening Price Breakout" buy signals have been triggered yet.
+### 🎯 Top Entry Candidates
+*   **No Active Buy Signals:** Currently, no stocks meet the criteria for a breakout surge.
+*   **On the Radar (Wait & Watch):** 
+    *   **AXISBANK.NS:** Holding steady inside its range; needs to cross **₹1,418.20** with high volume to trigger a buy.
+    *   **ADANIENT.NS:** Showing the strongest momentum (84/100) but must break **₹2,625.10** to become actionable.
 
-#### **Market Context**
-*   **Trend:** Weak. Most stocks are currently trading below their opening range, indicating selling pressure.
-*   **Volume:** Low conviction in the downward moves (most volume surges are below the 1.8× threshold required for a high-probability breakout).
-*   **Status:** **Wait-and-see.** The strategy remains in a defensive posture until a clear bullish breakout occurs.
-
-#### **Top Entry Candidates (Watchlist)**
-*   **AXISBANK.NS:** Closest to the opening high. Monitor for a clean break above **₹1,418.20** with a volume spike.
-*   **ICICIBANK.NS:** Secondary candidate. Needs to reclaim the **₹1,667.90** level to signal bullish momentum.
-*   *Note: BAJFINANCE.NS is currently disqualified due to weak momentum and trading below average price.*
-
-#### **Critical Warnings & Risk Management**
-*   **No Active Trades:** Do not force entries. Wait for the specific breakout criteria (Price > Opening High + 1.8× Volume).
-*   **Strict Stop Loss:** If you enter, your risk is capped at **-0.4%**. Exit immediately if hit.
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
-*   **Capital Protection:** Max loss per trade is limited to **₹100**. Do not exceed 2 concurrent positions.
-
-***
-
-**Action Plan:** Stay patient. The current market structure is unfavorable for long-side breakouts. Only execute if the volume surge confirms the price breakout.
+### ⚠️ Critical Warnings & Action Plan
+*   **Stay in Cash:** Since the strategy only buys on *upside* breakouts and the market is moving *down*, the best move right now is to wait. Do not "buy the dip" against the strategy rules.
+*   **Volume Trap:** Stocks like ICICI Bank and INFY show high volume, but because they are "Breaking Down," these are **not** buy signals—they are signs of selling pressure.
+*   **Clock is Ticking:** With the auto-square-off at **15:10 IST**, the window for a high-probability trade is closing. If no breakout occurs within the next 45 minutes, no trades should be taken today.
+*   **Risk Reminder:** Total risk is capped at **₹100** for the day. Protect your capital for a better setup tomorrow.
 
 ---
 
 # 📈 Intraday Report — 2026-12-03
 
-> Auto-generated at **11:30 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **13:53 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -45,18 +36,18 @@ The market is currently exhibiting **bearish sentiment**, with the majority of t
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **AXISBANK.NS** | ₹1,414.10 | ▶ Inside Range ▶ | 7.4/100 | 65 | ✅ Yes | — | — |
-| **ICICIBANK.NS** | ₹1,653.50 | ▶ Inside Range ▶ | 2.9/100 | 67 | ✅ Yes | — | — |
-| **BAJFINANCE.NS** | ₹1,082.00 | ▶ Inside Range ▶ | -3.4/100 | 54 | ❌ No | — | — |
-| **SBIN.NS** | ₹1,124.20 | 🔽 Broken Down 🔽 | -8.6/100 | 54 | ✅ Yes | 1.3× | — |
-| **ADANIENT.NS** | ₹2,580.30 | 🔽 Broken Down 🔽 | -12.2/100 | 43 | ❌ No | 2.3× | — |
-| **TCS.NS** | ₹2,503.00 | 🔽 Broken Down 🔽 | -13.0/100 | 53 | ❌ No | 1.5× | — |
-| **WIPRO.NS** | ₹191.28 | 🔽 Broken Down 🔽 | -13.0/100 | 56 | ❌ No | 1.1× | — |
-| **TMPV.NS** | ₹260.05 | 🔽 Broken Down 🔽 | -15.2/100 | 41 | ❌ No | 1.9× | — |
-| **RELIANCE.NS** | ₹1,342.60 | 🔽 Broken Down 🔽 | -17.0/100 | 51 | ❌ No | 0.8× | — |
-| **INFY.NS** | ₹1,151.70 | 🔽 Broken Down 🔽 | -19.2/100 | 42 | ❌ No | 1.8× | — |
-| **HDFCBANK.NS** | ₹862.00 | 🔽 Broken Down 🔽 | -20.0/100 | 44 | ❌ No | 0.5× | — |
-| **POWERGRID.NS** | ₹266.40 | 🔽 Broken Down 🔽 | -23.2/100 | 44 | ❌ No | 0.4× | — |
+| **AXISBANK.NS** | ₹1,411.90 | ▶ Inside Range ▶ | 2.0/100 | 71 | ✅ Yes | — | — |
+| **ADANIENT.NS** | ₹2,604.20 | ▶ Inside Range ▶ | -1.9/100 | 84 | ✅ Yes | — | — |
+| **ICICIBANK.NS** | ₹1,643.30 | 🔽 Broken Down 🔽 | -2.2/100 | 69 | ❌ No | 3.2× | — |
+| **INFY.NS** | ₹1,150.80 | 🔽 Broken Down 🔽 | -6.0/100 | 59 | ❌ No | 2.1× | — |
+| **TCS.NS** | ₹2,504.60 | 🔽 Broken Down 🔽 | -7.2/100 | 69 | ❌ No | 1.8× | — |
+| **SBIN.NS** | ₹1,117.40 | 🔽 Broken Down 🔽 | -11.2/100 | 63 | ❌ No | 1.5× | — |
+| **TMPV.NS** | ₹259.20 | 🔽 Broken Down 🔽 | -11.4/100 | 77 | ❌ No | 2.2× | — |
+| **RELIANCE.NS** | ₹1,339.10 | 🔽 Broken Down 🔽 | -15.2/100 | 61 | ❌ No | 0.7× | — |
+| **WIPRO.NS** | ₹190.17 | 🔽 Broken Down 🔽 | -16.2/100 | 52 | ❌ No | 1.2× | — |
+| **BAJFINANCE.NS** | ₹1,080.50 | 🔽 Broken Down 🔽 | -17.0/100 | 53 | ❌ No | 0.7× | — |
+| **POWERGRID.NS** | ₹265.65 | 🔽 Broken Down 🔽 | -18.4/100 | 69 | ❌ No | 0.5× | — |
+| **HDFCBANK.NS** | ₹861.00 | 🔽 Broken Down 🔽 | -22.4/100 | 78 | ❌ No | 0.6× | — |
 
 ---
 
@@ -70,9 +61,8 @@ The market is currently exhibiting **bearish sentiment**, with the majority of t
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| AXISBANK.NS | ₹1,414.10 | ₹1418.20 | ₹1411.20 | 64.8 | 🟢 Yes |
-| ICICIBANK.NS | ₹1,653.50 | ₹1667.90 | ₹1654.20 | 66.9 | 🟢 Yes |
-| BAJFINANCE.NS | ₹1,082.00 | ₹1098.00 | ₹1083.00 | 54.2 | 🔴 No |
+| AXISBANK.NS | ₹1,411.90 | ₹1418.20 | ₹1411.20 | 70.8 | 🟢 Yes |
+| ADANIENT.NS | ₹2,604.20 | ₹2625.10 | ₹2599.00 | 83.9 | 🟢 Yes |
 
 ---
 
