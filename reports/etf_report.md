@@ -1,62 +1,55 @@
 # 🤖 Gemini AI Insights
 
-### 📊 **Market Summary: Dec 02, 2026**
+### 📊 Market Summary: 2026-12-03
 
-**Overall Market Mood: 🟢 Bullish**
-The market is in a strong "risk-on" mode. Nifty surged over 2%, and global cues (S&P 500, NASDAQ) are positive. While the mood is optimistic, the **India VIX (16.16)** suggests moderate volatility, so we are keeping position sizes at 70% to stay safe.
+The market is currently in a **"Wait and See"** phase. With the Nifty down nearly 1% and no assets meeting your strict "Oversold Bounce" criteria, the best action is to remain in cash.
+
+#### **Market Context**
+*   **Sentiment:** Mildly Bearish. The broader market is struggling, and the Nifty’s recent drop suggests caution.
+*   **Currency Impact:** The USD/INR is rising (+0.48%). While this makes international ETFs more expensive to buy, it provides a slight tailwind for their valuation in INR terms.
+*   **Volatility:** VIX is at 15.8, suggesting moderate uncertainty. Keep position sizing conservative (70% of your usual limit) once you do enter.
+
+#### **Entry Candidates (The "Watchlist")**
+*   **Status:** **Zero entries.** No assets currently meet your "Oversold" criteria (RSI < 38 and high volume).
+*   **Top 3 to Monitor:**
+    1.  **HDFCAMC.NS:** Closest to a setup, but needs a significant price drop and volume spike to trigger.
+    2.  **IRFC.NS:** Currently trading in the middle of the range; needs more downward momentum.
+    3.  **NHPC.NS:** Showing moderate interest but lacks the "panic" volume required for your strategy.
+
+#### **Critical Warnings & Strategy**
+*   **Patience is Key:** Your strategy relies on buying when others are fearful (Oversold). Currently, the market is not fearful enough for your specific entry rules. **Do not force a trade.**
+*   **Avoid "Falling Knives":** Assets like **TATAPOWER.NS** and **SUZLON.NS** have low RSI (indicating oversold conditions) but are currently below their EMA (indicating a strong downtrend). Avoid these unless your strategy specifically allows for trend-following in bearish markets.
+*   **Execution:** Keep your ₹10,000 capital idle. Wait for the "Score" to hit **≥40** before considering any manual execution on Groww.
+
+---
+*Disclaimer: This is a quantitative analysis report. Ensure you verify all data before executing trades.*
 
 ---
 
-### 🎯 **Top Entry Candidates**
-**Current Action: ⏸ Sit Tight (No Active Buys)**
-The "Oversold Bounce" strategy requires prices to drop before we buy. Because the market rallied today, most stocks moved *away* from our buy zone.
-
-**Keep an eye on these (Getting closer to entry):**
-*   **RECLTD.NS:** Highest score (40.5), but RSI is at 56. We need it to drop below 38 to trigger a buy.
-*   **NHPC.NS:** Strong volume, but still not "oversold" enough.
-*   **OILIETF.NS:** Crude oil is spiking (+4.6%), which is bullish for this ETF, but it's currently too expensive to enter.
-
----
-
-### ⚠️ **Critical Warnings & Notes**
-*   **No FOMO (Fear Of Missing Out):** With the Nifty up 2.12%, it’s tempting to jump in. However, our strategy specifically hunts for *oversold* bargains. Buying now would be "chasing the rally," which increases risk.
-*   **Currency Headwind:** The USD/INR is falling (-0.54%). This makes international ETFs (like MAFANG or NASDAQ) slightly less attractive right now as the weakening Dollar eats into gains.
-*   **Idle Cash is Okay:** Your ₹10,000 capital is 100% safe in cash. In swing trading, waiting for the *right* setup is just as important as the trade itself.
-
----
-
-### 📋 **Action Plan**
-1.  **Do Nothing Today:** No positions meet the criteria for a safe entry.
-2.  **Monitor RSI:** We are waiting for a cooling-off period or a minor dip in **RECLTD** or **NHPC** to strike.
-3.  **Next Check:** Tomorrow at 08:30 IST.
-
----
-
-# 📊 ETF/MF Daily Report — 2026-12-02
-> *Auto-generated at 02:11 IST | Daily 08:30 IST*  
+# 📊 ETF/MF Daily Report — 2026-12-03
+> *Auto-generated at 07:22 IST | Daily 08:30 IST*  
 > *Strategy: Oversold Bounce | Capital: ₹10,000 | Hold: ~10 days | Manual execution on Groww*
 
 ---
 ## 🌍 Market Context
 
-**Overall Signal:** 🟢 Bullish — Good day for entries
+**Overall Signal:** 🟡 Mildly Bearish — Prefer staying light
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 26,150.55 | 📈 +2.12% |
-| India VIX | 16.16 | 📉 -2.36% |
-| S&P 500 (overnight) | 7,413.01 | 📈 +0.93% |
-| NASDAQ | 24,825.00 | 📈 +1.41% |
-| WTI Crude Oil | $86.24 | 📈 +4.66% |
-| USD / INR | 92.4900 | 📉 -0.54% |
+| Nifty 50 | 25,893.25 | 📉 -0.98% |
+| India VIX | 15.77 | 📉 -2.41% |
+| S&P 500 (overnight) | 7,401.26 | 📉 -0.04% |
+| NASDAQ | 24,689.01 | 📉 -0.45% |
+| WTI Crude Oil | $87.14 | 📈 +0.84% |
+| USD / INR | 92.9700 | 📈 +0.48% |
 
 **Key Factors:**
-- VIX 16.2 — Moderate 🟡 (70% sizing)
-- S&P 500 +0.93% — Positive overnight cues 📈
-- NASDAQ +1.41% — Tech bullish (N100/MAFANG +ve)
-- Nifty +2.12% — Domestic market bullish
-- WTI Crude $86.24 (+4.66%) — Bullish for OILIETF 📈
-- USD/INR 92.49 (-0.536%) — Dollar weakening → intl ETFs headwind
+- VIX 15.8 — Moderate 🟡 (70% sizing)
+- S&P 500 -0.04% — Neutral
+- Nifty -0.98% — Domestic market bearish
+- WTI Crude $87.14 (+0.84%) — Neutral for OILIETF
+- USD/INR 92.97 (+0.481%) — Dollar rising → intl ETFs gain in INR terms 📈
 
 ---
 ## 💼 Portfolio Status — ETF/MF Swing
@@ -84,11 +77,11 @@ The "Oversold Bounce" strategy requires prices to drop before we buy. Because th
 
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| RECLTD.NS | 40.5 | RSI=56 (need <38) |
-| NHPC.NS | 40.2 | RSI=42 (need <38) · VolZ=1.4 (need ≥1.5) |
-| HDFCAMC.NS | 27.2 | RSI=45 (need <38) · VolZ=1.2 (need ≥1.5) · Score=27 (need ≥40) |
-| OILIETF.NS | 23.3 | RSI=61 (need <38) · VolZ=-1.1 (need ≥1.5) · Score=23 (need ≥40) |
-| ITETF.NS | 17.5 | RSI=54 (need <38) · VolZ=-0.3 (need ≥1.5) · Score=18 (need ≥40) |
+| HDFCAMC.NS | 17.0 | RSI=52 (need <38) · VolZ=0.6 (need ≥1.5) · Score=17 (need ≥40) |
+| IRFC.NS | 15.5 | RSI=47 (need <38) · VolZ=-0.4 (need ≥1.5) · Score=16 (need ≥40) |
+| NHPC.NS | 12.5 | RSI=49 (need <38) · VolZ=1.0 (need ≥1.5) · Score=12 (need ≥40) |
+| AUTOBEES.NS | 10.5 | RSI=55 (need <38) · VolZ=-0.1 (need ≥1.5) · Score=10 (need ≥40) |
+| OILIETF.NS | 9.2 | RSI=58 (need <38) · VolZ=-1.0 (need ≥1.5) · Score=9 (need ≥40) |
 
 ---
 ## 📰 News & Sentiment
@@ -100,27 +93,27 @@ The "Oversold Bounce" strategy requires prices to drop before we buy. Because th
 
 | # | Ticker | Score | RSI | EMA | Vol-Z | 52W High | Action |
 |---|--------|-------|-----|-----|-------|----------|--------|
-| 1 | RECLTD.NS | 40.5 | 56 | 🟢 | 3.5 | -16.9% | 👀 Watch |
-| 2 | NHPC.NS | 40.2 | 42 | 🟢 | 1.4 | -3.2% | 👀 Watch |
-| 3 | HDFCAMC.NS | 27.2 | 45 | 🟢 | 1.2 | -7.4% | 👀 Watch |
-| 4 | OILIETF.NS | 23.3 | 61 | 🟢 | -1.1 | -0.5% | 👀 Watch |
-| 5 | ITETF.NS | 17.5 | 54 | 🟢 | -0.3 | 0.0% | ⏸ Skip |
-| 6 | IRFC.NS | 17.0 | 56 | 🟢 | -0.5 | -16.6% | ⏸ Skip |
-| 7 | AUTOBEES.NS | 14.0 | 59 | 🟢 | -0.5 | -4.2% | ⏸ Skip |
-| 8 | TATAPOWER.NS | 12.0 | 23 | 🔴 | -0.2 | -22.5% | ⏸ Skip |
-| 9 | JUNIORBEES.NS | 8.2 | 63 | 🟢 | -0.3 | -1.9% | ⏸ Skip |
-| 10 | CANBK.NS | 8.2 | 67 | 🟢 | -0.0 | -3.5% | ⏸ Skip |
-| 11 | SUZLON.NS | 7.0 | 31 | 🔴 | -0.1 | -38.2% | ⏸ Skip |
-| 12 | PHARMABEES.NS | 3.8 | 62 | 🟢 | -0.3 | 0.0% | ⏸ Skip |
-| 13 | IREDA.NS | 3.8 | 69 | 🟢 | -0.4 | -3.0% | ⏸ Skip |
-| 14 | PSUBNKBEES.NS | -6.0 | 75 | 🟢 | -1.1 | -2.6% | ⏸ Skip |
-| 15 | BANKBARODA.NS | -6.0 | 73 | 🟢 | 0.5 | -1.4% | ⏸ Skip |
-| 16 | UNIONBANK.NS | -6.0 | 73 | 🟢 | 1.1 | -2.3% | ⏸ Skip |
-| 17 | BANKBEES.NS | -7.5 | 71 | 🟢 | -0.2 | -0.9% | ⏸ Skip |
-| 18 | ABFRL.NS | -11.5 | 52 | 🔴 | 1.1 | -37.7% | ⏸ Skip |
-| 19 | RVNL.NS | -12.2 | 48 | 🔴 | -0.6 | -22.9% | ⏸ Skip |
-| 20 | HNGSNGBEES.NS | -13.0 | 48 | 🔴 | 0.4 | -14.2% | ⏸ Skip |
-| 21 | MAFANG.NS | -17.5 | 54 | 🔴 | 0.2 | -19.5% | ⏸ Skip |
+| 1 | HDFCAMC.NS | 17.0 | 52 | 🟢 | 0.6 | -5.7% | ⏸ Skip |
+| 2 | IRFC.NS | 15.5 | 47 | 🟢 | -0.4 | -17.3% | ⏸ Skip |
+| 3 | NHPC.NS | 12.5 | 49 | 🟢 | 1.0 | -2.5% | ⏸ Skip |
+| 4 | AUTOBEES.NS | 10.5 | 55 | 🟢 | -0.1 | -4.9% | ⏸ Skip |
+| 5 | OILIETF.NS | 9.2 | 58 | 🟢 | -1.0 | -0.3% | ⏸ Skip |
+| 6 | JUNIORBEES.NS | 7.5 | 61 | 🟢 | 0.6 | -1.2% | ⏸ Skip |
+| 7 | IREDA.NS | 7.5 | 60 | 🟢 | -0.6 | -4.2% | ⏸ Skip |
+| 8 | CANBK.NS | 7.5 | 57 | 🟢 | -0.6 | -5.0% | ⏸ Skip |
+| 9 | ITETF.NS | 6.0 | 60 | 🟢 | 0.1 | 0.0% | ⏸ Skip |
+| 10 | TATAPOWER.NS | 5.5 | 23 | 🔴 | 0.3 | -19.9% | ⏸ Skip |
+| 11 | RECLTD.NS | 4.2 | 46 | 🟢 | -0.4 | -18.2% | ⏸ Skip |
+| 12 | SUZLON.NS | 2.5 | 29 | 🔴 | -1.1 | -38.3% | ⏸ Skip |
+| 13 | BANKBARODA.NS | -1.2 | 63 | 🟢 | -0.7 | -3.3% | ⏸ Skip |
+| 14 | UNIONBANK.NS | -2.8 | 69 | 🟢 | 0.1 | -1.4% | ⏸ Skip |
+| 15 | BANKBEES.NS | -5.8 | 70 | 🟢 | -1.0 | -0.4% | ⏸ Skip |
+| 16 | PHARMABEES.NS | -5.8 | 65 | 🟢 | -0.7 | -0.3% | ⏸ Skip |
+| 17 | RVNL.NS | -12.0 | 42 | 🔴 | -0.3 | -21.8% | ⏸ Skip |
+| 18 | PSUBNKBEES.NS | -12.5 | 72 | 🟢 | -1.1 | -2.1% | ⏸ Skip |
+| 19 | HNGSNGBEES.NS | -14.5 | 46 | 🔴 | -0.5 | -13.9% | ⏸ Skip |
+| 20 | ABFRL.NS | -19.5 | 50 | 🔴 | -0.4 | -37.0% | ⏸ Skip |
+| 21 | MAFANG.NS | -24.0 | 57 | 🔴 | -0.2 | -17.7% | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — ETF/MF Swing (Closed Trades)
@@ -128,6 +121,6 @@ The "Oversold Bounce" strategy requires prices to drop before we buy. Because th
 *No closed trades yet — performance data will populate after first trade cycle.*
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-02 02:11 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-03 07:22 IST*  
 *Mode: ETF/MF Swing | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
