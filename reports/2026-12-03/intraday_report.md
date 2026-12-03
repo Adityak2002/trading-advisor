@@ -1,28 +1,27 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-03
+### 📉 Market Summary: December 3, 2026
 
-The market is currently exhibiting **bearish sentiment**, with the majority of the watchlist breaking below their opening range. No long-side breakout opportunities have met the strategy criteria today.
+The market is currently exhibiting **strong bearish sentiment**. The "Opening Price Breakout" strategy—which looks for upward momentum—found no valid entries today as the majority of the watchlist collapsed below morning levels.
 
-#### 🎯 Top Entry Candidates (Watchlist)
-*   **BAJFINANCE.NS:** Currently the strongest candidate. It is holding within the opening range with decent momentum (69.8). Watch for a clean break above **₹1,098.00** with a volume surge.
-*   **ADANIENT.NS:** Secondary watch. Currently trading inside the range; monitor for a breakout above **₹2,625.10**.
+*   **Market Context: Dominant Sell-Off**
+    *   **10 out of 12** monitored stocks have "Broken Down," meaning they are trading well below their first 15-minute price range.
+    *   Heavyweights like **ICICIBANK**, **TCS**, and **INFY** are seeing high-volume selling pressure (1.8x to 2.7x average volume), confirming a downward trend.
+    *   The overall market mood is "Risk-Off."
 
-#### ⚠️ Critical Warnings & Status
-*   **No Active Trades:** The strategy is currently in "wait-and-see" mode. Do not force entries.
-*   **Bearish Trend:** Most stocks (INFY, TCS, ICICIBANK, etc.) have broken below their opening lows. Since this is a **long-only breakout strategy**, these stocks are currently disqualified.
-*   **Strict Discipline:** 
-    *   **Max Loss:** Do not exceed ₹100 risk per trade.
-    *   **Hard Exit:** All positions must be closed by **15:10 IST** regardless of profit/loss.
-    *   **No Averaging:** If a trade hits the -0.4% stop loss, exit immediately. Do not add to losing positions.
+*   **Top Entry Candidates: None (Stay in Cash)**
+    *   **No Active Buy Signals:** Not a single stock met the criteria for a bullish breakout.
+    *   **BAJFINANCE.NS:** The only stock showing relative strength (Action Score: 9.3/100). It is currently "Inside Range," meaning it is sideways. **Do not enter** until it clears ₹1,098.00 with high volume.
+    *   **ADANIENT.NS:** Despite being labeled "Inside Range," it has slipped below its opening low of ₹2,599. It is currently a "No-Trade" zone.
 
-**Action Plan:** Maintain patience. Only enter if a stock breaks the opening high with a volume surge of ≥1.8× the average. If no breakout occurs by the final hours, remain in cash.
+*   **Critical Warnings & Action Plan**
+    *   **🚫 Avoid "Catching the Falling Knife":** Many stocks look "cheap" because they are down, but the strategy requires an upward
 
 ---
 
 # 📈 Intraday Report — 2026-12-03
 
-> Auto-generated at **15:23 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **16:29 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -41,16 +40,16 @@ The market is currently exhibiting **bearish sentiment**, with the majority of t
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
 | **BAJFINANCE.NS** | ₹1,087.90 | ▶ Inside Range ▶ | 9.3/100 | 70 | ✅ Yes | — | — |
 | **ADANIENT.NS** | ₹2,597.10 | ▶ Inside Range ▶ | -5.7/100 | 35 | ✅ Yes | — | — |
-| **INFY.NS** | ₹1,153.00 | 🔽 Broken Down 🔽 | -6.0/100 | 56 | ❌ No | 2.1× | — |
-| **TMPV.NS** | ₹259.90 | 🔽 Broken Down 🔽 | -9.0/100 | 55 | ❌ No | 2.0× | — |
-| **TCS.NS** | ₹2,500.00 | 🔽 Broken Down 🔽 | -15.6/100 | 25 | ❌ No | 1.9× | — |
-| **ICICIBANK.NS** | ₹1,635.80 | 🔽 Broken Down 🔽 | -15.8/100 | 36 | ❌ No | 2.7× | — |
-| **WIPRO.NS** | ₹190.13 | 🔽 Broken Down 🔽 | -16.0/100 | 42 | ❌ No | 1.2× | — |
-| **POWERGRID.NS** | ₹265.40 | 🔽 Broken Down 🔽 | -17.0/100 | 50 | ❌ No | 0.5× | — |
+| **TMPV.NS** | ₹259.90 | 🔽 Broken Down 🔽 | -9.0/100 | 55 | ❌ No | 1.9× | — |
+| **WIPRO.NS** | ₹190.55 | 🔽 Broken Down 🔽 | -11.2/100 | 63 | ❌ No | 1.1× | — |
+| **INFY.NS** | ₹1,151.80 | 🔽 Broken Down 🔽 | -12.0/100 | 47 | ❌ No | 1.9× | — |
+| **ICICIBANK.NS** | ₹1,635.80 | 🔽 Broken Down 🔽 | -12.6/100 | 36 | ❌ No | 2.7× | — |
+| **TCS.NS** | ₹2,500.00 | 🔽 Broken Down 🔽 | -15.6/100 | 28 | ❌ No | 1.8× | — |
+| **HDFCBANK.NS** | ₹862.00 | 🔽 Broken Down 🔽 | -17.0/100 | 53 | ❌ No | 0.5× | — |
 | **SBIN.NS** | ₹1,115.70 | 🔽 Broken Down 🔽 | -19.6/100 | 34 | ❌ No | 1.4× | — |
-| **RELIANCE.NS** | ₹1,337.90 | 🔽 Broken Down 🔽 | -20.0/100 | 46 | ❌ No | 0.7× | — |
-| **HDFCBANK.NS** | ₹861.15 | 🔽 Broken Down 🔽 | -20.0/100 | 45 | ❌ No | 0.5× | — |
+| **RELIANCE.NS** | ₹1,335.70 | 🔽 Broken Down 🔽 | -20.0/100 | 42 | ❌ No | 0.6× | — |
 | **AXISBANK.NS** | ₹1,407.80 | 🔽 Broken Down 🔽 | -20.0/100 | 43 | ❌ No | 0.8× | — |
+| **POWERGRID.NS** | ₹265.00 | 🔽 Broken Down 🔽 | -23.2/100 | 45 | ❌ No | 0.4× | — |
 
 ---
 
