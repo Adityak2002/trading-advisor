@@ -1,21 +1,17 @@
 # 🤖 Gemini AI Insights
 
-Here is a high-level summary of the intraday trading report:
-
-### 🌐 Market Context
-* **Bullish Momentum in Heavyweights:** Banking stocks (**ICICIBANK**, **SBIN**) and **RELIANCE** saw strong volume breakouts above their opening price ranges today.
-* **Mixed Participation:** While major financial and energy stocks outperformed, tech stocks (**INFY**, **TCS**) remained range-bound, and consumer finance (**BAJFINANCE**) hit lower breakdown levels.
+Here is a high-level, actionable summary of the intraday report:
 
 ---
 
-### 🎯 Top Stocks to Watch (Setup Candidates)
-* **RELIANCE.NS:** Strongest combined
+### 📌 **Market Context**
+* **Overall Sentiment:** Mixed-to-bullish. Heavy
 
 ---
 
 # 📈 Intraday Report — 2026-12-04
 
-> Auto-generated at **20:56 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:11 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
