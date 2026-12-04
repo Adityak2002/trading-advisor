@@ -1,17 +1,37 @@
 # 🤖 Gemini AI Insights
 
-Here is a high-level, actionable summary of the intraday report:
+### 📊 Market Analysis Summary: 2026-12-04
 
----
+The market shows strong bullish intent with several key stocks clearing their opening range. However, the system is currently in a "wait-and-see" mode as it filters for the highest-probability setups.
 
-### 📌 **Market Context**
-* **Overall Sentiment:** Mixed-to-bullish. Heavy
+#### **Market Context**
+*   **Bullish Bias:** Multiple heavyweights (ICICI Bank, Reliance, SBIN) have broken above their opening highs with significant volume.
+*   **Momentum:** Wipro and INFY are showing the strongest internal momentum, though they are still consolidating within their initial ranges.
+*   **Volume Confirmation:** High volume surges in banking stocks suggest institutional interest, validating the breakout potential.
+
+#### **Top Entry Candidates (Watchlist)**
+*   **ICICIBANK.NS:** Strong breakout with 3.4× volume. High priority if momentum sustains.
+*   **RELIANCE.NS:** Solid breakout with 4.5× volume; currently the most balanced setup.
+*   **SBIN.NS:** Massive volume surge (5.4×), indicating aggressive buying pressure.
+*   **WIPRO.NS:** Highest momentum score (80.7), though volume is currently light (1.1×).
+
+#### **Critical Warnings & Risk Management**
+*   **No Active Trades:** The system has not triggered an entry yet. Do not force trades; wait for the specific volume/price criteria to align.
+*   **Strict Risk Cap:** Limit losses to **₹100 per trade** (2% of capital). Never exceed 2 concurrent positions.
+*   **Exit Discipline:** 
+    *   **Stop Loss:** Hard exit at -0.4%.
+    *   **Profit Taking:** Target +1.2% with a trailing stop triggered at +0.5%.
+    *   **Hard Deadline:** All positions **must** be closed by 15:10 IST. No exceptions.
+
+***
+
+**Analyst Note:** *The market is currently in a "setup" phase. Focus on the banking sector (ICICI/SBIN) for the highest volume-backed moves, but ensure the 1.8× volume threshold is met before entering.*
 
 ---
 
 # 📈 Intraday Report — 2026-12-04
 
-> Auto-generated at **22:11 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **23:14 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
