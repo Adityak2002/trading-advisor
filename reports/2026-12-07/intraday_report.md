@@ -1,15 +1,15 @@
 # 🤖 Gemini AI Insights
 
-Here is a high-level summary of the intraday trading report:
+Here is your executive summary of today's intraday trading report:
 
-### 📊 Market Context
-* **Overall Bias:** Mildly bullish. All monitored stocks are trading above their daily
+### 🌐 Market Context
+* **Market Status:** Selective momentum. While several major stocks broke out of their 15-
 
 ---
 
 # 📈 Intraday Report — 2026-12-07
 
-> Auto-generated at **20:01 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:05 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
