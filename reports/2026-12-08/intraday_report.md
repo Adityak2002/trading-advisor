@@ -1,29 +1,21 @@
 # 🤖 Gemini AI Insights
 
-### **📈 Market Executive Summary: Dec 08, 2026**
+Here is a high-level, actionable summary of today’s intraday trading report:
 
-#### **🌍 Market Context**
-The market is currently showing a **bearish-to-neutral bias**. While a few IT stocks are attempting to break out, heavyweights like **Reliance, SBI, and Adani Enterprises** have "Broken Down" below their opening ranges, signaling overall selling pressure in the broader market.
+### 🌐 Market Context
+* **Weak to Mixed Tone:** Heavyweight stocks (Reliance, Axis Bank, State Bank of India, Adani Enterprises) broke **below** their opening range, signaling selling pressure across key sectors.
+* **Lack of Strong Buying:** Out of 12 watchlist stocks, only 3 managed to break above their morning high, but none met the full set of technical criteria required to trigger a trade.
 
-#### **🚀 Top Entry Candidates (On Watch)**
-No stocks have met the strict "Buy" criteria yet, but two are nearing the trigger point:
-*   **TCS.NS:** The strongest candidate. It has broken above its opening high and is trading above its average price. **Missing Link:** Needs a higher volume surge (currently 1.4x, needs 1.8x) to confirm the move.
-*   **WIPRO.NS:** Also showing a breakout above the opening range. **Missing Link:** Momentum is weak (40/100) and volume is low.
-*   **INFY.NS:** High volume (2.1x) is present, but the price is struggling to stay above the average. **Avoid** until price stability improves.
+---
 
-#### **⚠️ Critical Warnings & Action Plan**
-*   **No Active Signals:** Do **not** force a trade. The system is currently in "Wait and Watch" mode because the required volume surge (1.8x) hasn't aligned with price action.
-*   **Volume is Key:** Today’s breakouts lack "conviction." Without the 1.8x volume surge, these breakouts are likely "bull traps" (fake moves).
-*   **Strict Discipline:** 
-    *   Max **2 trades** only.
-    *   If a trade triggers, the **Stop Loss is non-negotiable** at ₹100 (2% of capital).
-    *   All positions **must close by 15:10 IST**—do not carry any risk into tomorrow.
+### 🎯 Top Candidates & Entry Status
+* **Active Buy Signals:** **NONE.** No stocks satisfied both the volume surge (≥1.8x) and price location requirements
 
 ---
 
 # 📈 Intraday Report — 2026-12-08
 
-> Auto-generated at **20:35 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:39 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
