@@ -1,21 +1,28 @@
 # 🤖 Gemini AI Insights
 
-Here is a high-level, actionable summary of today’s intraday trading report:
+### 📊 Market Snapshot: Dec 8, 2026
 
-### 🌐 Market Context
-* **Weak to Mixed Tone:** Heavyweight stocks (Reliance, Axis Bank, State Bank of India, Adani Enterprises) broke **below** their opening range, signaling selling pressure across key sectors.
-* **Lack of Strong Buying:** Out of 12 watchlist stocks, only 3 managed to break above their morning high, but none met the full set of technical criteria required to trigger a trade.
+The market is currently showing **bearish leanings**. While a few tech stocks are attempting to break higher, heavyweights like Reliance, SBI, and Axis Bank have broken *below* their opening ranges, signaling overall selling pressure.
 
----
+### 🚀 Top Entry Candidates (Watchlist)
+No stocks have triggered a "Perfect Buy" yet, but two are close. **Wait for confirmation** before entering:
 
-### 🎯 Top Candidates & Entry Status
-* **Active Buy Signals:** **NONE.** No stocks satisfied both the volume surge (≥1.8x) and price location requirements
+*   **TCS.NS (The Leader):** Has broken above its opening high and is holding steady. 
+    *   *Missing Link:* Needs a bigger volume surge (currently 1.4x; needs 1.8x) to confirm big players are buying.
+*   **INFY.NS (The Wildcard):** Showing massive volume (2.1x), which is great.
+    *   *Missing Link:* The price is still below its daily average. Avoid this until the price climbs and stays above ₹1,240.
+*   **WIPRO.NS (Weak Breakout):** Technically "broken out," but volume is very low. High risk of a "fake-out."
+
+### ⚠️ Critical Warnings & Action Plan
+*   **Patience is Profit:** There are **zero active buy signals** right now. Do not force a trade just to be in the market.
+*   **Strict Exit:** All positions **must be closed by 15:10 IST**. Do not hold anything overnight, regardless of profit or loss.
+*   **Risk
 
 ---
 
 # 📈 Intraday Report — 2026-12-08
 
-> Auto-generated at **21:39 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **23:00 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
