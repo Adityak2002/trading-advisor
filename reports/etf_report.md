@@ -1,49 +1,46 @@
 # 🤖 Gemini AI Insights
 
-Here is your high-level actionable summary of today’s trading report:
+### 📊 Market Summary — December 8, 2026
 
-### 🌍 Market Context
-* **Overall Stance:** 🟡 **Mildly Bearish (Exercise Caution)** — Stay light on capital deployment.
-* **Mixed Signals:** Strong domestic performance (Nifty **+0.86%**) is undermined by heavy tech-led sell-offs overnight in the US (NASDAQ **-2.37%**, S&P 500 **-1.47%**).
-* **Position Sizing:** India VIX at **15.06** suggests moderate market volatility; keep future order sizes capped at **70%** of standard allocation.
-* **Currency Impact:** USD/INR rising (**+0.50%**) provides a slight tailwind for INR-denominated international ETFs.
+**Market Context: Mixed Signals**
+*   **Domestic Calm:** The Nifty 50 is flat (+0.06%), and the India VIX (Fear Index) has dropped to 14.43. This suggests low immediate panic in the Indian market.
+*   **Global Drag:** Overnight US markets were weak, with the NASDAQ falling -1.49%. This typically creates a "gap down" or bearish pressure on Indian Tech and International ETFs.
+*   **Currency Headwind:** The USD/INR dropped significantly (-0.48%). A weaker dollar reduces the returns on international ETFs like MAFANG or Hang Seng.
 
----
+**Top Entry Candidates (Monitoring Only)**
+*   **No Active Buys:** No assets currently meet the "Oversold" criteria (RSI < 38 + High Volume). We remain **100% in cash**.
+*   **HNGSNGBEES (Hang Seng):** The top watch candidate, but it needs a deeper price correction and a surge in volume before entry.
+*   **HDFCAMC:** Showing signs of cooling off, but the "buy signal" hasn't triggered yet.
 
-### 🎯 Entry Candidates
-* **Current Action:** ⏸ **No Trade / Stay in Cash**
-* **Status:** **0 out of 2** max positions filled. All ₹10,000 capital remains idle as no assets meet entry criteria (oversold RSI < 38 with a volume spike).
-* **Top 3 to Watch (Not Yet Ready):**
-  1. **OILIETF.NS** — Score: 19.4 *(RSI is 44; needs to drop below 38)*
-  2. **HDFCAMC.NS** — Score:
+**Critical Warnings & Action Plan**
+*   **⚠️
 
 ---
 
-# 📊 ETF/MF Daily Report — 2026-12-07
-> *Auto-generated at 18:25 IST | Daily 08:30 IST*  
+# 📊 ETF/MF Daily Report — 2026-12-08
+> *Auto-generated at 19:34 IST | Daily 08:30 IST*  
 > *Strategy: Oversold Bounce | Capital: ₹10,000 | Hold: ~10 days | Manual execution on Groww*
 
 ---
 ## 🌍 Market Context
 
-**Overall Signal:** 🟡 Mildly Bearish — Prefer staying light
+**Overall Signal:** 🟡 Mildly Bullish — Proceed with caution
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,921.20 | 📈 +0.86% |
-| India VIX | 15.06 | 📈 +0.00% |
-| S&P 500 (overnight) | 7,297.07 | 📉 -1.47% |
-| NASDAQ | 24,186.78 | 📉 -2.37% |
-| WTI Crude Oil | $83.09 | 📉 -0.07% |
-| USD / INR | 92.7150 | 📈 +0.50% |
+| Nifty 50 | 25,935.35 | 📈 +0.06% |
+| India VIX | 14.43 | 📉 -3.53% |
+| S&P 500 (overnight) | 7,222.54 | 📉 -1.02% |
+| NASDAQ | 23,826.04 | 📉 -1.49% |
+| WTI Crude Oil | $82.26 | 📈 +0.82% |
+| USD / INR | 92.5250 | 📉 -0.48% |
 
 **Key Factors:**
-- VIX 15.1 — Moderate 🟡 (70% sizing)
-- S&P 500 -1.47% — Negative overnight cues 📉
-- NASDAQ -2.37% — Tech bearish
-- Nifty +0.86% — Domestic market bullish
-- WTI Crude $83.09 (-0.07%) — Neutral for OILIETF
-- USD/INR 92.72 (+0.504%) — Dollar rising → intl ETFs gain in INR terms 📈
+- VIX 14.4 — Low fear 🟢 (full sizing)
+- S&P 500 -1.02% — Negative overnight cues 📉
+- NASDAQ -1.49% — Tech bearish
+- WTI Crude $82.26 (+0.82%) — Neutral for OILIETF
+- USD/INR 92.53 (-0.482%) — Dollar weakening → intl ETFs headwind
 
 ---
 ## 💼 Portfolio Status — ETF/MF Swing
@@ -71,11 +68,11 @@ Here is your high-level actionable summary of today’s trading report:
 
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| OILIETF.NS | 19.4 | RSI=44 (need <38) · VolZ=-1.1 (need ≥1.5) · Score=19 (need ≥40) |
-| HDFCAMC.NS | 15.8 | RSI=48 (need <38) · VolZ=-1.1 (need ≥1.5) · Score=16 (need ≥40) |
-| CANBK.NS | 15.0 | RSI=53 (need <38) · VolZ=-0.5 (need ≥1.5) · Score=15 (need ≥40) |
-| MAFANG.NS | 12.0 | RSI=56 (need <38) · VolZ=-0.7 (need ≥1.5) · Score=12 (need ≥40) |
-| AUTOBEES.NS | 10.8 | RSI=56 (need <38) · VolZ=-0.6 (need ≥1.5) · Score=11 (need ≥40) |
+| HNGSNGBEES.NS | 26.5 | RSI=52 (need <38) · Below EMA50 · VolZ=-0.9 (need ≥1.5) · Score=26 (need ≥40) |
+| HDFCAMC.NS | 24.0 | RSI=40 (need <38) · VolZ=-0.3 (need ≥1.5) · Score=24 (need ≥40) |
+| OILIETF.NS | 21.9 | RSI=48 (need <38) · VolZ=-0.1 (need ≥1.5) · Score=22 (need ≥40) |
+| CANBK.NS | 16.5 | RSI=48 (need <38) · VolZ=0.1 (need ≥1.5) · Score=16 (need ≥40) |
+| UNIONBANK.NS | 16.5 | RSI=54 (need <38) · VolZ=-0.4 (need ≥1.5) · Score=16 (need ≥40) |
 
 ---
 ## 📰 News & Sentiment
@@ -87,27 +84,27 @@ Here is your high-level actionable summary of today’s trading report:
 
 | # | Ticker | Score | RSI | EMA | Vol-Z | 52W High | Action |
 |---|--------|-------|-----|-----|-------|----------|--------|
-| 1 | OILIETF.NS | 19.4 | 44 | 🟢 | -1.1 | -1.5% | ⏸ Skip |
-| 2 | HDFCAMC.NS | 15.8 | 48 | 🟢 | -1.1 | -6.1% | ⏸ Skip |
-| 3 | CANBK.NS | 15.0 | 53 | 🟢 | -0.5 | -3.5% | ⏸ Skip |
-| 4 | MAFANG.NS | 12.0 | 56 | 🟢 | -0.7 | -18.0% | ⏸ Skip |
-| 5 | AUTOBEES.NS | 10.8 | 56 | 🟢 | -0.6 | -5.7% | ⏸ Skip |
-| 6 | IREDA.NS | 10.8 | 57 | 🟢 | -0.6 | -7.5% | ⏸ Skip |
-| 7 | PSUBNKBEES.NS | 10.0 | 60 | 🟢 | -0.2 | -2.1% | ⏸ Skip |
-| 8 | UNIONBANK.NS | 10.0 | 56 | 🟢 | 0.3 | -3.0% | ⏸ Skip |
-| 9 | SUZLON.NS | 7.2 | 28 | 🔴 | -1.2 | -41.2% | ⏸ Skip |
-| 10 | BANKBEES.NS | 7.0 | 61 | 🟢 | -1.1 | -0.8% | ⏸ Skip |
-| 11 | JUNIORBEES.NS | 2.5 | 59 | 🟢 | -0.8 | -1.7% | ⏸ Skip |
-| 12 | NHPC.NS | -1.8 | 65 | 🟢 | -1.0 | -3.8% | ⏸ Skip |
-| 13 | TATAPOWER.NS | -3.0 | 35 | 🔴 | -1.0 | -18.4% | ⏸ Skip |
-| 14 | ITETF.NS | -4.8 | 68 | 🟢 | 1.6 | 0.0% | ⏸ Skip |
-| 15 | BANKBARODA.NS | -6.2 | 68 | 🟢 | -0.8 | 0.0% | ⏸ Skip |
-| 16 | RVNL.NS | -15.5 | 39 | 🔴 | -0.7 | -24.6% | ⏸ Skip |
-| 17 | HNGSNGBEES.NS | -19.2 | 48 | 🔴 | -0.9 | -12.1% | ⏸ Skip |
-| 18 | RECLTD.NS | -19.2 | 48 | 🔴 | -0.9 | -19.3% | ⏸ Skip |
-| 19 | ABFRL.NS | -19.2 | 48 | 🔴 | -0.5 | -40.1% | ⏸ Skip |
-| 20 | IRFC.NS | -20.5 | 43 | 🔴 | -0.6 | -19.5% | ⏸ Skip |
-| 21 | PHARMABEES.NS | -23.5 | 90 | 🟢 | -0.2 | 0.0% | ⏸ Skip |
+| 1 | HNGSNGBEES.NS | 26.5 | 52 | 🟢 | -0.9 | -11.2% | 👀 Watch |
+| 2 | HDFCAMC.NS | 24.0 | 40 | 🟢 | -0.3 | -6.7% | 👀 Watch |
+| 3 | OILIETF.NS | 21.9 | 48 | 🟢 | -0.1 | -1.1% | 👀 Watch |
+| 4 | CANBK.NS | 16.5 | 48 | 🟢 | 0.1 | -4.3% | ⏸ Skip |
+| 5 | UNIONBANK.NS | 16.5 | 54 | 🟢 | -0.4 | -3.0% | ⏸ Skip |
+| 6 | IREDA.NS | 12.2 | 56 | 🟢 | -0.6 | -7.4% | ⏸ Skip |
+| 7 | PSUBNKBEES.NS | 11.5 | 56 | 🟢 | -0.5 | -1.9% | ⏸ Skip |
+| 8 | AUTOBEES.NS | 11.5 | 57 | 🟢 | 0.1 | -4.6% | ⏸ Skip |
+| 9 | MAFANG.NS | 8.5 | 60 | 🟢 | -1.0 | -18.5% | ⏸ Skip |
+| 10 | JUNIORBEES.NS | 7.0 | 61 | 🟢 | -0.3 | -1.5% | ⏸ Skip |
+| 11 | SUZLON.NS | 6.5 | 30 | 🔴 | 0.2 | -41.2% | ⏸ Skip |
+| 12 | BANKBEES.NS | 4.0 | 59 | 🟢 | -0.8 | -0.5% | ⏸ Skip |
+| 13 | IRFC.NS | 0.2 | 40 | 🔴 | -0.5 | -19.6% | ⏸ Skip |
+| 14 | TATAPOWER.NS | -1.5 | 35 | 🔴 | -0.8 | -18.8% | ⏸ Skip |
+| 15 | BANKBARODA.NS | -1.8 | 65 | 🟢 | -0.4 | 0.0% | ⏸ Skip |
+| 16 | NHPC.NS | -4.8 | 68 | 🟢 | -0.6 | -3.0% | ⏸ Skip |
+| 17 | ITETF.NS | -10.8 | 70 | 🟢 | 0.1 | 0.0% | ⏸ Skip |
+| 18 | PHARMABEES.NS | -13.0 | 89 | 🟢 | -0.3 | 0.0% | ⏸ Skip |
+| 19 | RVNL.NS | -14.0 | 40 | 🔴 | -0.6 | -23.9% | ⏸ Skip |
+| 20 | RECLTD.NS | -14.8 | 47 | 🔴 | -0.1 | -19.7% | ⏸ Skip |
+| 21 | ABFRL.NS | -17.8 | 54 | 🔴 | -0.6 | -39.8% | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — ETF/MF Swing (Closed Trades)
@@ -115,6 +112,6 @@ Here is your high-level actionable summary of today’s trading report:
 *No closed trades yet — performance data will populate after first trade cycle.*
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-07 18:25 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-08 19:34 IST*  
 *Mode: ETF/MF Swing | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
