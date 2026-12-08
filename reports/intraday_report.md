@@ -1,12 +1,29 @@
 # 🤖 Gemini AI Insights
 
-AI Summary unavailable (All Gemini models failed).
+### **📈 Market Executive Summary: Dec 08, 2026**
+
+#### **🌍 Market Context**
+The market is currently showing a **bearish-to-neutral bias**. While a few IT stocks are attempting to break out, heavyweights like **Reliance, SBI, and Adani Enterprises** have "Broken Down" below their opening ranges, signaling overall selling pressure in the broader market.
+
+#### **🚀 Top Entry Candidates (On Watch)**
+No stocks have met the strict "Buy" criteria yet, but two are nearing the trigger point:
+*   **TCS.NS:** The strongest candidate. It has broken above its opening high and is trading above its average price. **Missing Link:** Needs a higher volume surge (currently 1.4x, needs 1.8x) to confirm the move.
+*   **WIPRO.NS:** Also showing a breakout above the opening range. **Missing Link:** Momentum is weak (40/100) and volume is low.
+*   **INFY.NS:** High volume (2.1x) is present, but the price is struggling to stay above the average. **Avoid** until price stability improves.
+
+#### **⚠️ Critical Warnings & Action Plan**
+*   **No Active Signals:** Do **not** force a trade. The system is currently in "Wait and Watch" mode because the required volume surge (1.8x) hasn't aligned with price action.
+*   **Volume is Key:** Today’s breakouts lack "conviction." Without the 1.8x volume surge, these breakouts are likely "bull traps" (fake moves).
+*   **Strict Discipline:** 
+    *   Max **2 trades** only.
+    *   If a trade triggers, the **Stop Loss is non-negotiable** at ₹100 (2% of capital).
+    *   All positions **must close by 15:10 IST**—do not carry any risk into tomorrow.
 
 ---
 
-# 📈 Intraday Report — 2026-12-07
+# 📈 Intraday Report — 2026-12-08
 
-> Auto-generated at **23:35 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:35 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -23,18 +40,18 @@ AI Summary unavailable (All Gemini models failed).
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **BAJFINANCE.NS** | ₹1,080.10 | 🔼 Broken Out 🔼 | 32.6/100 | 73 | ✅ Yes | 3.4× | — |
-| **INFY.NS** | ₹1,220.00 | 🔼 Broken Out 🔼 | 30.9/100 | 43 | ✅ Yes | 5.0× | — |
-| **TCS.NS** | ₹2,658.00 | 🔼 Broken Out 🔼 | 25.2/100 | 51 | ✅ Yes | 1.2× | — |
-| **POWERGRID.NS** | ₹264.50 | 🔼 Broken Out 🔼 | 15.6/100 | 92 | ✅ Yes | 1.0× | — |
-| **WIPRO.NS** | ₹201.15 | ▶ Inside Range ▶ | 11.4/100 | 58 | ✅ Yes | — | — |
-| **AXISBANK.NS** | ₹1,442.30 | ▶ Inside Range ▶ | 10.6/100 | 66 | ✅ Yes | — | — |
-| **ICICIBANK.NS** | ₹1,657.00 | ▶ Inside Range ▶ | 10.5/100 | 63 | ✅ Yes | — | — |
-| **TMPV.NS** | ₹259.40 | ▶ Inside Range ▶ | 9.6/100 | 74 | ✅ Yes | — | — |
-| **RELIANCE.NS** | ₹1,333.30 | ▶ Inside Range ▶ | 9.0/100 | 62 | ✅ Yes | — | — |
-| **HDFCBANK.NS** | ₹867.20 | ▶ Inside Range ▶ | 6.3/100 | 70 | ✅ Yes | — | — |
-| **ADANIENT.NS** | ₹2,613.90 | ▶ Inside Range ▶ | 6.1/100 | 74 | ✅ Yes | — | — |
-| **SBIN.NS** | ₹1,126.90 | ▶ Inside Range ▶ | 1.4/100 | 76 | ✅ Yes | — | — |
+| **TCS.NS** | ₹2,673.00 | 🔼 Broken Out 🔼 | 22.1/100 | 53 | ✅ Yes | 1.4× | — |
+| **WIPRO.NS** | ₹201.03 | 🔼 Broken Out 🔼 | 14.7/100 | 40 | ✅ Yes | 0.9× | — |
+| **ICICIBANK.NS** | ₹1,665.20 | ▶ Inside Range ▶ | 8.2/100 | 64 | ❌ No | — | — |
+| **INFY.NS** | ₹1,236.00 | 🔼 Broken Out 🔼 | 2.8/100 | 23 | ❌ No | 2.1× | — |
+| **HDFCBANK.NS** | ₹871.00 | ▶ Inside Range ▶ | -2.4/100 | 41 | ❌ No | — | — |
+| **TMPV.NS** | ₹261.45 | ▶ Inside Range ▶ | -2.7/100 | 43 | ❌ No | — | — |
+| **POWERGRID.NS** | ₹264.00 | ▶ Inside Range ▶ | -2.7/100 | 45 | ❌ No | — | — |
+| **BAJFINANCE.NS** | ₹1,083.30 | ▶ Inside Range ▶ | -6.8/100 | 34 | ❌ No | — | — |
+| **SBIN.NS** | ₹1,127.50 | 🔽 Broken Down 🔽 | -20.0/100 | 47 | ❌ No | 0.9× | — |
+| **ADANIENT.NS** | ₹2,558.50 | 🔽 Broken Down 🔽 | -22.8/100 | 37 | ❌ No | 1.6× | — |
+| **AXISBANK.NS** | ₹1,430.30 | 🔽 Broken Down 🔽 | -23.6/100 | 40 | ❌ No | 0.5× | — |
+| **RELIANCE.NS** | ₹1,323.00 | 🔽 Broken Down 🔽 | -26.8/100 | 20 | ❌ No | 0.9× | — |
 
 ---
 
@@ -48,12 +65,12 @@ AI Summary unavailable (All Gemini models failed).
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| BAJFINANCE.NS | ₹1,080.10 | ₹1073.10 | ₹1060.90 | 73.1 | 🟢 Yes |
-| INFY.NS | ₹1,220.00 | ₹1209.50 | ₹1188.00 | 42.9 | 🟢 Yes |
-| TCS.NS | ₹2,658.00 | ₹2625.30 | ₹2571.40 | 51.4 | 🟢 Yes |
-| POWERGRID.NS | ₹264.50 | ₹263.15 | ₹261.10 | 92.1 | 🟢 Yes |
-| WIPRO.NS | ₹201.15 | ₹201.05 | ₹196.51 | 58.2 | 🟢 Yes |
-| AXISBANK.NS | ₹1,442.30 | ₹1444.10 | ₹1436.80 | 66.4 | 🟢 Yes |
+| TCS.NS | ₹2,673.00 | ₹2655.50 | ₹2609.60 | 53.5 | 🟢 Yes |
+| WIPRO.NS | ₹201.03 | ₹199.73 | ₹196.96 | 40.1 | 🟢 Yes |
+| ICICIBANK.NS | ₹1,665.20 | ₹1665.40 | ₹1660.20 | 64.1 | 🔴 No |
+| INFY.NS | ₹1,236.00 | ₹1219.00 | ₹1201.00 | 22.6 | 🔴 No |
+| HDFCBANK.NS | ₹871.00 | ₹876.90 | ₹867.75 | 40.6 | 🔴 No |
+| TMPV.NS | ₹261.45 | ₹262.70 | ₹260.85 | 43.4 | 🔴 No |
 
 ---
 
