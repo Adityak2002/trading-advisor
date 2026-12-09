@@ -1,28 +1,33 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Snapshot: Dec 8, 2026
+### 📊 Market Summary: 2026-12-09
 
-The market is currently showing **bearish leanings**. While a few tech stocks are attempting to break higher, heavyweights like Reliance, SBI, and Axis Bank have broken *below* their opening ranges, signaling overall selling pressure.
-
-### 🚀 Top Entry Candidates (Watchlist)
-No stocks have triggered a "Perfect Buy" yet, but two are close. **Wait for confirmation** before entering:
-
-*   **TCS.NS (The Leader):** Has broken above its opening high and is holding steady. 
-    *   *Missing Link:* Needs a bigger volume surge (currently 1.4x; needs 1.8x) to confirm big players are buying.
-*   **INFY.NS (The Wildcard):** Showing massive volume (2.1x), which is great.
-    *   *Missing Link:* The price is still below its daily average. Avoid this until the price climbs and stays above ₹1,240.
-*   **WIPRO.NS (Weak Breakout):** Technically "broken out," but volume is very low. High risk of a "fake-out."
-
-### ⚠️ Critical Warnings & Action Plan
-*   **Patience is Profit:** There are **zero active buy signals** right now. Do not force a trade just to be in the market.
-*   **Strict Exit:** All positions **must be closed by 15:10 IST**. Do not hold anything overnight, regardless of profit or loss.
-*   **Risk
+The market is currently in a **consolidation phase**. Most watchlist stocks are trading within their initial 15-minute opening range, indicating indecision. No stocks have met the strict "Volume Surge" criteria required for a high-probability breakout entry today.
 
 ---
 
-# 📈 Intraday Report — 2026-12-08
+### 🎯 Top Entry Candidates (Watchlist)
+Keep these on your radar for a potential breakout above the "Opening High":
 
-> Auto-generated at **23:00 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+*   **RELIANCE.NS:** Strongest momentum (86.3). Needs a clean break above **₹1,326.00** with high volume to trigger.
+*   **POWERGRID.NS:** High momentum (78.3) and currently testing the opening high (**₹267.35**).
+*   **HDFCBANK.NS:** Solid momentum (70.0). Watch for a move above **₹872.50**.
+
+---
+
+### ⚠️ Critical Warnings & Rules
+*   **No "Blind" Entries:** Do not enter unless the price breaks the opening high **AND** volume is at least 1.8× the average.
+*   **Strict Risk Cap:** You are limited to a **₹100 loss per trade**. If the price hits your stop loss (-0.4%), exit immediately—do not hope for a reversal.
+*   **The 15:10 Rule:** All positions must be closed by **15:10 IST**. Do not hold anything overnight.
+*   **Avoid:** Ignore stocks currently breaking *down* (e.g., TMPV, ICICIBANK, ADANIENT) as they do not fit your "Opening Price Breakout" (Long-only) strategy.
+
+**Bottom Line:** The market is quiet. Stay patient and wait for the volume surge before committing capital.
+
+---
+
+# 📈 Intraday Report — 2026-12-09
+
+> Auto-generated at **23:02 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -39,18 +44,18 @@ No stocks have triggered a "Perfect Buy" yet, but two are close. **Wait for conf
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **TCS.NS** | ₹2,673.00 | 🔼 Broken Out 🔼 | 22.1/100 | 53 | ✅ Yes | 1.4× | — |
-| **WIPRO.NS** | ₹201.03 | 🔼 Broken Out 🔼 | 14.7/100 | 40 | ✅ Yes | 0.9× | — |
-| **ICICIBANK.NS** | ₹1,665.20 | ▶ Inside Range ▶ | 8.2/100 | 64 | ❌ No | — | — |
-| **INFY.NS** | ₹1,236.00 | 🔼 Broken Out 🔼 | 2.8/100 | 23 | ❌ No | 2.1× | — |
-| **HDFCBANK.NS** | ₹871.00 | ▶ Inside Range ▶ | -2.4/100 | 41 | ❌ No | — | — |
-| **TMPV.NS** | ₹261.45 | ▶ Inside Range ▶ | -2.7/100 | 43 | ❌ No | — | — |
-| **POWERGRID.NS** | ₹264.00 | ▶ Inside Range ▶ | -2.7/100 | 45 | ❌ No | — | — |
-| **BAJFINANCE.NS** | ₹1,083.30 | ▶ Inside Range ▶ | -6.8/100 | 34 | ❌ No | — | — |
-| **SBIN.NS** | ₹1,127.50 | 🔽 Broken Down 🔽 | -20.0/100 | 47 | ❌ No | 0.9× | — |
-| **ADANIENT.NS** | ₹2,558.50 | 🔽 Broken Down 🔽 | -22.8/100 | 37 | ❌ No | 1.6× | — |
-| **AXISBANK.NS** | ₹1,430.30 | 🔽 Broken Down 🔽 | -23.6/100 | 40 | ❌ No | 0.5× | — |
-| **RELIANCE.NS** | ₹1,323.00 | 🔽 Broken Down 🔽 | -26.8/100 | 20 | ❌ No | 0.9× | — |
+| **INFY.NS** | ₹1,254.50 | 🔼 Broken Out 🔼 | 24.7/100 | 50 | ✅ Yes | 1.1× | — |
+| **POWERGRID.NS** | ₹267.40 | ▶ Inside Range ▶ | 5.9/100 | 78 | ✅ Yes | — | — |
+| **WIPRO.NS** | ₹203.50 | ▶ Inside Range ▶ | 3.0/100 | 34 | ✅ Yes | — | — |
+| **HDFCBANK.NS** | ₹865.75 | ▶ Inside Range ▶ | 2.5/100 | 70 | ✅ Yes | — | — |
+| **RELIANCE.NS** | ₹1,320.40 | ▶ Inside Range ▶ | 0.3/100 | 86 | ✅ Yes | — | — |
+| **TCS.NS** | ₹2,699.70 | ▶ Inside Range ▶ | -0.8/100 | 11 | ❌ No | — | — |
+| **TMPV.NS** | ₹259.70 | 🔽 Broken Down 🔽 | -2.2/100 | 66 | ❌ No | 3.2× | — |
+| **BAJFINANCE.NS** | ₹1,084.70 | ▶ Inside Range ▶ | -4.1/100 | 57 | ❌ No | — | — |
+| **SBIN.NS** | ₹1,127.50 | ▶ Inside Range ▶ | -4.5/100 | 47 | ❌ No | — | — |
+| **ICICIBANK.NS** | ₹1,659.80 | 🔽 Broken Down 🔽 | -17.0/100 | 57 | ❌ No | 0.6× | — |
+| **AXISBANK.NS** | ₹1,422.00 | 🔽 Broken Down 🔽 | -17.0/100 | 58 | ❌ No | 0.7× | — |
+| **ADANIENT.NS** | ₹2,514.10 | 🔽 Broken Down 🔽 | -26.8/100 | 36 | ❌ No | 0.6× | — |
 
 ---
 
@@ -64,12 +69,12 @@ No stocks have triggered a "Perfect Buy" yet, but two are close. **Wait for conf
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| TCS.NS | ₹2,673.00 | ₹2655.50 | ₹2609.60 | 53.5 | 🟢 Yes |
-| WIPRO.NS | ₹201.03 | ₹199.73 | ₹196.96 | 40.1 | 🟢 Yes |
-| ICICIBANK.NS | ₹1,665.20 | ₹1665.40 | ₹1660.20 | 64.1 | 🔴 No |
-| INFY.NS | ₹1,236.00 | ₹1219.00 | ₹1201.00 | 22.6 | 🔴 No |
-| HDFCBANK.NS | ₹871.00 | ₹876.90 | ₹867.75 | 40.6 | 🔴 No |
-| TMPV.NS | ₹261.45 | ₹262.70 | ₹260.85 | 43.4 | 🔴 No |
+| INFY.NS | ₹1,254.50 | ₹1245.50 | ₹1226.40 | 50.0 | 🟢 Yes |
+| POWERGRID.NS | ₹267.40 | ₹267.35 | ₹263.40 | 78.3 | 🟢 Yes |
+| WIPRO.NS | ₹203.50 | ₹204.13 | ₹200.37 | 33.7 | 🟢 Yes |
+| HDFCBANK.NS | ₹865.75 | ₹872.50 | ₹864.50 | 70.0 | 🟢 Yes |
+| RELIANCE.NS | ₹1,320.40 | ₹1326.00 | ₹1319.50 | 86.3 | 🟢 Yes |
+| TCS.NS | ₹2,699.70 | ₹2702.50 | ₹2676.00 | 11.1 | 🔴 No |
 
 ---
 
