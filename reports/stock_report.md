@@ -1,37 +1,16 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Snapshot: 2026-12-12
-
-The market is showing a **divergent trend**: while the Nifty is cooling off (-0.94%), global tech sentiment (NASDAQ +1.09%) remains robust. With the VIX at a low 14.5, volatility is contained, making it a stable environment for selective momentum entries.
+Here is your high-level executive summary and action plan for today's trading session:
 
 ---
 
-### 🎯 Top Entry Candidates
-*Capital allocation is split between two high-potential stocks:*
-
-*   **BAJFINANCE (Score: 79.8/100)**
-    *   **The Setup:** Strong momentum pullback; currently trading right at the 21-day moving average.
-    *   **Action:** Buy 6 shares (~₹6,440).
-    *   **Targets:** Exit at **₹1,180.74** (Profit) or **₹996.94** (Stop-Loss).
-*   **CDSL (Score: 69.8/100)**
-    *   **The Setup:** Solid trend alignment with healthy volume stability.
-    *   **Action:** Buy 4 shares (~₹5,735).
-    *   **Targets:** Exit at **₹1,577.29** (Profit) or **₹1,333.56** (Stop-Loss).
-
----
-
-### ⚠️ Critical Warnings & Strategy Notes
-*   **Capital Constraint:** You have ₹10,000 available, but the combined cost of these two trades is ~₹12,175. **You must choose one** or scale down the quantity of both to fit your ₹10,000 limit.
-*   **Execution:** Always use **GTT (Good Till Triggered) orders** on Groww immediately after buying to automate your profit-taking and loss-cutting.
-*   **Market Risk:** Domestic sentiment is currently bearish (-0.94%). If Nifty breaks lower, tighten your stop-losses.
-*   **Performance Check:** Your previous trade resulted in a loss (-₹243.50). Ensure you strictly adhere to the stop-loss levels provided to prevent compounding losses.
-
-***Disclaimer:** This is an automated analysis. Markets are unpredictable; ensure you verify these levels on your trading platform before executing.*
+### 🟢 Market Context
+* **Overall Bias:** **Bullish.** Great conditions for
 
 ---
 
 # 📈 Stock Delivery Report — 2026-12-12
-> *Auto-generated at 06:28 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 08:30 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
@@ -41,18 +20,18 @@ The market is showing a **divergent trend**: while the Nifty is cooling off (-0.
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,719.45 | 📉 -0.94% |
-| India VIX | 14.52 | 📈 +0.48% |
+| Nifty 50 | 25,921.80 | 📈 +0.79% |
+| India VIX | 14.85 | 📈 +2.27% |
 | S&P 500 (overnight) | 7,066.17 | 📈 +0.28% |
 | NASDAQ | 23,587.96 | 📈 +1.09% |
 | WTI Crude Oil | $76.95 | 📉 -6.05% |
 | USD / INR | 92.7460 | 📈 +0.27% |
 
 **Key Factors:**
-- VIX 14.5 — Low fear 🟢 (full sizing)
+- VIX 14.8 — Low fear 🟢 (full sizing)
 - S&P 500 +0.28% — Neutral
 - NASDAQ +1.09% — Tech bullish (N100/MAFANG +ve)
-- Nifty -0.94% — Domestic market bearish
+- Nifty +0.79% — Domestic market bullish
 - WTI Crude $76.95 (-6.05%) — Bearish for OILIETF 📉
 - USD/INR 92.75 (+0.269%) — Dollar rising → intl ETFs gain in INR terms 📈
 
@@ -85,7 +64,7 @@ Premium, highly stable blue-chip companies suitable for longer holding periods.
 High-growth quality stocks entering a strong pullback/momentum setup.
 
 #### #1 — BAJFINANCE.NS
-**Action Rating:** Strong (Score: 79.8/100)
+**Action Rating:** Strong (Score: 81.2/100)
 
 | Action Details | Value | Notes |
 |---|---|---|
@@ -102,7 +81,7 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 - ✅ Medium-term trend is upward *(EMA21: ₹1,075.93 > EMA50: ₹1,050.02)*
 - ✅ Price is in a good buying zone (near 21-day average) *(distance: -0.24%)*
 - ✅ No panic selling / volume is stable *(Volume multiplier: -2.33)*
-- ✅ Overall setup is strong *(Score: 79.8/100)*
+- ✅ Overall setup is strong *(Score: 81.2/100)*
 - ✅ Overall market trend is stable (Nifty above 20-day average)
 - ✅ Sector is performing well compared to Nifty
 
@@ -113,7 +92,7 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 > 4. Run `python scripts/update_position.py --mode stock` to log this trade
 
 #### #2 — CDSL.NS
-**Action Rating:** Strong (Score: 69.8/100)
+**Action Rating:** Strong (Score: 71.2/100)
 
 | Action Details | Value | Notes |
 |---|---|---|
@@ -130,7 +109,7 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 - ✅ Medium-term trend is upward *(EMA21: ₹1,412.22 > EMA50: ₹1,374.11)*
 - ✅ Price is in a good buying zone (near 21-day average) *(distance: +1.53%)*
 - ✅ No panic selling / volume is stable *(Volume multiplier: -0.30)*
-- ✅ Overall setup is strong *(Score: 69.8/100)*
+- ✅ Overall setup is strong *(Score: 71.2/100)*
 - ✅ Overall market trend is stable (Nifty above 20-day average)
 - ✅ Sector is performing well compared to Nifty
 
@@ -150,17 +129,17 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 
 | # | Ticker | Score | RSI | EMA Align | Near EMA21 | Vol-Z | Action |
 |---|--------|-------|-----|-----------|------------|-------|--------|
-| 1 | BAJFINANCE.NS | 79.8 | 46 | 🟢 | ✅ | -2.3 | 🎯 ENTRY |
-| 2 | CDSL.NS | 69.8 | 52 | 🟢 | ✅ | -0.3 | 🎯 ENTRY |
-| 3 | PIDILITIND.NS | 59.2 | 54 | 🟢 | ✅ | 1.8 | 🎯 ENTRY |
-| 4 | TITAN.NS | 57.8 | 57 | 🟢 | ✅ | -0.2 | 👀 Watch |
-| 5 | ICICIBANK.NS | 51.8 | 57 | 🟢 | ✅ | -0.8 | 👀 Watch |
-| 6 | HDFCBANK.NS | 51.8 | 60 | 🟢 | ✅ | -0.7 | 👀 Watch |
-| 7 | ANGELONE.NS | 17.2 | 74 | 🟢 | — | -0.6 | ⏸ Skip |
-| 8 | HAVELLS.NS | -35.2 | 23 | 🟢 | — | -0.6 | ⏸ Skip |
-| 9 | POLYCAB.NS | -38.2 | 46 | 🔴 | — | -0.5 | ⏸ Skip |
-| 10 | KEI.NS | -44.2 | 45 | 🔴 | — | -0.5 | ⏸ Skip |
-| 11 | RELIANCE.NS | -77.2 | 26 | 🟢 | — | 0.9 | ⏸ Skip |
+| 1 | BAJFINANCE.NS | 81.2 | 46 | 🟢 | ✅ | -2.3 | 🎯 ENTRY |
+| 2 | CDSL.NS | 71.2 | 52 | 🟢 | ✅ | -0.3 | 🎯 ENTRY |
+| 3 | PIDILITIND.NS | 60.8 | 54 | 🟢 | ✅ | 1.8 | 🎯 ENTRY |
+| 4 | TITAN.NS | 59.2 | 57 | 🟢 | ✅ | -0.2 | 👀 Watch |
+| 5 | ICICIBANK.NS | 53.2 | 57 | 🟢 | ✅ | -0.8 | 👀 Watch |
+| 6 | HDFCBANK.NS | 53.2 | 60 | 🟢 | ✅ | -0.7 | 👀 Watch |
+| 7 | ANGELONE.NS | 18.8 | 74 | 🟢 | — | -0.6 | ⏸ Skip |
+| 8 | HAVELLS.NS | -33.8 | 23 | 🟢 | — | -0.6 | ⏸ Skip |
+| 9 | POLYCAB.NS | -36.8 | 46 | 🔴 | — | -0.5 | ⏸ Skip |
+| 10 | KEI.NS | -42.8 | 45 | 🔴 | — | -0.5 | ⏸ Skip |
+| 11 | RELIANCE.NS | -75.8 | 26 | 🟢 | — | 0.9 | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — Stock Delivery (Closed Trades)
@@ -177,6 +156,6 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-12 06:28 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-12 08:30 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
