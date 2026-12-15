@@ -1,33 +1,31 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-09
+Here is your high-level executive summary of the morning report:
 
-The market is currently in a **consolidation phase**. Most watchlist stocks are trading within their initial 15-minute opening range, indicating indecision. No stocks have met the strict "Volume Surge" criteria required for a high-probability breakout entry today.
-
----
-
-### 🎯 Top Entry Candidates (Watchlist)
-Keep these on your radar for a potential breakout above the "Opening High":
-
-*   **RELIANCE.NS:** Strongest momentum (86.3). Needs a clean break above **₹1,326.00** with high volume to trigger.
-*   **POWERGRID.NS:** High momentum (78.3) and currently testing the opening high (**₹267.35**).
-*   **HDFCBANK.NS:** Solid momentum (70.0). Watch for a move above **₹872.50**.
+### 🌐 Market Context
+* **Cautious & Flat:** The market is currently consolidating with no strong upward momentum across the board.
+* **Bearish Tilt:** 5 out of 12 tracked stocks have already broken below their morning lows (e.g., WIPRO, ICICIBANK, BAJFINANCE), while the rest remain trapped in a tight range. 
 
 ---
 
-### ⚠️ Critical Warnings & Rules
-*   **No "Blind" Entries:** Do not enter unless the price breaks the opening high **AND** volume is at least 1.8× the average.
-*   **Strict Risk Cap:** You are limited to a **₹100 loss per trade**. If the price hits your stop loss (-0.4%), exit immediately—do not hope for a reversal.
-*   **The 15:10 Rule:** All positions must be closed by **15:10 IST**. Do not hold anything overnight.
-*   **Avoid:** Ignore stocks currently breaking *down* (e.g., TMPV, ICICIBANK, ADANIENT) as they do not fit your "Opening Price Breakout" (Long-only) strategy.
-
-**Bottom Line:** The market is quiet. Stay patient and wait for the volume surge before committing capital.
+### 🎯 Top Entry Candidates (Watchlist Only)
+* **Active Buy Signals:** **NONE** right now. Hold off on placing any buy orders.
+* **Top Stocks to Watch for a Breakout:**
+  * **TCS.NS** (Trading near top of range at ₹2,633.20 | Breakout target: >₹2,645.50)
+  * **SBIN.NS** (Trading near top of range at ₹1,125.20 | Breakout target: >₹1,128.20)
+  * **ADANIENT.NS** (Trading near top of range at ₹2,472.90 | Breakout target: >₹2,489.00)
+  *(These 3 are showing relative strength by trading above their average intraday price).*
 
 ---
 
-# 📈 Intraday Report — 2026-12-09
+### ⚠️ Critical Warnings & Action Items
+* 🛑 **Do Not Force Trades:** Wait for price to break above the
 
-> Auto-generated at **23:02 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+---
+
+# 📈 Intraday Report — 2026-12-15
+
+> Auto-generated at **10:04 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -44,18 +42,18 @@ Keep these on your radar for a potential breakout above the "Opening High":
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **INFY.NS** | ₹1,254.50 | 🔼 Broken Out 🔼 | 24.7/100 | 50 | ✅ Yes | 1.1× | — |
-| **POWERGRID.NS** | ₹267.40 | ▶ Inside Range ▶ | 5.9/100 | 78 | ✅ Yes | — | — |
-| **WIPRO.NS** | ₹203.50 | ▶ Inside Range ▶ | 3.0/100 | 34 | ✅ Yes | — | — |
-| **HDFCBANK.NS** | ₹865.75 | ▶ Inside Range ▶ | 2.5/100 | 70 | ✅ Yes | — | — |
-| **RELIANCE.NS** | ₹1,320.40 | ▶ Inside Range ▶ | 0.3/100 | 86 | ✅ Yes | — | — |
-| **TCS.NS** | ₹2,699.70 | ▶ Inside Range ▶ | -0.8/100 | 11 | ❌ No | — | — |
-| **TMPV.NS** | ₹259.70 | 🔽 Broken Down 🔽 | -2.2/100 | 66 | ❌ No | 3.2× | — |
-| **BAJFINANCE.NS** | ₹1,084.70 | ▶ Inside Range ▶ | -4.1/100 | 57 | ❌ No | — | — |
-| **SBIN.NS** | ₹1,127.50 | ▶ Inside Range ▶ | -4.5/100 | 47 | ❌ No | — | — |
-| **ICICIBANK.NS** | ₹1,659.80 | 🔽 Broken Down 🔽 | -17.0/100 | 57 | ❌ No | 0.6× | — |
-| **AXISBANK.NS** | ₹1,422.00 | 🔽 Broken Down 🔽 | -17.0/100 | 58 | ❌ No | 0.7× | — |
-| **ADANIENT.NS** | ₹2,514.10 | 🔽 Broken Down 🔽 | -26.8/100 | 36 | ❌ No | 0.6× | — |
+| **TCS.NS** | ₹2,633.20 | ▶ Inside Range ▶ | 21.7/100 | 50 | ✅ Yes | — | — |
+| **SBIN.NS** | ₹1,125.20 | ▶ Inside Range ▶ | 14.2/100 | 50 | ✅ Yes | — | — |
+| **ADANIENT.NS** | ₹2,472.90 | ▶ Inside Range ▶ | 9.5/100 | 50 | ✅ Yes | — | — |
+| **AXISBANK.NS** | ₹1,468.00 | ▶ Inside Range ▶ | 6.0/100 | 50 | ❌ No | — | — |
+| **HDFCBANK.NS** | ₹879.70 | ▶ Inside Range ▶ | 1.7/100 | 50 | ❌ No | — | — |
+| **INFY.NS** | ₹1,171.00 | ▶ Inside Range ▶ | 0.4/100 | 50 | ❌ No | — | — |
+| **RELIANCE.NS** | ₹1,279.30 | ▶ Inside Range ▶ | -8.8/100 | 50 | ❌ No | — | — |
+| **WIPRO.NS** | ₹194.63 | 🔽 Broken Down 🔽 | -32.5/100 | 50 | ❌ No | 1.6× | — |
+| **ICICIBANK.NS** | ₹1,662.50 | 🔽 Broken Down 🔽 | -40.5/100 | 50 | ❌ No | 1.2× | — |
+| **POWERGRID.NS** | ₹264.40 | 🔽 Broken Down 🔽 | -42.5/100 | 50 | ❌ No | 0.6× | — |
+| **TMPV.NS** | ₹260.75 | 🔽 Broken Down 🔽 | -50.5/100 | 50 | ❌ No | 0.8× | — |
+| **BAJFINANCE.NS** | ₹1,096.90 | 🔽 Broken Down 🔽 | -50.5/100 | 50 | ❌ No | 0.7× | — |
 
 ---
 
@@ -69,12 +67,12 @@ Keep these on your radar for a potential breakout above the "Opening High":
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| INFY.NS | ₹1,254.50 | ₹1245.50 | ₹1226.40 | 50.0 | 🟢 Yes |
-| POWERGRID.NS | ₹267.40 | ₹267.35 | ₹263.40 | 78.3 | 🟢 Yes |
-| WIPRO.NS | ₹203.50 | ₹204.13 | ₹200.37 | 33.7 | 🟢 Yes |
-| HDFCBANK.NS | ₹865.75 | ₹872.50 | ₹864.50 | 70.0 | 🟢 Yes |
-| RELIANCE.NS | ₹1,320.40 | ₹1326.00 | ₹1319.50 | 86.3 | 🟢 Yes |
-| TCS.NS | ₹2,699.70 | ₹2702.50 | ₹2676.00 | 11.1 | 🔴 No |
+| TCS.NS | ₹2,633.20 | ₹2645.50 | ₹2598.60 | 50.0 | 🟢 Yes |
+| SBIN.NS | ₹1,125.20 | ₹1128.20 | ₹1123.00 | 50.0 | 🟢 Yes |
+| ADANIENT.NS | ₹2,472.90 | ₹2489.00 | ₹2468.10 | 50.0 | 🟢 Yes |
+| AXISBANK.NS | ₹1,468.00 | ₹1478.90 | ₹1455.20 | 50.0 | 🔴 No |
+| HDFCBANK.NS | ₹879.70 | ₹886.10 | ₹876.05 | 50.0 | 🔴 No |
+| INFY.NS | ₹1,171.00 | ₹1184.00 | ₹1165.20 | 50.0 | 🔴 No |
 
 ---
 
