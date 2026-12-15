@@ -1,31 +1,31 @@
 # 🤖 Gemini AI Insights
 
-Here is your high-level executive summary of the morning report:
+### 📊 Market Snapshot: 2026-12-15 (11:41 IST)
 
-### 🌐 Market Context
-* **Cautious & Flat:** The market is currently consolidating with no strong upward momentum across the board.
-* **Bearish Tilt:** 5 out of 12 tracked stocks have already broken below their morning lows (e.g., WIPRO, ICICIBANK, BAJFINANCE), while the rest remain trapped in a tight range. 
+The market is currently in a **"Wait and See"** phase. While several stocks have cleared their opening price levels, none have met the strict volume requirements (≥1.8× average) necessary to trigger a high-probability breakout trade.
 
----
+#### 🎯 Top Entry Candidates (Watchlist)
+These stocks are currently trading within their opening range and show strong momentum. Keep these on your radar for a potential breakout:
+*   **INFY.NS:** Strongest momentum (79.9); watch for a move above ₹1,184.00.
+*   **TCS.NS:** Already cleared the opening high (₹2,645.50), but lacks the required volume surge.
+*   **ADANIENT.NS:** Trading near the opening high (₹2,489.00); watch for a volume-backed push.
+*   **WIPRO.NS:** Tight range; watch for a breakout above ₹196.89.
 
-### 🎯 Top Entry Candidates (Watchlist Only)
-* **Active Buy Signals:** **NONE** right now. Hold off on placing any buy orders.
-* **Top Stocks to Watch for a Breakout:**
-  * **TCS.NS** (Trading near top of range at ₹2,633.20 | Breakout target: >₹2,645.50)
-  * **SBIN.NS** (Trading near top of range at ₹1,125.20 | Breakout target: >₹1,128.20)
-  * **ADANIENT.NS** (Trading near top of range at ₹2,472.90 | Breakout target: >₹2,489.00)
-  *(These 3 are showing relative strength by trading above their average intraday price).*
+#### ⚠️ Critical Warnings & Status
+*   **No Active Trades:** The system has not entered any positions yet. Do not force trades; wait for the volume trigger.
+*   **Bearish Pressure:** RELIANCE, ICICIBANK, SBIN, and BAJFINANCE have broken *down* below their opening lows. Avoid long positions in these tickers.
+*   **Risk Discipline:** 
+    *   Max 2 trades allowed simultaneously.
+    *   Strict ₹100 loss limit per trade.
+    *   **All positions must be closed by 15:10 IST.**
 
----
-
-### ⚠️ Critical Warnings & Action Items
-* 🛑 **Do Not Force Trades:** Wait for price to break above the
+**Bottom Line:** The market is lacking the "conviction volume" required to confirm a breakout. Stay patient and wait for the 1.8× volume surge before committing capital.
 
 ---
 
 # 📈 Intraday Report — 2026-12-15
 
-> Auto-generated at **10:04 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **11:41 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -42,18 +42,18 @@ Here is your high-level executive summary of the morning report:
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **TCS.NS** | ₹2,633.20 | ▶ Inside Range ▶ | 21.7/100 | 50 | ✅ Yes | — | — |
-| **SBIN.NS** | ₹1,125.20 | ▶ Inside Range ▶ | 14.2/100 | 50 | ✅ Yes | — | — |
-| **ADANIENT.NS** | ₹2,472.90 | ▶ Inside Range ▶ | 9.5/100 | 50 | ✅ Yes | — | — |
-| **AXISBANK.NS** | ₹1,468.00 | ▶ Inside Range ▶ | 6.0/100 | 50 | ❌ No | — | — |
-| **HDFCBANK.NS** | ₹879.70 | ▶ Inside Range ▶ | 1.7/100 | 50 | ❌ No | — | — |
-| **INFY.NS** | ₹1,171.00 | ▶ Inside Range ▶ | 0.4/100 | 50 | ❌ No | — | — |
-| **RELIANCE.NS** | ₹1,279.30 | ▶ Inside Range ▶ | -8.8/100 | 50 | ❌ No | — | — |
-| **WIPRO.NS** | ₹194.63 | 🔽 Broken Down 🔽 | -32.5/100 | 50 | ❌ No | 1.6× | — |
-| **ICICIBANK.NS** | ₹1,662.50 | 🔽 Broken Down 🔽 | -40.5/100 | 50 | ❌ No | 1.2× | — |
-| **POWERGRID.NS** | ₹264.40 | 🔽 Broken Down 🔽 | -42.5/100 | 50 | ❌ No | 0.6× | — |
-| **TMPV.NS** | ₹260.75 | 🔽 Broken Down 🔽 | -50.5/100 | 50 | ❌ No | 0.8× | — |
-| **BAJFINANCE.NS** | ₹1,096.90 | 🔽 Broken Down 🔽 | -50.5/100 | 50 | ❌ No | 0.7× | — |
+| **TCS.NS** | ₹2,659.20 | 🔼 Broken Out 🔼 | 20.3/100 | 74 | ✅ Yes | 0.7× | — |
+| **WIPRO.NS** | ₹196.60 | ▶ Inside Range ▶ | 14.3/100 | 69 | ✅ Yes | — | — |
+| **INFY.NS** | ₹1,181.50 | ▶ Inside Range ▶ | 7.3/100 | 80 | ✅ Yes | — | — |
+| **ADANIENT.NS** | ₹2,472.90 | ▶ Inside Range ▶ | 5.6/100 | 62 | ✅ Yes | — | — |
+| **POWERGRID.NS** | ₹265.35 | ▶ Inside Range ▶ | 3.6/100 | 62 | ✅ Yes | — | — |
+| **AXISBANK.NS** | ₹1,460.60 | ▶ Inside Range ▶ | 1.2/100 | 63 | ❌ No | — | — |
+| **TMPV.NS** | ₹262.20 | ▶ Inside Range ▶ | -3.3/100 | 77 | ✅ Yes | — | — |
+| **HDFCBANK.NS** | ₹876.65 | ▶ Inside Range ▶ | -5.2/100 | 46 | ❌ No | — | — |
+| **RELIANCE.NS** | ₹1,274.70 | 🔽 Broken Down 🔽 | -13.0/100 | 57 | ❌ No | 1.6× | — |
+| **ICICIBANK.NS** | ₹1,661.20 | 🔽 Broken Down 🔽 | -13.0/100 | 55 | ❌ No | 1.4× | — |
+| **SBIN.NS** | ₹1,121.50 | 🔽 Broken Down 🔽 | -13.0/100 | 53 | ❌ No | 1.2× | — |
+| **BAJFINANCE.NS** | ₹1,092.80 | 🔽 Broken Down 🔽 | -22.8/100 | 39 | ❌ No | 1.1× | — |
 
 ---
 
@@ -67,12 +67,12 @@ Here is your high-level executive summary of the morning report:
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| TCS.NS | ₹2,633.20 | ₹2645.50 | ₹2598.60 | 50.0 | 🟢 Yes |
-| SBIN.NS | ₹1,125.20 | ₹1128.20 | ₹1123.00 | 50.0 | 🟢 Yes |
-| ADANIENT.NS | ₹2,472.90 | ₹2489.00 | ₹2468.10 | 50.0 | 🟢 Yes |
-| AXISBANK.NS | ₹1,468.00 | ₹1478.90 | ₹1455.20 | 50.0 | 🔴 No |
-| HDFCBANK.NS | ₹879.70 | ₹886.10 | ₹876.05 | 50.0 | 🔴 No |
-| INFY.NS | ₹1,171.00 | ₹1184.00 | ₹1165.20 | 50.0 | 🔴 No |
+| TCS.NS | ₹2,659.20 | ₹2645.50 | ₹2598.60 | 74.5 | 🟢 Yes |
+| WIPRO.NS | ₹196.60 | ₹196.89 | ₹195.00 | 68.8 | 🟢 Yes |
+| INFY.NS | ₹1,181.50 | ₹1184.00 | ₹1165.20 | 79.9 | 🟢 Yes |
+| ADANIENT.NS | ₹2,472.90 | ₹2489.00 | ₹2468.10 | 62.2 | 🟢 Yes |
+| POWERGRID.NS | ₹265.35 | ₹268.00 | ₹265.30 | 62.0 | 🟢 Yes |
+| AXISBANK.NS | ₹1,460.60 | ₹1478.90 | ₹1455.20 | 62.9 | 🔴 No |
 
 ---
 
