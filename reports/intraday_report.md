@@ -1,28 +1,31 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-16
+Here is a high-level summary of the intraday trading report:
 
-The market is currently exhibiting **bearish sentiment**, with the majority of the watchlist breaking below their opening range lows. There is a distinct lack of buying momentum, resulting in zero active trade signals.
+### 🌐 **Market Context**
+* **Heavy Bearish Bias:** 10 out of the 12 tracked large-cap stocks (including RELIANCE, TCS, INFY, and ICICIBANK) broke below their opening ranges, signaling widespread market weakness.
+* **Low Breakout Volume:** The single bullish price breakout (POWERGRID) lacked buying pressure, showing weak volume (0.8x vs. the 1.8x required threshold).
 
-#### 🎯 Top Entry Candidates
-*   **HDFCBANK.NS:** The only stock currently holding within its opening range with strong momentum (76.5). It is the primary candidate for a potential long breakout if it clears the **₹877.70** resistance level with high volume.
-*   **POWERGRID.NS:** Currently trading above its opening high, but lacks the necessary volume surge (0.8×) to confirm a valid breakout. Monitor for a sudden spike in buying pressure.
+---
 
-#### ⚠️ Critical Warnings & Status
-*   **No Active Trades:** The system has correctly identified that no stocks meet the strict "Opening Price Breakout" criteria. **Do not force entries.**
-*   **Bearish Trend:** Most tracked stocks (TCS, RELIANCE, ICICIBANK, etc.) have broken downward. Avoid attempting to "catch a falling knife" on these tickers.
-*   **Risk Management:** 
-    *   Strictly adhere to the **₹100 max loss per trade** rule.
-    *   Maintain the **15:10 IST** hard exit rule to ensure zero overnight exposure.
-    *   If a breakout occurs, ensure volume is at least **1.8× the average** before entering.
+### 🎯 **Top Entry Candidates**
+* **Active Buy Signals:** **NONE.** No stocks currently meet the strategy's criteria for a high-probability trade.
+* **Primary Stock to Watch:** **HDFCBANK** — Holding inside its opening range with strong momentum (76.5/100) and trading above its average price.
 
-**Bottom Line:** The market is currently in a "wait-and-see" mode. Focus exclusively on **HDFCBANK** for a potential long setup; ignore all other tickers until the broader market sentiment shifts.
+---
+
+### ⚠️ **Critical Warnings & Actionable Takeaways**
+* **Hold Off on Trades:** **Do not force buy entries.** Entering weak breakouts in a down-trending market increases the risk of loss.
+* **False Breakout Alert:** Avoid **POWERGRID** for now—despite breaking above its opening high, it is trading below its average price with insufficient volume.
+* **Risk Reminders:** 
+  * Strict max loss limit: **₹100 per trade** (2% of ₹5,000 capital).
+  * Never carry positions overnight—all intraday trades must be squared off by **15:10 IST**.
 
 ---
 
 # 📈 Intraday Report — 2026-12-16
 
-> Auto-generated at **22:04 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **23:08 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
