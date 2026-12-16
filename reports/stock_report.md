@@ -1,38 +1,59 @@
 # 🤖 Gemini AI Insights
 
-Here is your actionable summary for today’s trading session:
+Here is a high-level summary and actionable breakdown of today’s trading report:
 
 ---
 
-### 📊 **Market Context**
-* **Overall Signal:** 🟡 **Mildly Bullish (Proceed with Caution)** —
+### 🌍 **Market Context**
+* **Signal:** 🟡 **Mildly Bearish** — Caution advised; keep positions light.
+* **Domestic Cues:** Nifty 50 is down **-0.65%** at 25,763.50.
+* **Global Headwinds:** Overnight US markets dropped significantly (S&P 500 **-1.30%**, NASDAQ **-0.87%**).
+* **Volatility:** India VIX is low at **14.66 (-2.09%)**, signaling stable price action despite the downward drag.
+
+---
+
+### 🎯 **Top Entry Candidate: CDSL (`CDSL.NS`)**
+* **Strategy:** Short-term momentum pullback (Score: **77.5/100**).
+* **Action:** **BUY**
+* **Buy Price:** **₹1,408.80** (Market / Limit)
+* **Quantity:** **4 shares** (Total Capital: **₹5,635.20** — ~56% of portfolio)
+* **Target (+10%):** **₹1,549.68**
+* **Stop-Loss (-7.5%):** **₹1,303.12**
+* **Expected Hold Time:** ~20 trading days (4 weeks)
+
+---
+
+### ⚠️ **Critical Warnings & Key Takeaways**
+* **No Open Positions:** Your portfolio is currently 100% idle cash (₹10,000 available).
+* **Market Trend Contradiction:** While CDSL shows a solid technical setup, the broader market (Nifty + US Indices) is under pressure today. Consider sticking strictly to the stop-loss
 
 ---
 
 # 📈 Stock Delivery Report — 2026-12-16
-> *Auto-generated at 08:50 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 10:08 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
 ## 🌍 Market Context
 
-**Overall Signal:** 🟡 Mildly Bullish — Proceed with caution
+**Overall Signal:** 🟡 Mildly Bearish — Prefer staying light
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,931.50 | 📈 +0.04% |
-| India VIX | 14.97 | 📈 +0.81% |
+| Nifty 50 | 25,763.50 | 📉 -0.65% |
+| India VIX | 14.66 | 📉 -2.09% |
 | S&P 500 (overnight) | 6,893.46 | 📉 -1.30% |
 | NASDAQ | 23,106.43 | 📉 -0.87% |
-| WTI Crude Oil | $76.65 | 📉 -1.12% |
-| USD / INR | 91.9800 | 📉 -0.22% |
+| WTI Crude Oil | $76.63 | 📉 -1.15% |
+| USD / INR | 92.0850 | 📉 -0.11% |
 
 **Key Factors:**
-- VIX 15.0 — Low fear 🟢 (full sizing)
+- VIX 14.7 — Low fear 🟢 (full sizing)
 - S&P 500 -1.30% — Negative overnight cues 📉
 - NASDAQ -0.87% — Tech bearish
-- WTI Crude $76.65 (-1.12%) — Neutral for OILIETF
-- USD/INR 91.98 (-0.220%) — Dollar weakening → intl ETFs headwind
+- Nifty -0.65% — Domestic market bearish
+- WTI Crude $76.63 (-1.15%) — Neutral for OILIETF
+- USD/INR 92.08 (-0.106%) — USD stable
 
 ---
 ## 💼 Portfolio Status — Stock Delivery
@@ -63,59 +84,31 @@ Premium, highly stable blue-chip companies suitable for longer holding periods.
 High-growth quality stocks entering a strong pullback/momentum setup.
 
 #### #1 — CDSL.NS
-**Action Rating:** Strong (Score: 72.2/100)
+**Action Rating:** Strong (Score: 77.5/100)
 
 | Action Details | Value | Notes |
 |---|---|---|
-| 🟢 **Buy Price** | **₹1,418.00** | Buy at market or limit |
+| 🟢 **Buy Price** | **₹1,408.80** | Buy at market or limit |
 | **Shares to Buy** | **4** | Sized to limit your risk |
-| **Investment Amount** | **₹5,672.00** | Total capital to deploy |
-| 🎯 **Target Price (+10%)** | **₹1,559.80** | Target exit for profit |
-| 🛑 **Stop-Loss** | **₹1,308.55** | Hard exit to cut losses |
-| Max Risk | ₹437.79 | Only 7.72% of investment at risk |
+| **Investment Amount** | **₹5,635.20** | Total capital to deploy |
+| 🎯 **Target Price (+10%)** | **₹1,549.68** | Target exit for profit |
+| 🛑 **Stop-Loss** | **₹1,303.12** | Hard exit to cut losses |
+| Max Risk | ₹422.71 | Only 7.50% of investment at risk |
 | Holding Time | ~20 trading days (~4 weeks) | Expected duration |
 
 **Simple Buying Checklist:**
-- ✅ Stock is not too expensive / overbought *(Momentum RSI: 50.9)*
-- ✅ Medium-term trend is upward *(EMA21: ₹1,412.38 > EMA50: ₹1,378.91)*
-- ✅ Price is in a good buying zone (near 21-day average) *(distance: +0.40%)*
-- ✅ No panic selling / volume is stable *(Volume multiplier: -0.69)*
-- ✅ Overall setup is strong *(Score: 72.2/100)*
+- ✅ Stock is not too expensive / overbought *(Momentum RSI: 43.6)*
+- ✅ Medium-term trend is upward *(EMA21: ₹1,412.06 > EMA50: ₹1,380.07)*
+- ✅ Price is in a good buying zone (near 21-day average) *(distance: -0.23%)*
+- ✅ No panic selling / volume is stable *(Volume multiplier: -1.45)*
+- ✅ Overall setup is strong *(Score: 77.5/100)*
 - ✅ Overall market trend is stable (Nifty above 20-day average)
 - ✅ Sector is performing well compared to Nifty
 
 > **Action on Groww:**
 > 1. Search `CDSL` ➔ Buy **4 shares** at market
-> 2. Immediately place GTT sell order at **₹1,559.80** (Target)
-> 3. Place GTT Stop-Loss sell order at **₹1,308.55**
-> 4. Run `python scripts/update_position.py --mode stock` to log this trade
-
-#### #2 — BAJFINANCE.NS
-**Action Rating:** Moderate (Score: 62.2/100)
-
-| Action Details | Value | Notes |
-|---|---|---|
-| 🟢 **Buy Price** | **₹1,103.50** | Buy at market or limit |
-| **Shares to Buy** | **6** | Sized to limit your risk |
-| **Investment Amount** | **₹6,621.00** | Total capital to deploy |
-| 🎯 **Target Price (+10%)** | **₹1,213.85** | Target exit for profit |
-| 🛑 **Stop-Loss** | **₹1,031.67** | Hard exit to cut losses |
-| Max Risk | ₹430.98 | Only 6.51% of investment at risk |
-| Holding Time | ~20 trading days (~4 weeks) | Expected duration |
-
-**Simple Buying Checklist:**
-- ✅ Stock is not too expensive / overbought *(Momentum RSI: 51.6)*
-- ✅ Medium-term trend is upward *(EMA21: ₹1,080.10 > EMA50: ₹1,054.32)*
-- ✅ Price is in a good buying zone (near 21-day average) *(distance: +2.17%)*
-- ✅ No panic selling / volume is stable *(Volume multiplier: -0.69)*
-- ✅ Overall setup is strong *(Score: 62.2/100)*
-- ✅ Overall market trend is stable (Nifty above 20-day average)
-- ✅ Sector is performing well compared to Nifty
-
-> **Action on Groww:**
-> 1. Search `BAJFINANCE` ➔ Buy **6 shares** at market
-> 2. Immediately place GTT sell order at **₹1,213.85** (Target)
-> 3. Place GTT Stop-Loss sell order at **₹1,031.67**
+> 2. Immediately place GTT sell order at **₹1,549.68** (Target)
+> 3. Place GTT Stop-Loss sell order at **₹1,303.12**
 > 4. Run `python scripts/update_position.py --mode stock` to log this trade
 
 ---
@@ -128,17 +121,17 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 
 | # | Ticker | Score | RSI | EMA Align | Near EMA21 | Vol-Z | Action |
 |---|--------|-------|-----|-----------|------------|-------|--------|
-| 1 | CDSL.NS | 72.2 | 51 | 🟢 | ✅ | -0.7 | 🎯 ENTRY |
-| 2 | BAJFINANCE.NS | 62.2 | 52 | 🟢 | ✅ | -0.7 | 🎯 ENTRY |
-| 3 | ICICIBANK.NS | 56.2 | 55 | 🟢 | ✅ | -0.1 | 👀 Watch |
-| 4 | TITAN.NS | 50.2 | 57 | 🟢 | ✅ | -0.9 | 👀 Watch |
-| 5 | PIDILITIND.NS | 46.8 | 60 | 🟢 | — | 0.6 | 👀 Watch |
-| 6 | HDFCBANK.NS | 33.8 | 63 | 🟢 | ✅ | -0.1 | 👀 Watch |
-| 7 | ANGELONE.NS | 9.2 | 79 | 🟢 | — | -0.4 | ⏸ Skip |
-| 8 | RELIANCE.NS | -30.8 | 20 | 🟢 | — | -0.4 | ⏸ Skip |
-| 9 | POLYCAB.NS | -51.8 | 53 | 🔴 | — | -0.9 | ⏸ Skip |
-| 10 | KEI.NS | -57.8 | 58 | 🔴 | — | -0.5 | ⏸ Skip |
-| 11 | HAVELLS.NS | -81.8 | 20 | 🔴 | — | -0.6 | ⏸ Skip |
+| 1 | CDSL.NS | 77.5 | 44 | 🟢 | ✅ | -1.5 | 🎯 ENTRY |
+| 2 | ICICIBANK.NS | 59.5 | 56 | 🟢 | ✅ | -2.2 | 👀 Watch |
+| 3 | BAJFINANCE.NS | 59.5 | 40 | 🟢 | ✅ | -2.6 | 👀 Watch |
+| 4 | HDFCBANK.NS | 49.5 | 56 | 🟢 | ✅ | -1.7 | 👀 Watch |
+| 5 | TITAN.NS | 49.5 | 61 | 🟢 | ✅ | -2.5 | 👀 Watch |
+| 6 | PIDILITIND.NS | 49.0 | 54 | 🟢 | ✅ | -1.5 | 👀 Watch |
+| 7 | ANGELONE.NS | 15.0 | 74 | 🟢 | — | -1.2 | ⏸ Skip |
+| 8 | RELIANCE.NS | -37.5 | 8 | 🟢 | — | -2.7 | ⏸ Skip |
+| 9 | POLYCAB.NS | -64.5 | 56 | 🔴 | — | -1.7 | ⏸ Skip |
+| 10 | KEI.NS | -64.5 | 59 | 🔴 | — | -2.1 | ⏸ Skip |
+| 11 | HAVELLS.NS | -82.5 | 20 | 🔴 | — | -1.0 | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — Stock Delivery (Closed Trades)
@@ -155,6 +148,6 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-16 08:50 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-16 10:08 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
