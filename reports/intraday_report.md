@@ -1,29 +1,28 @@
 # 🤖 Gemini AI Insights
 
-### 📉 Market Analysis & Action Plan: Dec 16, 2026
+### 📊 Market Summary: 2026-12-16
 
-The market is currently exhibiting a **strong bearish (downward) bias**. Out of the 12 monitored stocks, 10 have "Broken Down" below their opening range, signaling widespread selling pressure.
+The market is currently exhibiting **bearish sentiment**, with the majority of the watchlist breaking below their opening ranges. There is a notable lack of bullish momentum, resulting in zero active buy signals.
 
-#### 🔍 High-Level Market Context
-*   **Bearish Dominance:** Most heavyweights (Reliance, TCS, ICICI Bank) are trading significantly below their opening prices.
-*   **Weak Buying Interest:** Only one stock (PowerGrid) has broken upward, but it lacks the volume and price strength to be a high-conviction trade.
-*   **Strategy Alignment:** Since the strategy is built for **Buy Breakouts**, the current environment requires extreme patience. Do not force trades in a falling market.
+#### 🎯 Top Entry Candidates
+*   **HDFCBANK.NS:** The only stock currently "Inside Range." It is holding above its average price with strong momentum (76.5). **Action:** Monitor closely for a breakout above **₹877.70** accompanied by a volume surge.
+*   **POWERGRID.NS:** Currently trading above its opening high, but lacks the required volume confirmation. **Action:** Wait for a volume spike before considering entry.
 
-#### 🚀 Top Entry Candidates
-1.  **HDFCBANK.NS (Top Watch):** 
-    *   **Status:** Currently "Inside Range" but showing the strongest momentum (76/100).
-    *   **Trigger:** Buy only if it breaks and holds above **₹877.70** with a volume surge. It is the only stock currently trading above its average price.
-2.  **POWERGRID.NS (Avoid for now):** 
-    *   **Status:** Technically "Broken Out," but the **Action Score is negative (-2.6)** and volume is weak (0.8x). This is likely a "fake-out." Do not enter unless volume spikes above 1.8x.
+#### ⚠️ Critical Warnings & Risk Management
+*   **No Active Trades:** Do not force entries. The current market breadth is weak; patience is your best strategy.
+*   **Bearish Trend:** Most stocks are currently breaking down. Avoid "catching falling knives" on stocks that have already breached their opening lows.
+*   **Strict Discipline:**
+    *   **Max Loss:** Limit loss to **₹100 per trade**.
+    *   **Hard Exit:** All positions must be closed by **15:10 IST**.
+    *   **No Averaging:** Never add to a losing position. If the -0.4% stop loss is hit, exit immediately.
 
-#### ⚠️ Critical Warnings & Risk Rules
-*   **Avoid the "Falling Knives":** Stay away from **TCS, RELIANCE, and ICICIBANK**.
+**Bottom Line:** The market is currently in a "wait-and-see" mode. Focus exclusively on **HDFCBANK** for a potential long setup; ignore all other tickers until the broader market sentiment shifts.
 
 ---
 
 # 📈 Intraday Report — 2026-12-16
 
-> Auto-generated at **20:29 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:14 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
