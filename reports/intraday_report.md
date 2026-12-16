@@ -2,19 +2,19 @@
 
 ### 📊 Market Summary: 2026-12-16
 
-The market is currently exhibiting **bearish sentiment**, with the majority of the watchlist breaking below their opening ranges. There is a notable lack of bullish momentum, resulting in zero active buy signals.
+The market is currently exhibiting **bearish sentiment**, with the majority of the watchlist breaking below their opening range lows. There is a distinct lack of buying momentum, resulting in zero active trade signals.
 
 #### 🎯 Top Entry Candidates
-*   **HDFCBANK.NS:** The only stock currently "Inside Range." It is holding above its average price with strong momentum (76.5). **Action:** Monitor closely for a breakout above **₹877.70** accompanied by a volume surge.
-*   **POWERGRID.NS:** Currently trading above its opening high, but lacks the required volume confirmation. **Action:** Wait for a volume spike before considering entry.
+*   **HDFCBANK.NS:** The only stock currently holding within its opening range with strong momentum (76.5). It is the primary candidate for a potential long breakout if it clears the **₹877.70** resistance level with high volume.
+*   **POWERGRID.NS:** Currently trading above its opening high, but lacks the necessary volume surge (0.8×) to confirm a valid breakout. Monitor for a sudden spike in buying pressure.
 
-#### ⚠️ Critical Warnings & Risk Management
-*   **No Active Trades:** Do not force entries. The current market breadth is weak; patience is your best strategy.
-*   **Bearish Trend:** Most stocks are currently breaking down. Avoid "catching falling knives" on stocks that have already breached their opening lows.
-*   **Strict Discipline:**
-    *   **Max Loss:** Limit loss to **₹100 per trade**.
-    *   **Hard Exit:** All positions must be closed by **15:10 IST**.
-    *   **No Averaging:** Never add to a losing position. If the -0.4% stop loss is hit, exit immediately.
+#### ⚠️ Critical Warnings & Status
+*   **No Active Trades:** The system has correctly identified that no stocks meet the strict "Opening Price Breakout" criteria. **Do not force entries.**
+*   **Bearish Trend:** Most tracked stocks (TCS, RELIANCE, ICICIBANK, etc.) have broken downward. Avoid attempting to "catch a falling knife" on these tickers.
+*   **Risk Management:** 
+    *   Strictly adhere to the **₹100 max loss per trade** rule.
+    *   Maintain the **15:10 IST** hard exit rule to ensure zero overnight exposure.
+    *   If a breakout occurs, ensure volume is at least **1.8× the average** before entering.
 
 **Bottom Line:** The market is currently in a "wait-and-see" mode. Focus exclusively on **HDFCBANK** for a potential long setup; ignore all other tickers until the broader market sentiment shifts.
 
@@ -22,7 +22,7 @@ The market is currently exhibiting **bearish sentiment**, with the majority of t
 
 # 📈 Intraday Report — 2026-12-16
 
-> Auto-generated at **21:14 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:04 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
