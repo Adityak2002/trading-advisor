@@ -2,32 +2,28 @@
 
 ### 📊 Market Summary: 2026-12-17
 
-The market is currently in a **"Wait and See"** phase. Despite several stocks breaking above their opening range, the lack of significant volume confirms that institutional conviction is currently low. No trades were triggered today as none of the breakout candidates met the strict volume requirement (≥1.8× average).
+The market is currently in a **"Wait and See"** phase. Despite several stocks breaking above their opening range, the lack of significant volume confirms that institutional conviction is currently low. No trades have been triggered.
 
----
+#### 🚀 Top Entry Candidates (Watchlist)
+These stocks have cleared their opening highs and are trading above their average price, but are currently waiting for a **volume surge** (≥1.8×) to confirm a valid breakout:
+*   **POWERGRID.NS:** Strongest momentum (65.7); currently trading at ₹267.35.
+*   **ICICIBANK.NS:** Solid momentum (62.1); currently trading at ₹1,660.00.
+*   **HDFCBANK.NS:** Steady momentum (57.5); currently trading at ₹876.20.
 
-### 🎯 Top Entry Candidates (Watchlist)
-These stocks are showing the strongest momentum and are currently trading above their opening range. Monitor these for a sudden volume spike:
+#### ⚠️ Critical Warnings & Rules
+*   **Volume is King:** Do not enter a trade based on price alone. A breakout is only valid if accompanied by a **1.8× volume surge**.
+*   **Strict Risk Cap:** Max loss is **₹100 per trade**. If the price hits your stop loss, exit immediately—do not hope for a reversal.
+*   **No Overnight Risk:** All positions must be closed by **15:10 IST**.
+*   **Over-trading:** Limit yourself to a maximum of **2 active trades** at any given time to maintain focus.
+*   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop loss to breakeven to protect your capital.
 
-*   **POWERGRID.NS:** Strongest momentum (65.7); currently holding above the opening high.
-*   **ICICIBANK.NS:** Solid momentum (62.1); stable breakout structure.
-*   **HDFCBANK.NS:** Consistent performance (57.5); currently trading above the opening high.
-
----
-
-### ⚠️ Critical Warnings & Status
-*   **No Active Trades:** The strategy remained sidelined today because the "Volume Surge" filter (the primary safety trigger) was not met by any candidate.
-*   **Volume Discipline:** Do not force entries. The 1.8× volume requirement is a critical filter to avoid "fake-out" moves.
-*   **Risk Management:** With a ₹5,000 capital base, your maximum loss per trade is strictly capped at **₹100**. Never override this limit.
-*   **Market Close:** All monitoring ceases at **15:10 IST**. Do not hold any positions overnight under any circumstances.
-
-**Bottom Line:** The market lacked the necessary "fuel" (volume) today to justify an entry. Stay disciplined and wait for the volume surge before committing capital.
+**Bottom Line:** The setup is clean, but the trigger is missing. Stay disciplined; if the volume doesn't show up, don't force the trade.
 
 ---
 
 # 📈 Intraday Report — 2026-12-17
 
-> Auto-generated at **16:55 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **17:42 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
