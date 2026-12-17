@@ -1,29 +1,35 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-17
+### 📊 Market Strategy Brief: 2026-12-17
 
-The market is currently in a **"Wait and See"** phase. Despite several stocks breaking above their opening range, the lack of significant volume confirms that institutional conviction is currently low. No trades have been triggered.
+The market is currently in a **"Wait and See"** phase. Despite several stocks breaking above their opening range, the lack of significant volume surges means the strategy’s strict entry criteria have not been met.
 
-#### 🚀 Top Entry Candidates (Watchlist)
-These stocks have cleared their opening highs and are trading above their average price, but are currently waiting for a **volume surge** (≥1.8×) to confirm a valid breakout:
-*   **POWERGRID.NS:** Strongest momentum (65.7); currently trading at ₹267.35.
-*   **ICICIBANK.NS:** Solid momentum (62.1); currently trading at ₹1,660.00.
-*   **HDFCBANK.NS:** Steady momentum (57.5); currently trading at ₹876.20.
+#### **Market Context**
+*   **Status:** Neutral/Consolidating.
+*   **Volume Check:** Most breakout candidates (POWERGRID, ICICIBANK, HDFCBANK) are failing the "Volume Surge" requirement (≥1.8× average), indicating a lack of institutional conviction.
+*   **Action:** No trades were triggered today. The system remains in observation mode to avoid "fake-out" entries.
 
-#### ⚠️ Critical Warnings & Rules
-*   **Volume is King:** Do not enter a trade based on price alone. A breakout is only valid if accompanied by a **1.8× volume surge**.
-*   **Strict Risk Cap:** Max loss is **₹100 per trade**. If the price hits your stop loss, exit immediately—do not hope for a reversal.
-*   **No Overnight Risk:** All positions must be closed by **15:10 IST**.
-*   **Over-trading:** Limit yourself to a maximum of **2 active trades** at any given time to maintain focus.
-*   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop loss to breakeven to protect your capital.
+#### **Top Entry Candidates (Watchlist)**
+If volume spikes suddenly, these are the primary targets:
+*   **POWERGRID.NS:** Strongest momentum (65.7); currently trading above the opening high.
+*   **ICICIBANK.NS:** Solid momentum (62.1); holding well above the opening range.
+*   **HDFCBANK.NS:** Stable momentum (57.5); currently in a favorable position for a potential breakout.
 
-**Bottom Line:** The setup is clean, but the trigger is missing. Stay disciplined; if the volume doesn't show up, don't force the trade.
+#### **Critical Warnings & Rules**
+*   **Volume is King:** Do not force an entry. A price breakout without a 1.8× volume surge is a high-risk setup and should be ignored.
+*   **Strict Risk Cap:** If you do enter, your maximum loss per trade is **₹100**. Exit immediately if the -0.4% stop loss is hit.
+*   **No Overnight Risk:** All positions must be closed by **15:10 IST**. Do not carry any trades into tomorrow.
+*   **Trade Limit:** Maximum of **2 concurrent trades**. Do not over-leverage.
+
+***
+
+**Bottom Line:** The market is quiet. Stay disciplined—wait for the volume to confirm the price move before committing capital.
 
 ---
 
 # 📈 Intraday Report — 2026-12-17
 
-> Auto-generated at **17:42 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **19:21 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
