@@ -1,33 +1,30 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-17
+### 📊 Executive Summary: Intraday Trading Report (2026-12-17)
 
-The market is currently in a **"Wait and See"** phase. While several stocks have breached their opening range, the lack of significant volume confirms that institutional conviction is currently low. No trades were triggered today as none of the breakout candidates met the strict volume surge requirement (≥1.8× average).
+The market session shows a **cautious, low-conviction environment**. Despite several stocks breaking above their opening range, the lack of significant volume confirms that institutional participation is currently absent, leading to a "no-trade" status for the day.
 
----
+#### 🚀 Top Entry Candidates (Watchlist)
+*   **POWERGRID.NS:** Strongest momentum (65.7) and currently trading above its opening high. Needs a volume spike to trigger an entry.
+*   **ICICIBANK.NS:** Solid momentum (62.1) and holding above the opening range.
+*   **HDFCBANK.NS:** Stable setup; currently trading above the opening high (57.5 momentum).
+*   **RELIANCE.NS:** Currently consolidating inside the opening range; keep on radar for a potential breakout.
 
-### 🎯 Top Entry Candidates (Watchlist)
-These stocks are showing the best momentum and are currently trading above their opening high. Keep a close eye on these for a potential volume-backed breakout:
+#### ⚠️ Critical Warnings & Status
+*   **No Trades Executed:** The strategy requires a volume surge (≥1.8× average) to confirm a breakout. None of the current candidates met this volume threshold today.
+*   **Avoid "Fakeouts":** Several stocks (POWERGRID, ICICIBANK, HDFCBANK) have broken the price range but lack the volume to support a sustained move. **Do not chase these entries.**
+*   **Risk Management:** 
+    *   Strictly adhere to the **₹100 max loss per trade** rule.
+    *   Maintain the **3:1 Reward-to-Risk ratio**; do not lower your profit targets.
+    *   **No overnight positions:** All systems are set to auto-close by 15:10 IST.
 
-*   **POWERGRID.NS:** Strongest momentum (65.7); currently trading above the opening high of ₹264.75.
-*   **ICICIBANK.NS:** Solid momentum (62.1); holding well above the opening high of ₹1,643.90.
-*   **HDFCBANK.NS:** Steady momentum (57.5); trading above the opening high of ₹872.25.
-
----
-
-### ⚠️ Critical Warnings & Rules
-*   **Volume is King:** Do not enter a trade unless you see a **1.8× volume surge**. Price movement without volume is a "fake-out" trap.
-*   **Strict Risk Cap:** Never risk more than **₹100 per trade**. If the price hits your stop loss, exit immediately—do not hope for a reversal.
-*   **No Overnight Risk:** The system will force-close all positions at **15:10 IST**. Do not attempt to hold any positions into the next day.
-*   **Focus:** Limit yourself to a maximum of **2 active trades** at any given time to maintain execution quality.
-
-**Bottom Line:** The market is quiet. Stay disciplined, wait for the volume trigger, and do not force a trade if the criteria aren't met.
+**Bottom Line:** The market is currently in a "wait-and-see" mode. Patience is your best tool today—do not force a trade without the required volume confirmation.
 
 ---
 
 # 📈 Intraday Report — 2026-12-17
 
-> Auto-generated at **20:24 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:08 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
