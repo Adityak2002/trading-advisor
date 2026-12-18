@@ -2,27 +2,30 @@
 
 ### 📊 Market Summary: 2026-12-18
 
-The market is currently showing a **bullish bias** with several stocks clearing their opening range highs. However, the system is currently in a "wait-and-see" mode as the report was generated late in the session (15:44 IST), meaning no new entries should be initiated.
+The market is showing a **bullish bias** with several stocks clearing their opening range highs. However, despite the breakout signals, the system has not triggered an entry, likely due to strict volume or momentum filters.
 
-#### 🚀 Top Entry Candidates (High Momentum & Volume)
-If these setups had occurred earlier in the day, these were the primary targets based on volume surge and momentum:
-*   **SBIN.NS:** Highest momentum (78) and strongest volume surge (2.7×).
-*   **INFY.NS:** Strong breakout with 2.0× volume.
-*   **TMPV.NS:** Solid breakout with 1.8× volume.
+#### 🚀 Top Entry Candidates (Watchlist)
+These stocks have broken their opening highs and show the strongest momentum:
+*   **SBIN.NS:** Highest momentum (77.5) and strongest volume surge (2.7×). This is your primary candidate.
+*   **INFY.NS:** Strong volume (2.0×) and solid momentum (68.1).
+*   **TMPV.NS:** Clean breakout with 1.8× volume; a lower-priced, high-volatility play.
 
-#### ⚠️ Critical Warnings & Operational Status
-*   **Trading Window Closed:** The report time (15:44 IST) is past the mandatory **15:10 IST square-off time**. **Do not initiate any new trades.**
-*   **No Overnight Risk:** All positions must be closed. The strategy strictly prohibits holding stocks overnight.
-*   **Risk Discipline:** If you were active earlier, ensure all stop-losses were honored. Never "hope" for a recovery; the strategy mandates an immediate exit if the -0.4% stop-loss is hit.
-*   **Focus:** The strategy limits exposure to a maximum of 2 concurrent trades to prevent over-leveraging your ₹5,000 capital.
+#### ⚠️ Critical Warnings & Rules
+*   **No Active Positions:** The system is currently in "wait-and-see" mode. Do not force entries if the volume surge criteria (≥1.8×) are not met.
+*   **Strict Risk Cap:** You are limited to **₹100 risk per trade**. If a trade hits the -0.4% stop loss, exit immediately—**do not hold or average down.**
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
+*   **Position Limit:** Do not exceed **2 active trades** simultaneously to maintain capital discipline.
 
-**Bottom Line:** The market session is effectively over for this strategy. Review the performance of the top candidates (SBIN, INFY) to refine your observation skills for tomorrow's opening bell.
+#### 💡 Action Plan
+1.  **Monitor SBIN and INFY** for sustained price action above their opening highs.
+2.  **Verify Volume:** Ensure the volume surge remains at or above 1.8× before clicking "Buy."
+3.  **Set Alerts:** Use your trading platform to alert you if these candidates pull back to their breakout levels.
 
 ---
 
 # 📈 Intraday Report — 2026-12-18
 
-> Auto-generated at **15:44 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **16:25 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
