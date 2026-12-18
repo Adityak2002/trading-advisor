@@ -1,31 +1,35 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-18
+### 📊 Market Summary & Action Plan
 
-The market is showing a **bullish bias** with several stocks clearing their opening range highs. However, despite the breakout signals, the system has not triggered an entry, likely due to strict volume or momentum filters.
+The market is currently exhibiting **bullish momentum** across the top-tier watchlist, with several stocks showing clean breakouts above their opening ranges. Despite the strong price action, the system is currently in a "wait-and-see" mode for new entries.
 
-#### 🚀 Top Entry Candidates (Watchlist)
-These stocks have broken their opening highs and show the strongest momentum:
-*   **SBIN.NS:** Highest momentum (77.5) and strongest volume surge (2.7×). This is your primary candidate.
-*   **INFY.NS:** Strong volume (2.0×) and solid momentum (68.1).
-*   **TMPV.NS:** Clean breakout with 1.8× volume; a lower-priced, high-volatility play.
+#### **Top Entry Candidates (High Momentum)**
+These stocks have cleared their opening highs with significant volume support:
+*   **SBIN.NS:** Strongest momentum (78) and highest volume surge (2.7×). This is your primary candidate if a re-entry or consolidation play emerges.
+*   **INFY.NS:** Solid breakout with 2.0× volume; currently showing the most consistent price strength.
+*   **TMPV.NS:** High-conviction breakout (1.8× volume) at a lower price point, making it efficient for your ₹5,000 capital allocation.
 
-#### ⚠️ Critical Warnings & Rules
-*   **No Active Positions:** The system is currently in "wait-and-see" mode. Do not force entries if the volume surge criteria (≥1.8×) are not met.
-*   **Strict Risk Cap:** You are limited to **₹100 risk per trade**. If a trade hits the -0.4% stop loss, exit immediately—**do not hold or average down.**
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
-*   **Position Limit:** Do not exceed **2 active trades** simultaneously to maintain capital discipline.
+#### **Market Context**
+*   **Trend:** The majority of the watchlist is trading above their average price, indicating a healthy intraday uptrend.
+*   **Volume:** High-volume breakouts in SBIN and INFY suggest institutional participation, which increases the probability of follow-through.
+*   **Avoid:** Do not touch **ICICIBANK.NS** or **AXISBANK.NS**, as they have broken below their opening ranges and are currently showing bearish momentum.
 
-#### 💡 Action Plan
-1.  **Monitor SBIN and INFY** for sustained price action above their opening highs.
-2.  **Verify Volume:** Ensure the volume surge remains at or above 1.8× before clicking "Buy."
-3.  **Set Alerts:** Use your trading platform to alert you if these candidates pull back to their breakout levels.
+#### **Critical Warnings & Rules**
+*   **Strict Exit:** All positions **must** be closed by **15:10 IST**. Do not hold anything overnight.
+*   **Risk Cap:** You are limited to a **maximum of 2 trades** simultaneously. Do not over-leverage your ₹5,000 capital.
+*   **Stop-Loss Discipline:** If a trade hits the -0.4% stop-loss, exit immediately. **Never "hope" for a recovery.**
+*   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop-loss to breakeven to protect your capital.
+
+***
+
+**Bottom Line:** The setup is bullish, but wait for a clean re-test or a fresh volume-backed breakout before entering. **Focus on SBIN and INFY for the best risk-adjusted opportunities.**
 
 ---
 
 # 📈 Intraday Report — 2026-12-18
 
-> Auto-generated at **16:25 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **17:21 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
