@@ -2,28 +2,28 @@
 
 ### 📊 Market Summary: 2026-12-18
 
-The market is showing a **bullish bias** with several stocks clearing their opening range highs on strong volume. While the watchlist is active, the system is currently in a "wait-and-see" mode for optimal entry triggers.
+The market is showing a **bullish bias** with several key stocks clearing their opening range highs. However, despite the breakout signals, the system is currently in a "wait-and-watch" mode as it awaits further confirmation before triggering entries.
 
-#### 🚀 Top Entry Candidates (High Momentum)
-These stocks have cleared their opening highs with significant volume surges, making them the primary focus for potential long positions:
-*   **SBIN.NS:** Strongest momentum (78) and highest volume surge (2.7×).
-*   **INFY.NS:** Solid momentum (68) with a 2.0× volume surge.
-*   **TMPV.NS:** Clean breakout with a 1.8× volume surge.
+#### 🚀 Top Entry Candidates (Watchlist)
+These stocks have cleared their opening highs with strong momentum and volume:
+*   **SBIN.NS:** Strongest momentum (78) and highest volume surge (2.7×). This is your primary candidate.
+*   **INFY.NS:** Solid momentum (68) with a healthy 2.0× volume surge.
+*   **TMPV.NS:** Low-cost entry with a clean breakout and 1.8× volume surge.
 
-#### ⚠️ Critical Rules & Warnings
-*   **No Overtrading:** Limit yourself to a maximum of **2 active trades** simultaneously.
-*   **Strict Risk Cap:** Do not risk more than **₹100 per trade** (2% of your ₹5,000 capital).
-*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Stop-Loss Discipline:** If a trade hits your -0.4% stop loss, exit immediately. **Never add to a losing position.**
-*   **Profit Protection:** Once a trade hits +0.5% profit, move your stop loss to **breakeven** to protect your capital.
+#### ⚠️ Critical Warnings & Rules
+*   **No Active Entries:** Do not force trades. The system is currently waiting for the perfect confluence of price and volume.
+*   **Strict Risk Cap:** You are limited to **₹100 risk per trade**. If a trade hits your stop loss, exit immediately—do not hold or "average down."
+*   **Position Limit:** Never hold more than **2 trades simultaneously**.
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions for overnight carry.
+*   **Profit Protection:** Once a trade hits +0.5% profit, move your stop loss to breakeven to protect your capital.
 
-**Action Plan:** Monitor the "Top Entry Candidates" for a sustained move above their opening highs. If volume fades or the price dips back into the opening range, hold off on entering.
+**Analyst Note:** The market is currently in a "Breakout" phase. Focus on **SBIN** and **INFY** as they show the most significant volume support. If volume fades, stay on the sidelines.
 
 ---
 
 # 📈 Intraday Report — 2026-12-18
 
-> Auto-generated at **18:58 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:14 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
