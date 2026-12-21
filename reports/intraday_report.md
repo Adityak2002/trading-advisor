@@ -1,33 +1,26 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Strategy Brief: 2026-12-21
+### 📊 Market Overview
+The market is currently in a **"Wait-and-Watch"** phase. While several heavyweights (Reliance, ICICI Bank, SBIN) have failed their opening levels and are trending downward, a small cluster of stocks is holding steady just below their breakout points. No active "Buy" signals have been triggered yet, as the required volume surge is missing.
 
-The market is currently in a **consolidation phase**. No stocks have triggered the "Opening Range Breakout" criteria yet, meaning the strategy is in a "wait-and-see" mode.
+### 🚀 Top Entry Candidates (Watchlist)
+These stocks are trading above their average price and are closest to a bullish breakout:
 
-#### **Market Context**
-*   **Status:** Neutral/Waiting. Most stocks are trading within their initial 15-minute opening range.
-*   **Trend:** Momentum is moderate, but volume has not yet confirmed a breakout in any of the top-tier candidates.
-*   **Action:** No trades are currently active. Do not force entries; wait for the price to cross the "Opening High" with a significant volume spike.
+*   **POWERGRID.NS (Top Pick):** The strongest candidate. It is trading at ₹266.90, just **₹0.10 away** from its breakout trigger of ₹267.00.
+*   **INFY.NS:** Showing solid momentum (59.5); needs to clear **₹1,116.50** with high volume to confirm an entry.
+*   **ADANIENT.NS:** Boasts the highest momentum score (61.7) on the list; watch for a move above **₹2,301.70**.
 
-#### **Top Entry Candidates (Watchlist)**
-Keep these four stocks on your radar. They are currently trading above their average price and show the best setup potential:
-*   **POWERGRID.NS:** Closest to the breakout level (Current: ₹266.90 | High: ₹267.00).
-*   **INFY.NS:** Strong momentum (59.5) and trading near the opening high.
-*   **ADANIENT.NS:** Highest momentum (61.7) in the group; watch for a move above ₹2301.70.
-*   **BAJFINANCE.NS:** Stable setup; monitor for a clean break above ₹1092.00.
-
-#### **Critical Rules & Warnings**
-*   **Strict Discipline:** Do not enter unless the price breaks the opening high **AND** volume is at least 1.8× the average.
-*   **Risk Cap:** Maximum loss per trade is **₹100**. If the price hits your stop loss (-0.4%), exit immediately—no exceptions.
-*   **Portfolio Limit:** Never hold more than **2 trades** simultaneously.
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. No overnight holdings.
-*   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop loss to your entry price (breakeven) to protect your capital.
+### ⚠️ Critical Warnings & Risk Rules
+*   **Avoid the "Laggards":** Stay clear of **RELIANCE, ICICIBANK, and SBIN**. These have "Broken Down" below their opening range, signaling price weakness.
+*   **The 15:10 Rule:** All trades **must** be closed by 3:10 PM IST. Do not carry any positions overnight, regardless of profit or loss.
+*   **Strict Loss Limit:** Maximum risk is **₹100 per trade**. If the price hits your Stop Loss, exit immediately—never "average down" or add to a losing position.
+*   **Patience is Key:** With zero active buy signals, the best move right now is to wait for a
 
 ---
 
 # 📈 Intraday Report — 2026-12-21
 
-> Auto-generated at **21:52 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **23:08 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
