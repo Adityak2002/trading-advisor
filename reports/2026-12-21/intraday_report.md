@@ -1,32 +1,33 @@
 # 🤖 Gemini AI Insights
 
-### **Market Summary: Dec 21, 2026**
+### 📊 Market Strategy Brief: 2026-12-21
 
-The market today exhibited a **neutral-to-bearish bias**. Most stocks failed to break above their early morning price levels, resulting in a "No Trade" day for the Opening Price Breakout strategy. 
+The market is currently in a **consolidation phase**. No stocks have triggered the "Opening Range Breakout" criteria yet, meaning the strategy is in a "wait-and-see" mode.
 
-#### **📈 Market Context**
-*   **Lack of Upward Momentum:** No stocks in the watchlist triggered a "Buy" signal. The majority of high-quality names remained trapped within their first 15-minute trading range.
-*   **Bearish Pressure:** Four major stocks (including **Reliance** and **ICICI Bank**) broke *below* their morning lows, indicating selling pressure in heavyweights.
+#### **Market Context**
+*   **Status:** Neutral/Waiting. Most stocks are trading within their initial 15-minute opening range.
+*   **Trend:** Momentum is moderate, but volume has not yet confirmed a breakout in any of the top-tier candidates.
+*   **Action:** No trades are currently active. Do not force entries; wait for the price to cross the "Opening High" with a significant volume spike.
 
-#### **🎯 Top "Near-Miss" Candidates**
-These stocks showed strength but didn't quite cross the finish line for an entry:
-*   **POWERGRID.NS:** The strongest performer, trading just ₹0.10 below its breakout trigger (₹267.00).
-*   **INFY.NS:** Showed decent momentum and stayed above its average price, but failed to clear its morning high of ₹1,116.50.
-*   **ADANIENT.NS:** Displayed high volatility but remained within its wide opening range.
+#### **Top Entry Candidates (Watchlist)**
+Keep these four stocks on your radar. They are currently trading above their average price and show the best setup potential:
+*   **POWERGRID.NS:** Closest to the breakout level (Current: ₹266.90 | High: ₹267.00).
+*   **INFY.NS:** Strong momentum (59.5) and trading near the opening high.
+*   **ADANIENT.NS:** Highest momentum (61.7) in the group; watch for a move above ₹2301.70.
+*   **BAJFINANCE.NS:** Stable setup; monitor for a clean break above ₹1092.00.
 
-#### **⚠️ Critical Warnings & Observations**
-*   **Avoid the "Breakdowns":** **ICICIBANK** and **SBIN** showed significant weakness. Even though volume was high on ICICI, it was moving in the wrong direction for this strategy.
-*   **Strategy Discipline:** The system correctly stayed cash-heavy today. Entering trades without a clear breakout in this environment would have likely resulted in "whipsaws" (getting caught in minor fluctuations).
-*   **Post-Market Status:** As it is now 19:27 IST, all positions are closed. The capital (₹5,000) remains protected for the next session.
-
-#### **💡 Actionable Takeaway**
-**Patience was the winner today.** No action was the best action, as the required "Volume Surge + Price Breakout" combo never materialized. We carry 100% of our capital into the next trading day.
+#### **Critical Rules & Warnings**
+*   **Strict Discipline:** Do not enter unless the price breaks the opening high **AND** volume is at least 1.8× the average.
+*   **Risk Cap:** Maximum loss per trade is **₹100**. If the price hits your stop loss (-0.4%), exit immediately—no exceptions.
+*   **Portfolio Limit:** Never hold more than **2 trades** simultaneously.
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. No overnight holdings.
+*   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop loss to your entry price (breakeven) to protect your capital.
 
 ---
 
 # 📈 Intraday Report — 2026-12-21
 
-> Auto-generated at **19:27 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:52 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
