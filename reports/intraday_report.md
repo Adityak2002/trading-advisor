@@ -1,28 +1,32 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: Intraday Report (2026-12-21)
+### **Market Summary: Dec 21, 2026**
 
-The market is currently in a **"Wait and Watch"** phase. No stocks have triggered the Opening Price Breakout strategy yet, as most candidates are still trading within their initial 15-minute range.
+The market today exhibited a **neutral-to-bearish bias**. Most stocks failed to break above their early morning price levels, resulting in a "No Trade" day for the Opening Price Breakout strategy. 
 
-#### 🚀 Top Entry Candidates (Watchlist)
-These stocks are showing the strongest momentum and are closest to breaking their opening highs:
-*   **POWERGRID.NS:** Trading at ₹266.90 (High: ₹267.00). **Closest to breakout.**
-*   **INFY.NS:** Trading at ₹1,114.80 (High: ₹1,116.50). Strong momentum.
-*   **ADANIENT.NS:** Trading at ₹2,268.50 (High: ₹2,301.70). High volatility potential.
+#### **📈 Market Context**
+*   **Lack of Upward Momentum:** No stocks in the watchlist triggered a "Buy" signal. The majority of high-quality names remained trapped within their first 15-minute trading range.
+*   **Bearish Pressure:** Four major stocks (including **Reliance** and **ICICI Bank**) broke *below* their morning lows, indicating selling pressure in heavyweights.
 
-#### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** Do not force entries. Wait for a clear breakout above the opening high accompanied by a **1.8× volume surge**.
-*   **Risk Control:** If you enter, your maximum loss per trade is capped at **₹100**. Exit immediately if the stop loss (-0.4%) is hit.
-*   **Strict Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Trade Limit:** Do not hold more than **2 active trades** simultaneously to maintain focus and capital safety.
+#### **🎯 Top "Near-Miss" Candidates**
+These stocks showed strength but didn't quite cross the finish line for an entry:
+*   **POWERGRID.NS:** The strongest performer, trading just ₹0.10 below its breakout trigger (₹267.00).
+*   **INFY.NS:** Showed decent momentum and stayed above its average price, but failed to clear its morning high of ₹1,116.50.
+*   **ADANIENT.NS:** Displayed high volatility but remained within its wide opening range.
 
-**Bottom Line:** The market is consolidating. Keep your alerts set for the "Opening High" levels of the top three candidates listed above. If the volume doesn't spike, stay on the sidelines.
+#### **⚠️ Critical Warnings & Observations**
+*   **Avoid the "Breakdowns":** **ICICIBANK** and **SBIN** showed significant weakness. Even though volume was high on ICICI, it was moving in the wrong direction for this strategy.
+*   **Strategy Discipline:** The system correctly stayed cash-heavy today. Entering trades without a clear breakout in this environment would have likely resulted in "whipsaws" (getting caught in minor fluctuations).
+*   **Post-Market Status:** As it is now 19:27 IST, all positions are closed. The capital (₹5,000) remains protected for the next session.
+
+#### **💡 Actionable Takeaway**
+**Patience was the winner today.** No action was the best action, as the required "Volume Surge + Price Breakout" combo never materialized. We carry 100% of our capital into the next trading day.
 
 ---
 
 # 📈 Intraday Report — 2026-12-21
 
-> Auto-generated at **18:01 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **19:27 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
