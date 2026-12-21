@@ -1,28 +1,28 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-21
+### 📊 Market Summary: Intraday Report (2026-12-21)
 
-The market is currently in a **"Wait and See"** phase. No stocks have triggered the Opening Price Breakout strategy yet, as most assets are consolidating within their initial 15-minute range.
+The market is currently in a **"Wait and Watch"** phase. No stocks have triggered the Opening Price Breakout strategy yet, as most candidates are still trading within their initial 15-minute range.
 
-#### 🚀 Top Entry Candidates (Watch Closely)
-These stocks are trading above their average price and are closest to breaking their opening highs:
-*   **POWERGRID.NS:** Extremely tight range; a move above ₹267.00 could trigger an immediate entry.
-*   **INFY.NS:** Strong momentum (59.5); watch for a clean break above ₹1,116.50.
-*   **ADANIENT.NS:** Highest momentum (61.7) on the list; monitor for a breakout above ₹2,301.70.
+#### 🚀 Top Entry Candidates (Watchlist)
+These stocks are showing the strongest momentum and are closest to breaking their opening highs:
+*   **POWERGRID.NS:** Trading at ₹266.90 (High: ₹267.00). **Closest to breakout.**
+*   **INFY.NS:** Trading at ₹1,114.80 (High: ₹1,116.50). Strong momentum.
+*   **ADANIENT.NS:** Trading at ₹2,268.50 (High: ₹2,301.70). High volatility potential.
 
 #### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** Do not force entries. Wait for the specific volume surge (≥1.8×) combined with a price breakout.
-*   **Strict Risk Cap:** If you enter, your maximum loss per trade is **₹100**. Exit immediately if the stop loss (-0.4%) is hit.
-*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Position Limit:** Do not hold more than **2 trades** simultaneously to maintain focus and capital safety.
+*   **No Active Trades:** Do not force entries. Wait for a clear breakout above the opening high accompanied by a **1.8× volume surge**.
+*   **Risk Control:** If you enter, your maximum loss per trade is capped at **₹100**. Exit immediately if the stop loss (-0.4%) is hit.
+*   **Strict Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
+*   **Trade Limit:** Do not hold more than **2 active trades** simultaneously to maintain focus and capital safety.
 
-**Bottom Line:** The market is quiet. Stay disciplined, wait for the volume confirmation, and do not chase stocks that haven't cleared their opening range.
+**Bottom Line:** The market is consolidating. Keep your alerts set for the "Opening High" levels of the top three candidates listed above. If the volume doesn't spike, stay on the sidelines.
 
 ---
 
 # 📈 Intraday Report — 2026-12-21
 
-> Auto-generated at **16:55 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **18:01 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
