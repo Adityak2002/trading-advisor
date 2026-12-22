@@ -2,35 +2,34 @@
 
 ### 📊 Market Summary: 2026-12-22
 
-The market is currently in a **consolidation phase**. Most watchlist stocks are trading within their opening 15-minute range, indicating a lack of immediate directional conviction. Only **POWERGRID.NS** has shown a breakout, but it has not yet triggered an entry based on your specific strategy parameters.
+The market is currently in a **consolidation phase**. While momentum remains generally positive across the watchlist, most stocks are trading within their initial 15-minute opening range. No immediate "buy" triggers have been met as of the latest report.
 
 ---
 
 ### 🚀 Top Entry Candidates
-*Watch these stocks closely for a breakout above their "Opening High":*
+*Watch these stocks closely for a breakout above their Opening Highs:*
 
-*   **SBIN.NS:** Strong momentum (86.4); currently hovering just cents below the opening high.
-*   **RELIANCE.NS:** High momentum (83.5); prime candidate for a breakout if volume spikes.
-*   **TCS.NS:** Solid momentum (84.0); keep an eye on the ₹2,551.60 resistance level.
-*   **AXISBANK.NS:** Trading very close to the opening high; potential for a quick move if it clears ₹1,399.40.
+*   **SBIN.NS:** Strongest momentum (86.4); currently trading just pennies below its opening high of ₹1,084.10.
+*   **RELIANCE.NS:** High momentum (83.5); sitting near the breakout threshold of ₹1,236.30.
+*   **POWERGRID.NS:** Already showed a volume-backed breakout; keep on radar for potential re-entry or continuation if it holds current levels.
 
 ---
 
 ### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** Do not force entries. Wait for the price to decisively break the opening high with a **1.8× volume surge**.
-*   **Risk Control:** You are capped at **2 concurrent trades**. Do not over-leverage.
-*   **Hard Stop:** If you enter, your maximum loss per trade is **₹100**. Exit immediately if the stop loss is hit.
-*   **The "Golden Rule":** Never add to a losing position.
-*   **Mandatory Exit:** All positions must be closed by **15:10 IST**. No exceptions.
+*   **No Active Trades:** The system is currently in "wait-and-see" mode. Do not force entries.
+*   **Risk Cap:** If you enter a trade, your maximum loss per position is strictly **₹100**.
+*   **Strict Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
+*   **Discipline:** Never add to a losing position. If the stop loss (-0.4%) is hit, exit immediately and move on.
+*   **Trade Limit:** Do not exceed **2 active trades** simultaneously to maintain focus and capital protection.
 
 ---
-*Disclaimer: This report is for informational purposes. Ensure your trading platform is ready to execute orders the moment the volume and price criteria are met.*
+*Disclaimer: This report is for informational purposes. Ensure your trading platform is synced with these parameters before executing.*
 
 ---
 
 # 📈 Intraday Report — 2026-12-22
 
-> Auto-generated at **18:48 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:10 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
