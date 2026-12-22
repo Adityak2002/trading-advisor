@@ -1,15 +1,27 @@
 # 🤖 Gemini AI Insights
 
-Here is a concise, high-level summary of the intraday report:
+### 📊 Market Summary: 2026-12-22
 
-### 📈 Market Context
-* **Session Status:** **Market Closed** (Report generated post-market at
+The market is currently in a **consolidation phase**. While most stocks are trading above their average price, they remain trapped within their initial 15-minute opening ranges. Momentum is generally positive, but the lack of volume-backed breakouts suggests a "wait-and-see" environment.
+
+#### 🚀 Top Entry Candidates (Watchlist)
+Keep a close eye on these tickers for a potential breakout above their Opening Highs:
+*   **POWERGRID.NS:** The only stock showing a confirmed volume surge (1.8×). It has already cleared its opening high; monitor for sustained momentum.
+*   **SBIN.NS & RELIANCE.NS:** Both are trading very close to their opening highs with strong momentum (80+). A minor push could trigger a valid entry.
+*   **AXISBANK.NS:** Currently testing the upper boundary of its range; watch for a volume-backed move above ₹1,399.40.
+
+#### ⚠️ Critical Warnings & Risk Management
+*   **No Active Trades:** The system is currently flat. Do not force entries; wait for the 1.8× volume surge criteria to be met.
+*   **Strict Risk Cap:** If you enter, your maximum loss per trade is capped at **₹100**. Exit immediately if the -0.4% stop loss is hit.
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. Do not carry any trades overnight.
+*   **Trade Limit:** Do not exceed **2 concurrent trades** to maintain focus and capital protection.
+*   **Avoid:** **BAJFINANCE.NS** is showing a breakdown with weak volume; avoid any long positions here.
 
 ---
 
 # 📈 Intraday Report — 2026-12-22
 
-> Auto-generated at **16:26 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **17:51 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
