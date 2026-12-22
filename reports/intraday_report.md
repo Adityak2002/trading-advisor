@@ -1,26 +1,15 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Overview
-The market is currently in a **"Wait-and-Watch"** phase. While several heavyweights (Reliance, ICICI Bank, SBIN) have failed their opening levels and are trending downward, a small cluster of stocks is holding steady just below their breakout points. No active "Buy" signals have been triggered yet, as the required volume surge is missing.
+Here is a concise, high-level summary of the intraday report:
 
-### 🚀 Top Entry Candidates (Watchlist)
-These stocks are trading above their average price and are closest to a bullish breakout:
-
-*   **POWERGRID.NS (Top Pick):** The strongest candidate. It is trading at ₹266.90, just **₹0.10 away** from its breakout trigger of ₹267.00.
-*   **INFY.NS:** Showing solid momentum (59.5); needs to clear **₹1,116.50** with high volume to confirm an entry.
-*   **ADANIENT.NS:** Boasts the highest momentum score (61.7) on the list; watch for a move above **₹2,301.70**.
-
-### ⚠️ Critical Warnings & Risk Rules
-*   **Avoid the "Laggards":** Stay clear of **RELIANCE, ICICIBANK, and SBIN**. These have "Broken Down" below their opening range, signaling price weakness.
-*   **The 15:10 Rule:** All trades **must** be closed by 3:10 PM IST. Do not carry any positions overnight, regardless of profit or loss.
-*   **Strict Loss Limit:** Maximum risk is **₹100 per trade**. If the price hits your Stop Loss, exit immediately—never "average down" or add to a losing position.
-*   **Patience is Key:** With zero active buy signals, the best move right now is to wait for a
+### 📈 Market Context
+* **Session Status:** **Market Closed** (Report generated post-market at
 
 ---
 
-# 📈 Intraday Report — 2026-12-21
+# 📈 Intraday Report — 2026-12-22
 
-> Auto-generated at **23:08 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **16:26 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -37,18 +26,18 @@ These stocks are trading above their average price and are closest to a bullish 
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **POWERGRID.NS** | ₹266.90 | ▶ Inside Range ▶ | 10.6/100 | 56 | ✅ Yes | — | — |
-| **INFY.NS** | ₹1,114.80 | ▶ Inside Range ▶ | 9.7/100 | 60 | ✅ Yes | — | — |
-| **ADANIENT.NS** | ₹2,268.50 | ▶ Inside Range ▶ | 9.3/100 | 62 | ✅ Yes | — | — |
-| **BAJFINANCE.NS** | ₹1,084.00 | ▶ Inside Range ▶ | 7.0/100 | 54 | ✅ Yes | — | — |
-| **WIPRO.NS** | ₹188.75 | ▶ Inside Range ▶ | 0.2/100 | 60 | ❌ No | — | — |
-| **TCS.NS** | ₹2,505.00 | ▶ Inside Range ▶ | -3.1/100 | 57 | ❌ No | — | — |
-| **HDFCBANK.NS** | ₹872.15 | ▶ Inside Range ▶ | -4.9/100 | 41 | ❌ No | — | — |
-| **AXISBANK.NS** | ₹1,394.90 | ▶ Inside Range ▶ | -6.7/100 | 32 | ❌ No | — | — |
-| **TMPV.NS** | ₹251.00 | 🔽 Broken Down 🔽 | -9.0/100 | 51 | ❌ No | 1.9× | — |
-| **RELIANCE.NS** | ₹1,231.00 | 🔽 Broken Down 🔽 | -16.0/100 | 42 | ❌ No | 1.1× | — |
-| **ICICIBANK.NS** | ₹1,623.10 | 🔽 Broken Down 🔽 | -19.6/100 | 20 | ❌ No | 1.7× | — |
-| **SBIN.NS** | ₹1,081.00 | 🔽 Broken Down 🔽 | -23.2/100 | 44 | ❌ No | 0.5× | — |
+| **POWERGRID.NS** | ₹268.55 | 🔼 Broken Out 🔼 | 15.5/100 | 84 | ✅ Yes | 1.8× | — |
+| **AXISBANK.NS** | ₹1,399.00 | ▶ Inside Range ▶ | 13.1/100 | 72 | ✅ Yes | — | — |
+| **SBIN.NS** | ₹1,083.90 | ▶ Inside Range ▶ | 8.4/100 | 86 | ✅ Yes | — | — |
+| **RELIANCE.NS** | ₹1,233.90 | ▶ Inside Range ▶ | 6.0/100 | 84 | ✅ Yes | — | — |
+| **TCS.NS** | ₹2,526.00 | ▶ Inside Range ▶ | 3.9/100 | 84 | ✅ Yes | — | — |
+| **HDFCBANK.NS** | ₹865.20 | ▶ Inside Range ▶ | 2.8/100 | 59 | ✅ Yes | — | — |
+| **TMPV.NS** | ₹249.65 | ▶ Inside Range ▶ | -0.1/100 | 86 | ✅ Yes | — | — |
+| **WIPRO.NS** | ₹188.99 | ▶ Inside Range ▶ | -1.5/100 | 80 | ✅ Yes | — | — |
+| **INFY.NS** | ₹1,113.80 | ▶ Inside Range ▶ | -1.9/100 | 84 | ✅ Yes | — | — |
+| **ADANIENT.NS** | ₹2,267.60 | ▶ Inside Range ▶ | -4.2/100 | 41 | ❌ No | — | — |
+| **ICICIBANK.NS** | ₹1,620.10 | ▶ Inside Range ▶ | -8.7/100 | 36 | ❌ No | — | — |
+| **BAJFINANCE.NS** | ₹1,069.00 | 🔽 Broken Down 🔽 | -17.0/100 | 56 | ❌ No | 0.6× | — |
 
 ---
 
@@ -62,12 +51,12 @@ These stocks are trading above their average price and are closest to a bullish 
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| POWERGRID.NS | ₹266.90 | ₹267.00 | ₹265.45 | 56.0 | 🟢 Yes |
-| INFY.NS | ₹1,114.80 | ₹1116.50 | ₹1105.90 | 59.5 | 🟢 Yes |
-| ADANIENT.NS | ₹2,268.50 | ₹2301.70 | ₹2214.60 | 61.7 | 🟢 Yes |
-| BAJFINANCE.NS | ₹1,084.00 | ₹1092.00 | ₹1073.70 | 54.0 | 🟢 Yes |
-| WIPRO.NS | ₹188.75 | ₹190.80 | ₹187.80 | 59.7 | 🔴 No |
-| TCS.NS | ₹2,505.00 | ₹2537.20 | ₹2506.00 | 57.3 | 🔴 No |
+| POWERGRID.NS | ₹268.55 | ₹267.00 | ₹265.30 | 84.1 | 🟢 Yes |
+| AXISBANK.NS | ₹1,399.00 | ₹1399.40 | ₹1387.50 | 71.9 | 🟢 Yes |
+| SBIN.NS | ₹1,083.90 | ₹1084.10 | ₹1076.00 | 86.4 | 🟢 Yes |
+| RELIANCE.NS | ₹1,233.90 | ₹1236.30 | ₹1227.30 | 83.5 | 🟢 Yes |
+| TCS.NS | ₹2,526.00 | ₹2551.60 | ₹2499.60 | 84.0 | 🟢 Yes |
+| HDFCBANK.NS | ₹865.20 | ₹872.65 | ₹864.15 | 58.9 | 🟢 Yes |
 
 ---
 
