@@ -1,29 +1,33 @@
 # 🤖 Gemini AI Insights
 
-Here is your high-level market summary and action plan based on the current intraday data:
+### 📊 Market Summary: 2026-12-22
 
-### 📈 Market Context
-The market is currently in a **consolidation phase**. Most major stocks (Reliance, TCS, HDFC Bank) are "Inside Range," meaning they are stuck within their first 15 minutes of trading prices. Momentum is generally positive across the board, but the lack of breakouts suggests a "wait-and-see" environment.
+The market is currently in a **consolidation phase**. While momentum remains generally positive across the watchlist, most stocks are trading within their initial 15-minute opening range. No immediate breakout triggers have been met, signaling a "wait-and-see" approach for the remainder of the session.
 
-### 🚀 Top Entry Candidate
-*   **POWERGRID.NS (Strong Buy Signal):** 
-    *   **Status:** The only stock to successfully break above its opening high (₹267.00).
-    *   **Why:** It has met the "Volume Surge" criteria (1.8x) and boasts high momentum (84). This is your primary focus for the session.
+---
 
-### ⏳ Stocks on the Verge (Watchlist)
-These stocks are hovering just below their breakout points. If they cross the "Opening High," they become valid entries:
-*   **AXISBANK.NS:** Needs to clear **₹1,399.40**.
-*   **SBIN.NS:** Needs to clear **₹1,084.10**.
-*   **RELIANCE.NS:** Needs to clear **₹1,236.30**.
+### 🚀 Top Entry Candidates
+*Watch these stocks for a clean break above their Opening Highs with a volume surge:*
 
-### ⚠️ Critical Warnings & Exits
-*   **Avoid BAJFINANCE.NS:** It
+*   **POWERGRID.NS:** Currently showing the strongest setup; it has already cleared its opening high with a 1.8× volume surge.
+*   **SBIN.NS & RELIANCE.NS:** High momentum scores (86.4 and 83.5 respectively) make these the primary candidates to watch if they break their opening range resistance.
+*   **AXISBANK.NS:** Trading just pennies below its opening high; keep a close eye for a potential breakout.
+
+---
+
+### ⚠️ Critical Warnings & Risk Rules
+*   **No Active Trades:** Do not force entries. Wait for the specific breakout criteria (Price > Opening High + Volume Surge).
+*   **Strict Risk Cap:** Limit losses to **₹100 per trade** (2% of your ₹5,000 capital).
+*   **Position Limit:** Never hold more than **2 trades** simultaneously.
+*   **Hard Exit:** All positions must be squared off by **15:10 IST**—no exceptions.
+*   **Stop-Loss Discipline:** If a trade hits the -0.4% stop loss, exit immediately. **Never "average down"** on a losing position.
+*   **Profit Protection:** Once a trade hits +0.5% profit, move your stop-loss to breakeven to protect your capital.
 
 ---
 
 # 📈 Intraday Report — 2026-12-22
 
-> Auto-generated at **21:06 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:00 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
