@@ -1,32 +1,16 @@
 # 🤖 Gemini AI Insights
 
-### 📈 **Market Executive Summary: December 22, 2026**
+Here is a high-level summary of your trading scan:
 
-**Overall Sentiment:** 🟢 **Bullish (Risk-On)**
-The market is in a healthy "buy the dip" phase. With the Nifty rising and the India VIX (fear index) dropping over 5%, volatility is low, making it an ideal environment for full-sized entries.
-
----
-
-### 🎯 **Top Entry Candidates**
-Your capital is currently 100% idle (₹10,000). Here are the two best spots to put it to work:
-
-*   **Primary Pick: Bajaj Finance (BAJFINANCE)**
-    *   **Why:** Exceptional setup (Score: 89/100). It has pulled back to its 21-day average without losing its uptrend—a classic "Momentum Pullback."
-    *   **Action:** Buy **7 shares** at ~₹1,088. 
-    *   **Safety:** Set a Stop-Loss at **₹1,020.61**.
-*   **Secondary Pick: HDFC Bank (HDFCBANK)**
-    *   **Why:** Stable blue-chip recovery. It’s less aggressive than Bajaj but offers a high-probability steady gain.
-    *   **Action:** Buy **11 shares** at ~₹876.45.
-    *   **Safety:** Set a Stop-Loss at **₹836.12**.
-
----
-
-### ⚠️ **Critical Warnings & Exits
+### 🌍 Market Context
+* **Overall Bias:** **Caution / Standby** — Domestic market weakness is overriding positive global cues.
+* **Nifty 50:** Closed down **-0.38% (25,465.20)** and is currently **below its 20-day moving average (20-EMA)**, signaling short-term weakness.
+* **Volatility (India VIX):** **13.38 (-1.78%)** — Volatility remains low, which is favorable
 
 ---
 
 # 📈 Stock Delivery Report — 2026-12-22
-> *Auto-generated at 01:09 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 16:25 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
@@ -36,18 +20,19 @@ Your capital is currently 100% idle (₹10,000). Here are the two best spots to 
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,728.55 | 📈 +0.27% |
-| India VIX | 13.39 | 📉 -5.44% |
-| S&P 500 (overnight) | 7,335.66 | 📈 +0.47% |
-| NASDAQ | 24,939.14 | 📈 +0.20% |
-| WTI Crude Oil | $81.67 | 📈 +0.52% |
-| USD / INR | 92.3600 | 📈 +0.07% |
+| Nifty 50 | 25,465.20 | 📉 -0.38% |
+| India VIX | 13.38 | 📉 -1.78% |
+| S&P 500 (overnight) | 7,349.16 | 📈 +0.66% |
+| NASDAQ | 25,017.28 | 📈 +0.52% |
+| WTI Crude Oil | $82.61 | 📈 +0.82% |
+| USD / INR | 92.7900 | 📈 +0.53% |
 
 **Key Factors:**
 - VIX 13.4 — Low fear 🟢 (full sizing)
-- S&P 500 +0.47% — Neutral
-- WTI Crude $81.67 (+0.52%) — Neutral for OILIETF
-- USD/INR 92.36 (+0.070%) — USD stable
+- S&P 500 +0.66% — Positive overnight cues 📈
+- Nifty -0.38% — Domestic market bearish
+- WTI Crude $82.61 (+0.82%) — Neutral for OILIETF
+- USD/INR 92.79 (+0.528%) — Dollar rising → intl ETFs gain in INR terms 📈
 
 ---
 ## 💼 Portfolio Status — Stock Delivery
@@ -69,67 +54,23 @@ Your capital is currently 100% idle (₹10,000). Here are the two best spots to 
 ---
 ## 🎯 Entry Candidates
 
-### 📁 Category A: Long-Term Hold
-Premium, highly stable blue-chip companies suitable for longer holding periods.
+*No entry candidates right now. All conditions not met or max positions reached.*
 
-#### #1 — HDFCBANK.NS
-**Action Rating:** Moderate (Score: 64.0/100)
+**🔍 Monitor These (Getting Closer):**
 
-| Action Details | Value | Notes |
-|---|---|---|
-| 🟢 **Buy Price** | **₹876.45** | Buy at market or limit |
-| **Shares to Buy** | **11** | Sized to limit your risk |
-| **Investment Amount** | **₹9,640.95** | Total capital to deploy |
-| 🎯 **Target Price (+10%)** | **₹964.10** | Target exit for profit |
-| 🛑 **Stop-Loss** | **₹836.12** | Hard exit to cut losses |
-| Max Risk | ₹443.63 | Only 4.60% of investment at risk |
-| Holding Time | ~20 trading days (~4 weeks) | Expected duration |
+#### 📁 Long-Term Hold Watchlist
+| Ticker | Score | Blocking Reason |
+|--------|-------|-----------------|
+| ICICIBANK.NS | 80.5 | Nifty below 20-EMA ❌ |
+| HDFCBANK.NS | 64.5 | Nifty below 20-EMA ❌ |
+| RELIANCE.NS | -79.5 | RSI=12 (need 42–55) · EMA21 < EMA50 · Price -4.1% from EMA21 (need ±4%) · Nifty below 20-EMA ❌ · Score=-80 (need ≥50) |
 
-**Simple Buying Checklist:**
-- ✅ Stock is not too expensive / overbought *(Momentum RSI: 51.4)*
-- ✅ Medium-term trend is upward *(EMA21: ₹853.32 > EMA50: ₹811.37)*
-- ✅ Price is in a good buying zone (near 21-day average) *(distance: +2.71%)*
-- ✅ No panic selling / volume is stable *(Volume multiplier: -0.61)*
-- ✅ Overall setup is strong *(Score: 64.0/100)*
-- ✅ Overall market trend is stable (Nifty above 20-day average)
-- ✅ Sector is performing well compared to Nifty
-
-> **Action on Groww:**
-> 1. Search `HDFCBANK` ➔ Buy **11 shares** at market
-> 2. Immediately place GTT sell order at **₹964.10** (Target)
-> 3. Place GTT Stop-Loss sell order at **₹836.12**
-> 4. Run `python scripts/update_position.py --mode stock` to log this trade
-
-### 📁 Category B: Short-Term Fundamentally Strong
-High-growth quality stocks entering a strong pullback/momentum setup.
-
-#### #1 — BAJFINANCE.NS
-**Action Rating:** Strong (Score: 89.0/100)
-
-| Action Details | Value | Notes |
-|---|---|---|
-| 🟢 **Buy Price** | **₹1,088.00** | Buy at market or limit |
-| **Shares to Buy** | **7** | Sized to limit your risk |
-| **Investment Amount** | **₹7,616.00** | Total capital to deploy |
-| 🎯 **Target Price (+10%)** | **₹1,196.80** | Target exit for profit |
-| 🛑 **Stop-Loss** | **₹1,020.61** | Hard exit to cut losses |
-| Max Risk | ₹471.75 | Only 6.19% of investment at risk |
-| Holding Time | ~20 trading days (~4 weeks) | Expected duration |
-
-**Simple Buying Checklist:**
-- ✅ Stock is not too expensive / overbought *(Momentum RSI: 47.5)*
-- ✅ Medium-term trend is upward *(EMA21: ₹1,081.13 > EMA50: ₹1,058.79)*
-- ✅ Price is in a good buying zone (near 21-day average) *(distance: +0.64%)*
-- ✅ No panic selling / volume is stable *(Volume multiplier: 0.85)*
-- ✅ Overall setup is strong *(Score: 89.0/100)*
-- ✅ Overall market trend is stable (Nifty above 20-day average)
-- ✅ Sector is performing well compared to Nifty
-
-> **Action on Groww:**
-> 1. Search `BAJFINANCE` ➔ Buy **7 shares** at market
-> 2. Immediately place GTT sell order at **₹1,196.80** (Target)
-> 3. Place GTT Stop-Loss sell order at **₹1,020.61**
-> 4. Run `python scripts/update_position.py --mode stock` to log this trade
+#### 📁 Short-Term Fundamentally Strong Watchlist
+| Ticker | Score | Blocking Reason |
+|--------|-------|-----------------|
+| ANGELONE.NS | 86.5 | Nifty below 20-EMA ❌ |
+| BAJFINANCE.NS | 80.5 | Nifty below 20-EMA ❌ |
+| PIDILITIND.NS | 80.5 | Nifty below 20-EMA ❌ |
 
 ---
 ## 📰 News & Sentiment
@@ -141,17 +82,17 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 
 | # | Ticker | Score | RSI | EMA Align | Near EMA21 | Vol-Z | Action |
 |---|--------|-------|-----|-----------|------------|-------|--------|
-| 1 | BAJFINANCE.NS | 89.0 | 48 | 🟢 | ✅ | 0.9 | 🎯 ENTRY |
-| 2 | HDFCBANK.NS | 64.0 | 51 | 🟢 | ✅ | -0.6 | 🎯 ENTRY |
-| 3 | ICICIBANK.NS | 62.0 | 39 | 🟢 | ✅ | -1.0 | 👀 Watch |
-| 4 | PIDILITIND.NS | 62.0 | 56 | 🟢 | ✅ | -0.5 | 👀 Watch |
-| 5 | CDSL.NS | 60.0 | 37 | 🟢 | ✅ | -0.5 | 👀 Watch |
-| 6 | ANGELONE.NS | 39.5 | 62 | 🟢 | — | -0.6 | 👀 Watch |
-| 7 | TITAN.NS | 16.0 | 46 | 🟢 | — | -0.3 | ⏸ Skip |
-| 8 | RELIANCE.NS | -35.0 | 10 | 🟢 | — | -0.6 | ⏸ Skip |
-| 9 | KEI.NS | -56.0 | 39 | 🔴 | — | -0.4 | ⏸ Skip |
-| 10 | HAVELLS.NS | -64.0 | 32 | 🔴 | — | -0.3 | ⏸ Skip |
-| 11 | POLYCAB.NS | -70.0 | 38 | 🔴 | — | -0.9 | ⏸ Skip |
+| 1 | ANGELONE.NS | 86.5 | 48 | 🟢 | ✅ | -0.4 | 👀 Watch |
+| 2 | ICICIBANK.NS | 80.5 | 42 | 🟢 | ✅ | -0.6 | 👀 Watch |
+| 3 | BAJFINANCE.NS | 80.5 | 46 | 🟢 | ✅ | -1.2 | 👀 Watch |
+| 4 | PIDILITIND.NS | 80.5 | 48 | 🟢 | ✅ | -1.1 | 👀 Watch |
+| 5 | HDFCBANK.NS | 64.5 | 55 | 🟢 | ✅ | -0.6 | 👀 Watch |
+| 6 | TITAN.NS | 51.5 | 64 | 🟢 | ✅ | 0.6 | 👀 Watch |
+| 7 | KEI.NS | -61.5 | 40 | 🔴 | — | -0.9 | ⏸ Skip |
+| 8 | POLYCAB.NS | -63.5 | 37 | 🔴 | — | -0.4 | ⏸ Skip |
+| 9 | CDSL.NS | -67.5 | 40 | 🟢 | — | -0.7 | ⏸ Skip |
+| 10 | RELIANCE.NS | -79.5 | 12 | 🔴 | — | -1.5 | ⏸ Skip |
+| 11 | HAVELLS.NS | -79.5 | 20 | 🔴 | — | -0.7 | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — Stock Delivery (Closed Trades)
@@ -168,6 +109,6 @@ High-growth quality stocks entering a strong pullback/momentum setup.
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-22 01:09 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-22 16:25 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
