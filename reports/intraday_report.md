@@ -1,35 +1,29 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-22
+Here is your high-level market summary and action plan based on the current intraday data:
 
-The market is currently in a **consolidation phase**. While momentum remains generally positive across the watchlist, most stocks are trading within their initial 15-minute opening range. No immediate "buy" triggers have been met as of the latest report.
+### 📈 Market Context
+The market is currently in a **consolidation phase**. Most major stocks (Reliance, TCS, HDFC Bank) are "Inside Range," meaning they are stuck within their first 15 minutes of trading prices. Momentum is generally positive across the board, but the lack of breakouts suggests a "wait-and-see" environment.
 
----
+### 🚀 Top Entry Candidate
+*   **POWERGRID.NS (Strong Buy Signal):** 
+    *   **Status:** The only stock to successfully break above its opening high (₹267.00).
+    *   **Why:** It has met the "Volume Surge" criteria (1.8x) and boasts high momentum (84). This is your primary focus for the session.
 
-### 🚀 Top Entry Candidates
-*Watch these stocks closely for a breakout above their Opening Highs:*
+### ⏳ Stocks on the Verge (Watchlist)
+These stocks are hovering just below their breakout points. If they cross the "Opening High," they become valid entries:
+*   **AXISBANK.NS:** Needs to clear **₹1,399.40**.
+*   **SBIN.NS:** Needs to clear **₹1,084.10**.
+*   **RELIANCE.NS:** Needs to clear **₹1,236.30**.
 
-*   **SBIN.NS:** Strongest momentum (86.4); currently trading just pennies below its opening high of ₹1,084.10.
-*   **RELIANCE.NS:** High momentum (83.5); sitting near the breakout threshold of ₹1,236.30.
-*   **POWERGRID.NS:** Already showed a volume-backed breakout; keep on radar for potential re-entry or continuation if it holds current levels.
-
----
-
-### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** The system is currently in "wait-and-see" mode. Do not force entries.
-*   **Risk Cap:** If you enter a trade, your maximum loss per position is strictly **₹100**.
-*   **Strict Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Discipline:** Never add to a losing position. If the stop loss (-0.4%) is hit, exit immediately and move on.
-*   **Trade Limit:** Do not exceed **2 active trades** simultaneously to maintain focus and capital protection.
-
----
-*Disclaimer: This report is for informational purposes. Ensure your trading platform is synced with these parameters before executing.*
+### ⚠️ Critical Warnings & Exits
+*   **Avoid BAJFINANCE.NS:** It
 
 ---
 
 # 📈 Intraday Report — 2026-12-22
 
-> Auto-generated at **20:10 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:06 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
