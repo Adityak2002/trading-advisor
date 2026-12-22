@@ -2,26 +2,35 @@
 
 ### 📊 Market Summary: 2026-12-22
 
-The market is currently in a **consolidation phase**. While most stocks are trading above their average price, they remain trapped within their initial 15-minute opening ranges. Momentum is generally positive, but the lack of volume-backed breakouts suggests a "wait-and-see" environment.
+The market is currently in a **consolidation phase**. Most watchlist stocks are trading within their opening 15-minute range, indicating a lack of immediate directional conviction. Only **POWERGRID.NS** has shown a breakout, but it has not yet triggered an entry based on your specific strategy parameters.
 
-#### 🚀 Top Entry Candidates (Watchlist)
-Keep a close eye on these tickers for a potential breakout above their Opening Highs:
-*   **POWERGRID.NS:** The only stock showing a confirmed volume surge (1.8×). It has already cleared its opening high; monitor for sustained momentum.
-*   **SBIN.NS & RELIANCE.NS:** Both are trading very close to their opening highs with strong momentum (80+). A minor push could trigger a valid entry.
-*   **AXISBANK.NS:** Currently testing the upper boundary of its range; watch for a volume-backed move above ₹1,399.40.
+---
 
-#### ⚠️ Critical Warnings & Risk Management
-*   **No Active Trades:** The system is currently flat. Do not force entries; wait for the 1.8× volume surge criteria to be met.
-*   **Strict Risk Cap:** If you enter, your maximum loss per trade is capped at **₹100**. Exit immediately if the -0.4% stop loss is hit.
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. Do not carry any trades overnight.
-*   **Trade Limit:** Do not exceed **2 concurrent trades** to maintain focus and capital protection.
-*   **Avoid:** **BAJFINANCE.NS** is showing a breakdown with weak volume; avoid any long positions here.
+### 🚀 Top Entry Candidates
+*Watch these stocks closely for a breakout above their "Opening High":*
+
+*   **SBIN.NS:** Strong momentum (86.4); currently hovering just cents below the opening high.
+*   **RELIANCE.NS:** High momentum (83.5); prime candidate for a breakout if volume spikes.
+*   **TCS.NS:** Solid momentum (84.0); keep an eye on the ₹2,551.60 resistance level.
+*   **AXISBANK.NS:** Trading very close to the opening high; potential for a quick move if it clears ₹1,399.40.
+
+---
+
+### ⚠️ Critical Warnings & Rules
+*   **No Active Trades:** Do not force entries. Wait for the price to decisively break the opening high with a **1.8× volume surge**.
+*   **Risk Control:** You are capped at **2 concurrent trades**. Do not over-leverage.
+*   **Hard Stop:** If you enter, your maximum loss per trade is **₹100**. Exit immediately if the stop loss is hit.
+*   **The "Golden Rule":** Never add to a losing position.
+*   **Mandatory Exit:** All positions must be closed by **15:10 IST**. No exceptions.
+
+---
+*Disclaimer: This report is for informational purposes. Ensure your trading platform is ready to execute orders the moment the volume and price criteria are met.*
 
 ---
 
 # 📈 Intraday Report — 2026-12-22
 
-> Auto-generated at **17:51 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **18:48 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
