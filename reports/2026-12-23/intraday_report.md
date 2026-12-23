@@ -1,15 +1,30 @@
 # 🤖 Gemini AI Insights
 
-Here is a high-level summary of the intraday trading report:
+### 📊 Market Strategy Brief: 2026-12-23
 
-### 📊 Market Context
-* **Sector Split:** The market showed clear divergence. Auto (**TMPV**) and Select
+The market is currently in a **"Wait and See"** phase. While several stocks have breached their opening ranges, the strategy’s strict volume requirements are filtering out most candidates to prevent false breakouts.
+
+#### **Top Entry Candidates (Watchlist)**
+*   **TMPV.NS:** Currently leading with a 2.7× volume surge and a clean breakout above the opening high (₹251.10). This is your primary candidate for a long position.
+*   **BAJFINANCE.NS:** Showing a solid breakout with a 1.7× volume surge. Keep a close eye for sustained momentum above ₹1,072.90.
+*   **ICICIBANK.NS:** Has broken the opening high, but **lacks the required volume surge** (currently at 0.7×). Do not enter until volume picks up significantly.
+
+#### **Critical Warnings & Rules**
+*   **Volume is King:** Do not enter any trade unless the volume is **≥1.8× the average**. This is your primary filter to avoid "fake-outs."
+*   **Strict Risk Cap:** You are limited to a maximum of **₹100 loss per trade**. If the price hits your -0.4% stop loss, exit immediately—no exceptions.
+*   **No Overnight Risk:** All positions must be closed by **15:10 IST**. Do not hold anything into the next session.
+*   **Trade Limit:** Do not exceed **2 active trades** simultaneously. Focus is essential for intraday success.
+
+#### **Actionable Summary**
+*   **Current Status:** Neutral/Waiting.
+*   **Immediate Action:** Monitor **TMPV.NS** and **BAJFINANCE.NS** for continued strength.
+*   **Avoid:** Do not chase stocks like **TCS** or **INFY**; they are currently breaking down (short territory), which falls outside your current "Opening Price Breakout" (Long-only) mandate.
 
 ---
 
 # 📈 Intraday Report — 2026-12-23
 
-> Auto-generated at **18:27 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **19:57 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
