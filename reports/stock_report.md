@@ -1,31 +1,31 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Trading Executive Summary: 2026-12-23
+### 📊 Market Summary & Action Plan (2026-12-23)
 
-The market is currently in a **"Wait and Watch"** phase. While individual stock setups are improving, the broader market index (Nifty 50) is failing to meet your entry criteria, keeping your capital sidelined.
+The market is currently in a **"Wait and See"** phase. While individual stock setups look promising, the broader Nifty index is underperforming, which is triggering your safety filters and keeping your capital sidelined.
 
 #### **Market Context**
-*   **Sentiment:** Neutral. Despite positive global cues (S&P 500 up), the Nifty 50 is trading below its 20-day EMA, which acts as a "red light" for your momentum strategy.
-*   **Volatility:** Low (VIX 13.1), suggesting a stable environment, but lacking the bullish momentum required to trigger entries.
-*   **Macro:** Falling crude oil prices are a positive tailwind, but the rising USD/INR may pressure domestic liquidity.
+*   **Sentiment:** Neutral. Despite positive cues from the US (S&P 500 up), the Nifty is struggling to stay above its 20-day EMA, which acts as a "stop-light" for your strategy.
+*   **Volatility:** Low (VIX 13.07). This is a healthy environment for trading, but only if the index trend aligns.
+*   **Macro:** Falling oil prices are a positive tailwind, but the rising USD/INR suggests potential currency-related pressure on domestic markets.
 
 #### **Top Entry Candidates (The "Watchlist")**
-You have several high-quality stocks ready to trigger, provided the Nifty 50 recovers its 20-day EMA:
-*   **ICICIBANK.NS & BAJFINANCE.NS:** Top-ranked (Score 81.2). Both are technically aligned and sitting at ideal pullback levels.
-*   **HDFCBANK.NS & PIDILITIND.NS:** Strong secondary candidates (Score 75.2).
-*   **Action:** Do not enter yet. Wait for the Nifty 50 to close above its 20-day EMA to confirm a trend reversal.
+You have several high-quality stocks ready to go, but they are currently **blocked** because the Nifty index is below its 20-day EMA.
+*   **Tier 1 (High Score):** `ICICIBANK.NS` and `BAJFINANCE.NS` (Score: 81.2). These are your primary targets once the index recovers.
+*   **Tier 2 (Solid Setup):** `HDFCBANK.NS` and `PIDILITIND.NS` (Score: 75.2).
+*   **Action:** Do not enter yet. Wait for the Nifty to reclaim its 20-day EMA to confirm a broader market uptrend.
 
-#### **Critical Warnings & Portfolio Status**
-*   **Capital Status:** 100% Cash (₹10,000). You are currently protected from market downside.
-*   **Strategy Health:** Your win rate is currently 0% (1 loss). Avoid "revenge trading" to recover the ₹243.50 loss; stick strictly to the momentum pullback rules.
-*   **Avoid:** **RELIANCE.NS** and **HAVELLS.NS**. Both are showing weak momentum (RSI < 20) and poor technical alignment; they are currently "value traps" rather than momentum opportunities.
+#### **Critical Warnings & Strategy Notes**
+*   **Index Filter is King:** Your strategy is currently prioritizing capital preservation by refusing to trade while the Nifty is weak. **Maintain this discipline.**
+*   **Avoid "Falling Knives":** Stocks like `RELIANCE.NS` and `HAVELLS.NS` have very low RSI scores (13). These are in a strong downtrend; do not attempt to "catch" these until the momentum shifts back to positive.
+*   **Performance Check:** You are currently 0/1 on closed trades with a loss of ₹243.50. Ensure your next entry is strictly rule-based to avoid compounding losses.
 
-**Bottom Line:** The system is functioning correctly by keeping you out of the market. **Patience is your primary trade today.** Wait for the Nifty 50 to reclaim its 20-day EMA before deploying capital into the top-ranked banking or finance stocks.
+**Bottom Line:** Keep your ₹10,000 in cash. The setups are ready, but the market environment is not. **Wait for a Nifty breakout above the 20-EMA before deploying capital.**
 
 ---
 
 # 📈 Stock Delivery Report — 2026-12-23
-> *Auto-generated at 16:33 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 18:19 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
@@ -39,13 +39,13 @@ You have several high-quality stocks ready to trigger, provided the Nifty 50 rec
 | India VIX | 13.07 | 📉 -4.02% |
 | S&P 500 (overnight) | 7,349.16 | 📈 +0.66% |
 | NASDAQ | 25,017.28 | 📈 +0.52% |
-| WTI Crude Oil | $81.66 | 📉 -3.18% |
+| WTI Crude Oil | $82.08 | 📉 -2.68% |
 | USD / INR | 92.8450 | 📈 +0.51% |
 
 **Key Factors:**
 - VIX 13.1 — Low fear 🟢 (full sizing)
 - S&P 500 +0.66% — Positive overnight cues 📈
-- WTI Crude $81.66 (-3.18%) — Bearish for OILIETF 📉
+- WTI Crude $82.08 (-2.68%) — Bearish for OILIETF 📉
 - USD/INR 92.84 (+0.507%) — Dollar rising → intl ETFs gain in INR terms 📈
 
 ---
@@ -123,6 +123,6 @@ You have several high-quality stocks ready to trigger, provided the Nifty 50 rec
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-23 16:33 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-23 18:19 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
