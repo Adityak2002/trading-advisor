@@ -1,28 +1,30 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-23
+### 📊 Market Summary: Intraday Analysis (2026-12-23)
 
-The market is currently showing mixed sentiment with a clear divergence between high-momentum breakouts and consolidation. While several stocks have cleared their opening range, volume confirmation remains the primary filter for entry.
+The market is currently in a **"Wait and See"** phase. While several stocks have breached their opening range, the strategy’s strict volume requirements are filtering out most candidates to prevent false breakouts.
 
-#### **🚀 Top Entry Candidates**
-*   **TMPV.NS:** The strongest candidate. It has broken the opening high with a significant **2.7× volume surge**, indicating high conviction.
-*   **BAJFINANCE.NS:** A solid secondary candidate. It has cleared the opening high with a **1.7× volume surge**, meeting your minimum criteria for a breakout.
-*   **ICICIBANK.NS:** Currently above the opening high, but **lacks volume confirmation** (0.7×). Monitor for a sudden spike in buying pressure before considering an entry.
+#### 🚀 Top Entry Candidates
+*   **TMPV.NS:** Strongest candidate. It has broken the opening high with a **2.7× volume surge**, confirming genuine buying interest.
+*   **BAJFINANCE.NS:** Secondary candidate. It has cleared the opening high with a **1.7× volume surge**, just shy of the 1.8× threshold but showing solid momentum.
+*   **Watchlist:** Keep a close eye on **SBIN, HDFCBANK, and RELIANCE**. They are currently trading inside their opening range; a breakout here with high volume would trigger an entry.
 
-#### **⚠️ Critical Warnings & Rules**
-*   **Volume is King:** Do not enter a breakout unless the volume is at least **1.8× the average**. Avoid "fake-outs" where price moves without institutional participation.
-*   **Strict Risk Cap:** You are limited to **2 concurrent trades**. Do not chase the market if you are already at capacity.
-*   **Hard Stop-Loss:** If a trade hits the **-0.4% stop-loss**, exit immediately. Never "hope" for a reversal.
-*   **The 15:10 Deadline:** All positions must be closed by **15:10 IST**. Do not carry any trades overnight, regardless of the P&L.
-*   **Trailing Stop:** Once a trade hits **+0.5% profit**, move your stop-loss to breakeven to protect your capital.
+#### ⚠️ Critical Warnings & Rules
+*   **No Active Trades:** The system has not triggered any entries yet. Do not force a trade; wait for the volume confirmation.
+*   **Strict Risk Cap:** You are limited to **₹100 risk per trade**. If a trade hits the -0.4% stop loss, exit immediately—no exceptions.
+*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. Do not hold anything overnight.
+*   **Volume Filter:** Only enter if the volume is at least **1.8× the average**. Low-volume breakouts are "traps" and should be ignored.
+*   **Position Limit:** Maximum of **2 concurrent trades**. Keep your focus narrow to manage risk effectively.
 
-**Action Plan:** Focus exclusively on **TMPV.NS** and **BAJFINANCE.NS**. If volume fails to sustain, stay in cash. **Capital preservation is the priority.**
+***
+
+**Analyst Note:** The market is showing mixed signals with some tech stocks (TCS, INFY) breaking down on high volume. Stay disciplined and prioritize the high-volume breakouts in the financial/momentum sectors listed above.
 
 ---
 
 # 📈 Intraday Report — 2026-12-23
 
-> Auto-generated at **16:35 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **17:27 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
