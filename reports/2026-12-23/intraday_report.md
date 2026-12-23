@@ -1,31 +1,28 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-23
+### 📊 Market Strategy Summary: 2026-12-23
 
-The market is currently in a **"Wait and See"** phase. While several stocks have cleared their opening range, the strategy’s strict volume requirements are filtering out most candidates to prevent false breakouts.
+The market is currently in a **"Wait and Watch"** phase. While several stocks have cleared their opening range, the strategy’s strict volume requirements are filtering out most candidates to ensure high-probability entries.
 
 #### 🚀 Top Entry Candidates
-*   **TMPV.NS:** The strongest candidate. It has broken the opening high with a **2.7× volume surge**, confirming genuine buying interest.
-*   **BAJFINANCE.NS:** A secondary candidate. It has broken the opening high with a **1.7× volume surge**, sitting just below the required 1.8× threshold. Monitor for a slight uptick in volume before entering.
+*   **TMPV.NS (₹251.95):** The strongest candidate. It has broken the opening high with a **2.7× volume surge**, meeting all strategy criteria.
+*   **BAJFINANCE.NS (₹1,081.80):** A secondary candidate. It has broken the opening high with a **1.7× volume surge** (approaching the 1.8× threshold).
+*   **ICICIBANK.NS (₹1,635.00):** Currently above the opening high, but **lacks the required volume surge** (0.7×). Monitor for a sudden spike in buying pressure.
 
-#### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** Currently, no positions are open. Do not force entries; wait for the volume confirmation.
-*   **Volume is King:** Do not enter a breakout unless the volume is **≥1.8× the average**. Low-volume breakouts are prone to "whipsaws" (sudden reversals).
-*   **Strict Risk Control:** 
-    *   **Max 2 trades** allowed simultaneously.
-    *   **Hard Stop Loss:** Exit immediately if the price drops 0.4% below entry.
-    *   **Auto-Exit:** All positions must be closed by **15:10 IST**—no exceptions.
-*   **Avoid:** Ignore stocks like *ICICIBANK.NS*; despite the price breakout, the volume is too low (0.7×), indicating a lack of institutional conviction.
+#### ⚠️ Critical Warnings & Risk Management
+*   **No Active Trades:** The system has not triggered an entry yet. Do not force trades; wait for the volume confirmation.
+*   **Strict Risk Cap:** If you enter, your maximum loss per trade is **₹100**. Exit immediately if the -0.4% stop loss is hit.
+*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
+*   **Avoid "Fakeouts":** Stocks like *TCS* and *INFY* show high volume but are breaking *downward*. Do not attempt to "catch a falling knife" by buying these.
+*   **Position Limit:** Do not hold more than **2 trades** simultaneously to maintain focus and capital protection.
 
-***
-
-**Action Plan:** Keep a close eye on **TMPV.NS**. If it holds above the opening high, it is your primary trade. If volume fades, stay in cash.
+**Action Plan:** Keep a close eye on **TMPV.NS** for immediate entry and monitor **BAJFINANCE.NS** for a potential volume-backed breakout.
 
 ---
 
 # 📈 Intraday Report — 2026-12-23
 
-> Auto-generated at **21:03 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:49 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
