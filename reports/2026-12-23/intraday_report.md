@@ -1,30 +1,31 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Strategy Brief: 2026-12-23
+### 📊 Market Summary: 2026-12-23
 
-The market is currently in a **"Wait and See"** phase. While several stocks have breached their opening ranges, the strategy’s strict volume requirements are filtering out most candidates to prevent false breakouts.
+The market is currently in a **"Wait and See"** phase. While several stocks have cleared their opening range, the strategy’s strict volume requirements are filtering out most candidates to prevent false breakouts.
 
-#### **Top Entry Candidates (Watchlist)**
-*   **TMPV.NS:** Currently leading with a 2.7× volume surge and a clean breakout above the opening high (₹251.10). This is your primary candidate for a long position.
-*   **BAJFINANCE.NS:** Showing a solid breakout with a 1.7× volume surge. Keep a close eye for sustained momentum above ₹1,072.90.
-*   **ICICIBANK.NS:** Has broken the opening high, but **lacks the required volume surge** (currently at 0.7×). Do not enter until volume picks up significantly.
+#### 🚀 Top Entry Candidates
+*   **TMPV.NS:** The strongest candidate. It has broken the opening high with a **2.7× volume surge**, confirming genuine buying interest.
+*   **BAJFINANCE.NS:** A secondary candidate. It has broken the opening high with a **1.7× volume surge**, sitting just below the required 1.8× threshold. Monitor for a slight uptick in volume before entering.
 
-#### **Critical Warnings & Rules**
-*   **Volume is King:** Do not enter any trade unless the volume is **≥1.8× the average**. This is your primary filter to avoid "fake-outs."
-*   **Strict Risk Cap:** You are limited to a maximum of **₹100 loss per trade**. If the price hits your -0.4% stop loss, exit immediately—no exceptions.
-*   **No Overnight Risk:** All positions must be closed by **15:10 IST**. Do not hold anything into the next session.
-*   **Trade Limit:** Do not exceed **2 active trades** simultaneously. Focus is essential for intraday success.
+#### ⚠️ Critical Warnings & Rules
+*   **No Active Trades:** Currently, no positions are open. Do not force entries; wait for the volume confirmation.
+*   **Volume is King:** Do not enter a breakout unless the volume is **≥1.8× the average**. Low-volume breakouts are prone to "whipsaws" (sudden reversals).
+*   **Strict Risk Control:** 
+    *   **Max 2 trades** allowed simultaneously.
+    *   **Hard Stop Loss:** Exit immediately if the price drops 0.4% below entry.
+    *   **Auto-Exit:** All positions must be closed by **15:10 IST**—no exceptions.
+*   **Avoid:** Ignore stocks like *ICICIBANK.NS*; despite the price breakout, the volume is too low (0.7×), indicating a lack of institutional conviction.
 
-#### **Actionable Summary**
-*   **Current Status:** Neutral/Waiting.
-*   **Immediate Action:** Monitor **TMPV.NS** and **BAJFINANCE.NS** for continued strength.
-*   **Avoid:** Do not chase stocks like **TCS** or **INFY**; they are currently breaking down (short territory), which falls outside your current "Opening Price Breakout" (Long-only) mandate.
+***
+
+**Action Plan:** Keep a close eye on **TMPV.NS**. If it holds above the opening high, it is your primary trade. If volume fades, stay in cash.
 
 ---
 
 # 📈 Intraday Report — 2026-12-23
 
-> Auto-generated at **19:57 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:03 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
