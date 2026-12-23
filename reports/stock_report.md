@@ -1,30 +1,30 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Trading Summary: 2026-12-23
+### 📊 Market Summary: 2026-12-23
 
-The market is currently in a **"Wait and See"** phase. Despite low volatility (VIX 13.1), the broader Nifty index is trading below its 20-day EMA, which is acting as a primary filter preventing new entries.
+The market is currently in a **"Wait and Watch"** phase. While volatility (VIX) is low, the broader index (Nifty 50) is struggling to maintain momentum, keeping your capital on the sidelines.
 
 #### **Market Context**
-*   **Sentiment:** Neutral. While fear is low, the Nifty’s failure to hold the 20-EMA keeps the system in a defensive posture.
-*   **Global Cues:** Mixed. Tech stocks (NASDAQ) are under pressure, and falling oil prices are a headwind for energy-related assets.
-*   **Currency:** USD/INR is rising (+0.50%), which typically favors international ETFs but signals broader market caution.
+*   **Sentiment:** Neutral. Global cues are mixed, with tech stocks (NASDAQ) under pressure and the Nifty 50 trading below its key 20-day moving average.
+*   **Capital Status:** 100% Cash (₹10,000). No active positions.
+*   **Key Driver:** The Nifty 50’s failure to hold the 20-EMA is the primary "blocker" preventing new entries across your entire watchlist.
 
-#### **Top Entry Candidates (Watchlist)**
-*   **The "Ready-to-Go" Group:** **ICICIBANK, BAJFINANCE, HDFCBANK, and PIDILITIND** are all showing high technical scores (73–79). 
-*   **The Trigger:** These stocks are fundamentally sound and technically aligned, but they are currently **blocked** because the Nifty index is below its 20-EMA. 
-*   **Action:** Monitor these closely. If the Nifty recovers above its 20-EMA, these are your primary candidates for immediate deployment.
+#### **Top Entry Candidates (Monitor Only)**
+These stocks are fundamentally strong and technically healthy, but they are currently **restricted** by the broader market trend:
+*   **ICICIBANK.NS & BAJFINANCE.NS:** Highest scores (79.5). Ready for entry the moment the Nifty 50 recovers its 20-EMA.
+*   **HDFCBANK.NS & PIDILITIND.NS:** Strong secondary picks (73.5) showing good alignment with moving averages.
 
-#### **Critical Warnings & Exits**
-*   **Capital Status:** 100% Cash. No active positions.
-*   **Avoid:** **RELIANCE, HAVELLS, and POLYCAB.** These are showing poor momentum (RSI < 40) and broken EMA alignments. Do not attempt to "catch the falling knife" here.
-*   **Performance Note:** The strategy is currently 0-1 with a loss of ₹243.50. Maintain strict adherence to the "Nifty 20-EMA" filter to avoid further stop-loss hits in a weak market.
+#### **Critical Warnings & Strategy Notes**
+*   **The "Nifty Filter":** Do not force trades. Your strategy requires the Nifty 50 to be above its 20-EMA to confirm a bullish environment. Currently, this condition is **not met**.
+*   **Avoid "Falling Knives":** Stocks like **RELIANCE.NS** and **HAVELLS.NS** have extremely low RSI (13) and poor EMA alignment. These are currently "Skip" candidates—do not attempt to catch the bottom.
+*   **Performance Check:** Your previous trade resulted in a loss (-7.14%). Ensure your next entry strictly adheres to the "Momentum Pullback" rules to avoid repeating the previous stop-loss hit.
 
-**Bottom Line:** Stay patient. The system is designed to protect your ₹10,000 capital by sitting out until the market trend confirms a recovery. **Wait for the Nifty to reclaim the 20-EMA before deploying capital.**
+**Action Plan:** Stay in cash. Monitor the Nifty 50 for a breakout above the 20-EMA; if that happens, prioritize **ICICIBANK** or **BAJFINANCE** for your next deployment.
 
 ---
 
 # 📈 Stock Delivery Report — 2026-12-23
-> *Auto-generated at 20:51 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 22:29 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
@@ -36,16 +36,16 @@ The market is currently in a **"Wait and See"** phase. Despite low volatility (V
 |---------------|-------|--------|
 | Nifty 50 | 25,526.00 | 📉 -0.14% |
 | India VIX | 13.07 | 📉 -4.02% |
-| S&P 500 (overnight) | 7,316.35 | 📉 -0.45% |
-| NASDAQ | 24,765.22 | 📉 -1.01% |
-| WTI Crude Oil | $80.92 | 📉 -4.05% |
+| S&P 500 (overnight) | 7,329.58 | 📉 -0.27% |
+| NASDAQ | 24,814.13 | 📉 -0.81% |
+| WTI Crude Oil | $81.37 | 📉 -3.52% |
 | USD / INR | 92.8350 | 📈 +0.50% |
 
 **Key Factors:**
 - VIX 13.1 — Low fear 🟢 (full sizing)
-- S&P 500 -0.45% — Neutral
-- NASDAQ -1.01% — Tech bearish
-- WTI Crude $80.92 (-4.05%) — Bearish for OILIETF 📉
+- S&P 500 -0.27% — Neutral
+- NASDAQ -0.81% — Tech bearish
+- WTI Crude $81.37 (-3.52%) — Bearish for OILIETF 📉
 - USD/INR 92.83 (+0.496%) — Dollar rising → intl ETFs gain in INR terms 📈
 
 ---
@@ -123,6 +123,6 @@ The market is currently in a **"Wait and See"** phase. Despite low volatility (V
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-23 20:51 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-23 22:29 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
