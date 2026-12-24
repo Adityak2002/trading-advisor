@@ -1,31 +1,30 @@
 # 🤖 Gemini AI Insights
 
-Here is your high-level market summary for **December 24, 2026**:
+### 📊 Market Summary: 2026-12-24
 
-### 📉 Market Context: Bearish & Stagnant
-The market is currently showing **weakness**. Most stocks on the watchlist failed to break upward, with the majority either stuck in a sideways range or breaking below their opening lows.
-*   **Sentiment:** Negative. 7 out of 12 tracked stocks have "Broken Down" (fallen below their morning floor).
-*   **Momentum:** Very low across the board, particularly in heavyweights like HDFC Bank and ICICI Bank.
-*   **Volume:** No significant "buying surges" were detected, indicating a lack of institutional interest today.
+The market is currently in a **"Wait and See"** phase. No stocks have triggered the Opening Price Breakout strategy today, as most assets are either trading within their initial 15-minute range or have broken down below their opening lows.
 
-### 🚫 Top Entry Candidates: None
-There are **no active buy signals** at this time. 
-*   **Closest to Watch:** **ADANIENT** and **SBIN** are the only stocks showing moderate momentum, but they remain trapped inside their opening price range. 
-*   **The Verdict:** Do not force a trade. The strategy requires a clean breakout above the "Opening High" with high volume, which has not happened.
+#### 🎯 Top Entry Candidates (Watchlist)
+These stocks are showing the most potential if they break above their opening highs with high volume:
+*   **SBIN.NS:** Currently trading near the opening high with positive momentum.
+*   **RELIANCE.NS:** Showing strong momentum and trading above its average price.
+*   **ADANIENT.NS:** Closest to the breakout level; keep a close eye on the ₹2,295.70 mark.
 
-### ⚠️ Critical Warnings & Action Plan
-*   **No Trade Zone:** Since no stocks met the breakout criteria, the safest action today was to **stay in cash**. 
-*   **Hard Stop:** The market is now past the **15:10 IST auto-square-off time**. All positions should be closed to avoid overnight volatility.
-*   **Capital Preservation:** With a small capital base of ₹5,000, avoiding "fake-outs" in a weak market is more important than chasing small gains.
-*   **Next Step:** Wait for the next market open. Do not attempt to enter trades in the post-market session.
+#### ⚠️ Critical Warnings & Rules
+*   **No Active Trades:** Do not force entries. The strategy requires a specific volume surge (≥1.8× average) to confirm a breakout.
+*   **Avoid "Broken Down" Stocks:** Stocks like **TCS, INFOSYS, and WIPRO** have broken below their opening lows; avoid buying these as they are currently in a downtrend.
+*   **Strict Risk Control:** 
+    *   Max 2 trades allowed simultaneously.
+    *   Stop loss is non-negotiable at -0.4%.
+    *   **Mandatory Exit:** All positions must be closed by **15:10 IST**—no exceptions.
 
-**Summary: A "No-Trade" day is a successful day for risk management.**
+**Bottom Line:** The market is sluggish. Stay disciplined, wait for the volume-backed breakout, and do not trade if the criteria are not met.
 
 ---
 
 # 📈 Intraday Report — 2026-12-24
 
-> Auto-generated at **18:32 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **19:58 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
