@@ -1,28 +1,29 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Strategy Summary: 2026-12-23
+### 📊 Market Summary: 2026-12-24
 
-The market is currently in a **"Wait and Watch"** phase. While several stocks have cleared their opening range, the strategy’s strict volume requirements are filtering out most candidates to ensure high-probability entries.
+The market is currently in a **"Wait and See"** phase. No stocks met the strict criteria for an Opening Price Breakout today, as most tickers failed to breach their opening range with the required volume surge.
 
-#### 🚀 Top Entry Candidates
-*   **TMPV.NS (₹251.95):** The strongest candidate. It has broken the opening high with a **2.7× volume surge**, meeting all strategy criteria.
-*   **BAJFINANCE.NS (₹1,081.80):** A secondary candidate. It has broken the opening high with a **1.7× volume surge** (approaching the 1.8× threshold).
-*   **ICICIBANK.NS (₹1,635.00):** Currently above the opening high, but **lacks the required volume surge** (0.7×). Monitor for a sudden spike in buying pressure.
+#### 🎯 Top Entry Candidates (Watchlist)
+These stocks are currently trading within their initial 15-minute range. Monitor these for a potential breakout:
+*   **SBIN.NS:** Strongest candidate; trading above average price with decent momentum.
+*   **RELIANCE.NS:** Currently trading above average price; keep an eye on the ₹1,234.30 resistance level.
+*   **ADANIENT.NS:** High momentum (71.7), but currently trading below the average price.
 
-#### ⚠️ Critical Warnings & Risk Management
-*   **No Active Trades:** The system has not triggered an entry yet. Do not force trades; wait for the volume confirmation.
-*   **Strict Risk Cap:** If you enter, your maximum loss per trade is **₹100**. Exit immediately if the -0.4% stop loss is hit.
-*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Avoid "Fakeouts":** Stocks like *TCS* and *INFY* show high volume but are breaking *downward*. Do not attempt to "catch a falling knife" by buying these.
-*   **Position Limit:** Do not hold more than **2 trades** simultaneously to maintain focus and capital protection.
+#### ⚠️ Critical Warnings & Rules
+*   **No Active Trades:** The strategy did not trigger any entries today. Do not force trades.
+*   **Volume is Key:** A breakout is only valid if accompanied by a **1.8× volume surge**. Without this, the risk of a "fakeout" is too high.
+*   **Strict Risk Management:** If you do enter, your maximum loss per trade is capped at **₹100**. 
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
+*   **Discipline:** Never add to a losing position. If the stop loss (-0.4%) is hit, exit immediately.
 
-**Action Plan:** Keep a close eye on **TMPV.NS** for immediate entry and monitor **BAJFINANCE.NS** for a potential volume-backed breakout.
+**Bottom Line:** The market lacks the necessary conviction for this strategy today. Stay sidelined unless a clear, high-volume breakout occurs.
 
 ---
 
-# 📈 Intraday Report — 2026-12-23
+# 📈 Intraday Report — 2026-12-24
 
-> Auto-generated at **21:49 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **16:36 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -39,18 +40,18 @@ The market is currently in a **"Wait and Watch"** phase. While several stocks ha
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **TMPV.NS** | ₹251.95 | 🔼 Broken Out 🔼 | 21.8/100 | 33 | ✅ Yes | 2.7× | — |
-| **BAJFINANCE.NS** | ₹1,081.80 | 🔼 Broken Out 🔼 | 21.6/100 | 44 | ✅ Yes | 1.7× | — |
-| **ICICIBANK.NS** | ₹1,635.00 | 🔼 Broken Out 🔼 | 17.4/100 | 51 | ✅ Yes | 0.7× | — |
-| **SBIN.NS** | ₹1,086.90 | ▶ Inside Range ▶ | 6.8/100 | 44 | ✅ Yes | — | — |
-| **HDFCBANK.NS** | ₹862.50 | ▶ Inside Range ▶ | 2.6/100 | 31 | ✅ Yes | — | — |
-| **RELIANCE.NS** | ₹1,230.00 | ▶ Inside Range ▶ | 2.3/100 | 47 | ✅ Yes | — | — |
-| **ADANIENT.NS** | ₹2,256.90 | ▶ Inside Range ▶ | -2.2/100 | 46 | ✅ Yes | — | — |
-| **AXISBANK.NS** | ₹1,399.70 | ▶ Inside Range ▶ | -2.4/100 | 27 | ❌ No | — | — |
-| **POWERGRID.NS** | ₹267.40 | ▶ Inside Range ▶ | -2.6/100 | 58 | ❌ No | — | — |
-| **TCS.NS** | ₹2,497.00 | 🔽 Broken Down 🔽 | -9.0/100 | 44 | ❌ No | 2.4× | — |
-| **INFY.NS** | ₹1,101.90 | 🔽 Broken Down 🔽 | -12.6/100 | 36 | ❌ No | 2.8× | — |
-| **WIPRO.NS** | ₹186.30 | 🔽 Broken Down 🔽 | -20.0/100 | 45 | ❌ No | 0.8× | — |
+| **ADANIENT.NS** | ₹2,289.90 | ▶ Inside Range ▶ | 4.8/100 | 72 | ❌ No | — | — |
+| **SBIN.NS** | ₹1,091.80 | ▶ Inside Range ▶ | 4.2/100 | 45 | ✅ Yes | — | — |
+| **RELIANCE.NS** | ₹1,227.90 | ▶ Inside Range ▶ | 2.8/100 | 67 | ✅ Yes | — | — |
+| **ICICIBANK.NS** | ₹1,630.00 | ▶ Inside Range ▶ | -4.1/100 | 37 | ❌ No | — | — |
+| **HDFCBANK.NS** | ₹857.40 | ▶ Inside Range ▶ | -10.1/100 | 26 | ❌ No | — | — |
+| **BAJFINANCE.NS** | ₹1,070.30 | 🔽 Broken Down 🔽 | -16.0/100 | 41 | ❌ No | 1.1× | — |
+| **POWERGRID.NS** | ₹266.70 | 🔽 Broken Down 🔽 | -17.0/100 | 51 | ❌ No | 0.4× | — |
+| **TCS.NS** | ₹2,468.20 | 🔽 Broken Down 🔽 | -20.0/100 | 42 | ❌ No | 1.0× | — |
+| **AXISBANK.NS** | ₹1,391.10 | 🔽 Broken Down 🔽 | -20.0/100 | 46 | ❌ No | 0.7× | — |
+| **INFY.NS** | ₹1,080.00 | 🔽 Broken Down 🔽 | -22.8/100 | 24 | ❌ No | 1.1× | — |
+| **TMPV.NS** | ₹248.80 | 🔽 Broken Down 🔽 | -22.8/100 | 26 | ❌ No | 1.0× | — |
+| **WIPRO.NS** | ₹181.79 | 🔽 Broken Down 🔽 | -22.8/100 | 36 | ❌ No | 1.6× | — |
 
 ---
 
@@ -64,12 +65,11 @@ The market is currently in a **"Wait and Watch"** phase. While several stocks ha
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| TMPV.NS | ₹251.95 | ₹251.10 | ₹248.35 | 32.7 | 🟢 Yes |
-| BAJFINANCE.NS | ₹1,081.80 | ₹1072.90 | ₹1057.00 | 43.7 | 🟢 Yes |
-| ICICIBANK.NS | ₹1,635.00 | ₹1628.30 | ₹1609.50 | 50.7 | 🟢 Yes |
-| SBIN.NS | ₹1,086.90 | ₹1088.20 | ₹1079.60 | 44.4 | 🟢 Yes |
-| HDFCBANK.NS | ₹862.50 | ₹864.50 | ₹854.65 | 30.6 | 🟢 Yes |
-| RELIANCE.NS | ₹1,230.00 | ₹1235.50 | ₹1226.50 | 47.5 | 🟢 Yes |
+| ADANIENT.NS | ₹2,289.90 | ₹2295.70 | ₹2255.00 | 71.7 | 🔴 No |
+| SBIN.NS | ₹1,091.80 | ₹1095.40 | ₹1086.80 | 44.8 | 🟢 Yes |
+| RELIANCE.NS | ₹1,227.90 | ₹1234.30 | ₹1228.30 | 67.1 | 🟢 Yes |
+| ICICIBANK.NS | ₹1,630.00 | ₹1632.40 | ₹1627.00 | 36.8 | 🔴 No |
+| HDFCBANK.NS | ₹857.40 | ₹864.40 | ₹857.90 | 26.2 | 🔴 No |
 
 ---
 
