@@ -1,30 +1,32 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-24
+Here is a high-level summary of today’s intraday report:
 
-The market is currently in a **"Wait and See"** phase. No stocks have triggered the Opening Price Breakout strategy today, as most assets are either trading within their initial 15-minute range or have broken down below their opening lows.
+### 📉 **Market Context & Sentiment**
+* **Weak / Bearish Sentiment:** Out of 12 tracked stocks, **none broke out to the upside**. 
+* **7 stocks broke down** below their opening low (including TCS, INFY, and Wipro), signaling widespread selling pressure.
+* **5 stocks remained range-bound**, showing minor resilience but lacking sufficient buying volume for an entry.
 
-#### 🎯 Top Entry Candidates (Watchlist)
-These stocks are showing the most potential if they break above their opening highs with high volume:
-*   **SBIN.NS:** Currently trading near the opening high with positive momentum.
-*   **RELIANCE.NS:** Showing strong momentum and trading above its average price.
-*   **ADANIENT.NS:** Closest to the breakout level; keep a close eye on the ₹2,295.70 mark.
+---
 
-#### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** Do not force entries. The strategy requires a specific volume surge (≥1.8× average) to confirm a breakout.
-*   **Avoid "Broken Down" Stocks:** Stocks like **TCS, INFOSYS, and WIPRO** have broken below their opening lows; avoid buying these as they are currently in a downtrend.
-*   **Strict Risk Control:** 
-    *   Max 2 trades allowed simultaneously.
-    *   Stop loss is non-negotiable at -0.4%.
-    *   **Mandatory Exit:** All positions must be closed by **15:10 IST**—no exceptions.
+### 🎯 **Top Entry Candidates**
+* **Active Buy Signals:** **NONE** (No trades met the entry criteria).
+* **Stocks to Watch for Tomorrow:** 
+  * **ADANIENT.NS:** Highest buying momentum (72/100) and closest to testing its opening high (₹2,295.70).
+  * **SBIN.NS & RELIANCE.NS:** Both managed to stay above their daily average prices despite weak market conditions.
 
-**Bottom Line:** The market is sluggish. Stay disciplined, wait for the volume-backed breakout, and do not trade if the criteria are not met.
+---
+
+### ⚠️ **Critical Warnings & Takeaways**
+* **Market Status:** The trading session is over (Report generated post-market at 20:58 IST). All positions should be fully squared off (no overnight holds).
+* **Capital Protection Worked:** The strategy correctly avoided entering bad trades in a falling/sideways market, preserving the ₹5,000 capital base.
+* **Strict Rules Reminder:** Max loss capped at **₹100 per trade (2%)** with a strict auto-exit at 15:10 IST. Never force trades when signals are absent.
 
 ---
 
 # 📈 Intraday Report — 2026-12-24
 
-> Auto-generated at **19:58 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:58 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
