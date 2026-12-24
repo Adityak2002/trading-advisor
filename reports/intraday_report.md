@@ -2,28 +2,34 @@
 
 ### 📊 Market Summary: 2026-12-24
 
-The market is currently in a **"Wait and See"** phase. No stocks met the strict criteria for an Opening Price Breakout today, as most tickers failed to breach their opening range with the required volume surge.
+The market is currently in a **"Wait-and-See" phase**. No stocks have met the strict criteria for an Opening Price Breakout today. Most of the watchlist is either trading within the initial 15-minute range or showing bearish momentum, meaning the strategy is currently sidelined to preserve capital.
 
-#### 🎯 Top Entry Candidates (Watchlist)
-These stocks are currently trading within their initial 15-minute range. Monitor these for a potential breakout:
-*   **SBIN.NS:** Strongest candidate; trading above average price with decent momentum.
-*   **RELIANCE.NS:** Currently trading above average price; keep an eye on the ₹1,234.30 resistance level.
-*   **ADANIENT.NS:** High momentum (71.7), but currently trading below the average price.
+---
 
-#### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** The strategy did not trigger any entries today. Do not force trades.
-*   **Volume is Key:** A breakout is only valid if accompanied by a **1.8× volume surge**. Without this, the risk of a "fakeout" is too high.
-*   **Strict Risk Management:** If you do enter, your maximum loss per trade is capped at **₹100**. 
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
-*   **Discipline:** Never add to a losing position. If the stop loss (-0.4%) is hit, exit immediately.
+### 🎯 Top Entry Candidates (Watchlist)
+These stocks are closest to triggering a buy signal if they break above their opening highs with high volume:
 
-**Bottom Line:** The market lacks the necessary conviction for this strategy today. Stay sidelined unless a clear, high-volume breakout occurs.
+*   **ADANIENT.NS:** Closest to the opening high (₹2,295.70). Needs a volume surge to confirm momentum.
+*   **SBIN.NS:** Trading above its average price; watch for a breakout above ₹1,095.40.
+*   **RELIANCE.NS:** Strong candidate; currently trading above its average price. Watch for a move past ₹1,234.30.
+
+---
+
+### ⚠️ Critical Warnings & Rules
+*   **No Active Trades:** Do not force entries. The strategy requires a specific volume surge (≥1.8× average) to confirm a breakout.
+*   **Bearish Trend:** Several stocks (BAJFINANCE, TCS, INFY) have broken below their opening lows. **Do not attempt to "buy the dip"** on these; they do not fit the breakout strategy.
+*   **Risk Discipline:** 
+    *   Max loss is strictly capped at **₹100 per trade**.
+    *   If a trade triggers, ensure the **15:10 IST auto-close** is active.
+    *   Never average down on a losing position.
+
+**Action Plan:** Monitor the "Stocks to Watch" list for a clean breakout above the Opening High. If no breakout occurs with the required volume surge, remain in cash.
 
 ---
 
 # 📈 Intraday Report — 2026-12-24
 
-> Auto-generated at **16:36 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **17:33 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
