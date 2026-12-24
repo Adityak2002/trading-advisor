@@ -1,35 +1,31 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-24
+Here is your high-level market summary for **December 24, 2026**:
 
-The market is currently in a **"Wait-and-See" phase**. No stocks have met the strict criteria for an Opening Price Breakout today. Most of the watchlist is either trading within the initial 15-minute range or showing bearish momentum, meaning the strategy is currently sidelined to preserve capital.
+### 📉 Market Context: Bearish & Stagnant
+The market is currently showing **weakness**. Most stocks on the watchlist failed to break upward, with the majority either stuck in a sideways range or breaking below their opening lows.
+*   **Sentiment:** Negative. 7 out of 12 tracked stocks have "Broken Down" (fallen below their morning floor).
+*   **Momentum:** Very low across the board, particularly in heavyweights like HDFC Bank and ICICI Bank.
+*   **Volume:** No significant "buying surges" were detected, indicating a lack of institutional interest today.
 
----
+### 🚫 Top Entry Candidates: None
+There are **no active buy signals** at this time. 
+*   **Closest to Watch:** **ADANIENT** and **SBIN** are the only stocks showing moderate momentum, but they remain trapped inside their opening price range. 
+*   **The Verdict:** Do not force a trade. The strategy requires a clean breakout above the "Opening High" with high volume, which has not happened.
 
-### 🎯 Top Entry Candidates (Watchlist)
-These stocks are closest to triggering a buy signal if they break above their opening highs with high volume:
+### ⚠️ Critical Warnings & Action Plan
+*   **No Trade Zone:** Since no stocks met the breakout criteria, the safest action today was to **stay in cash**. 
+*   **Hard Stop:** The market is now past the **15:10 IST auto-square-off time**. All positions should be closed to avoid overnight volatility.
+*   **Capital Preservation:** With a small capital base of ₹5,000, avoiding "fake-outs" in a weak market is more important than chasing small gains.
+*   **Next Step:** Wait for the next market open. Do not attempt to enter trades in the post-market session.
 
-*   **ADANIENT.NS:** Closest to the opening high (₹2,295.70). Needs a volume surge to confirm momentum.
-*   **SBIN.NS:** Trading above its average price; watch for a breakout above ₹1,095.40.
-*   **RELIANCE.NS:** Strong candidate; currently trading above its average price. Watch for a move past ₹1,234.30.
-
----
-
-### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** Do not force entries. The strategy requires a specific volume surge (≥1.8× average) to confirm a breakout.
-*   **Bearish Trend:** Several stocks (BAJFINANCE, TCS, INFY) have broken below their opening lows. **Do not attempt to "buy the dip"** on these; they do not fit the breakout strategy.
-*   **Risk Discipline:** 
-    *   Max loss is strictly capped at **₹100 per trade**.
-    *   If a trade triggers, ensure the **15:10 IST auto-close** is active.
-    *   Never average down on a losing position.
-
-**Action Plan:** Monitor the "Stocks to Watch" list for a clean breakout above the Opening High. If no breakout occurs with the required volume surge, remain in cash.
+**Summary: A "No-Trade" day is a successful day for risk management.**
 
 ---
 
 # 📈 Intraday Report — 2026-12-24
 
-> Auto-generated at **17:33 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **18:32 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
