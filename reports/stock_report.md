@@ -1,54 +1,54 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-28
+### 📊 Trading Summary: 2026-12-28
 
-The market is currently in a **"Wait and See"** phase. While the broader indices are showing bullish momentum, your specific strategy filters are currently blocking all entries to protect your capital.
+The market is currently in a **"Wait and See"** phase. Despite a positive close for Nifty, global cues are dragging sentiment, and your strategy’s strict filters are keeping you on the sidelines to protect capital.
 
 #### **Market Context**
-*   **Sentiment:** Bullish. Nifty is up (+0.44%) and global cues (S&P 500) are positive.
-*   **Volatility:** Low (VIX 12.9), which is ideal for risk management.
-*   **Currency Impact:** USD/INR is rising (+0.70%), which typically favors international/export-oriented assets.
+*   **Sentiment:** Mildly Bullish, but cautious.
+*   **The Conflict:** Domestic strength (Nifty +0.44%) is being offset by weak overnight cues from the US (S&P 500 and NASDAQ both down).
+*   **Volatility:** India VIX is low (12.9), suggesting a stable environment, but the system is waiting for a clearer trend confirmation before deploying capital.
 
 #### **Top Entry Candidates (Watchlist)**
-*   **The "Ready" Group:** **ICICIBANK** and **ANGELONE** are your top-ranked candidates (Score: 82). They meet your technical criteria for a momentum pullback but are currently held back by a single macro filter.
-*   **The "Secondary" Group:** **BAJFINANCE** (Score: 76) is also primed for entry if the broader market conditions align.
+You have no active entries today because the market hasn't met your specific "Momentum Pullback" criteria. Keep a close eye on these two, as they are the closest to triggering a buy:
+*   **ICICIBANK.NS (Score: 79):** Strong technical setup; currently waiting for Nifty to reclaim its 20-day EMA.
+*   **ANGELONE.NS (Score: 79):** High-momentum candidate; also waiting for broader market confirmation.
 
-#### **Critical Warnings & Strategy Status**
-*   **The "Nifty Filter" Block:** Every single candidate is currently blocked because the Nifty index is trading below its 20-day EMA. **Do not force an entry** until the index recovers this level.
-*   **Capital Status:** 100% of your ₹10,000 is in cash. This is a disciplined position given the current market structure.
-*   **Performance Note:** Your previous trade resulted in a loss (-7.14%). The current "no-trade" stance is the correct defensive move to avoid further drawdown while the market trend is indecisive.
-
-**Action Plan:**
-1.  **Stay Patient:** Keep your capital idle until Nifty closes above its 20-day EMA.
-2.  **Monitor:** Keep **ICICIBANK** and **ANGELONE** at the top of your watch list.
-3.  **Avoid:** Do not touch **RELIANCE** or **HAVELLS**; their technical scores are deeply negative, indicating a strong downtrend.
+#### **Critical Warnings & Strategy Notes**
+*   **Capital Protection:** You are currently 100% in cash. This is a disciplined move—do not force trades while the Nifty remains below its 20-day EMA.
+*   **Strategy Performance:** Your last trade resulted in a loss (-7.14%). The system is correctly prioritizing "quality over quantity" to avoid further stop-loss hits.
+*   **Action Plan:** 
+    *   **Do not enter** any positions until the Nifty 50 closes above its 20-day EMA.
+    *   Monitor the **ICICIBANK** and **ANGELONE** setups daily; they are your primary "buy" triggers once the market turns favorable.
+    *   Ignore **RELIANCE.NS** for now; its extremely low RSI (10) indicates a "falling knife" scenario that does not fit your momentum strategy.
 
 ---
 
 # 📈 Stock Delivery Report — 2026-12-28
-> *Auto-generated at 18:11 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 20:29 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
 ## 🌍 Market Context
 
-**Overall Signal:** 🟢 Bullish — Good day for entries
+**Overall Signal:** 🟡 Mildly Bullish — Proceed with caution
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
 | Nifty 50 | 25,390.65 | 📈 +0.44% |
 | India VIX | 12.95 | 📈 +2.25% |
-| S&P 500 (overnight) | 7,430.93 | 📈 +0.71% |
-| NASDAQ | 25,187.15 | 📈 +0.63% |
-| WTI Crude Oil | $81.00 | 📈 +0.09% |
-| USD / INR | 93.4950 | 📈 +0.70% |
+| S&P 500 (overnight) | 7,391.38 | 📉 -0.53% |
+| NASDAQ | 24,965.27 | 📉 -0.88% |
+| WTI Crude Oil | $80.27 | 📉 -0.82% |
+| USD / INR | 93.4800 | 📈 +0.68% |
 
 **Key Factors:**
 - VIX 12.9 — Low fear 🟢 (full sizing)
-- S&P 500 +0.71% — Positive overnight cues 📈
+- S&P 500 -0.53% — Negative overnight cues 📉
+- NASDAQ -0.88% — Tech bearish
 - Nifty +0.44% — Domestic market bullish
-- WTI Crude $81.00 (+0.09%) — Neutral for OILIETF
-- USD/INR 93.50 (+0.696%) — Dollar rising → intl ETFs gain in INR terms 📈
+- WTI Crude $80.27 (-0.82%) — Neutral for OILIETF
+- USD/INR 93.48 (+0.680%) — Dollar rising → intl ETFs gain in INR terms 📈
 
 ---
 ## 💼 Portfolio Status — Stock Delivery
@@ -77,16 +77,16 @@ The market is currently in a **"Wait and See"** phase. While the broader indices
 #### 📁 Long-Term Hold Watchlist
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| ICICIBANK.NS | 82.0 | Nifty below 20-EMA ❌ |
-| HDFCBANK.NS | 64.0 | RSI=42 (need 42–55) · Nifty below 20-EMA ❌ |
-| RELIANCE.NS | -78.0 | RSI=10 (need 42–55) · EMA21 < EMA50 · Price -3.4% from EMA21 (need ±4%) · Nifty below 20-EMA ❌ · Score=-78 (need ≥50) |
+| ICICIBANK.NS | 79.0 | Nifty below 20-EMA ❌ |
+| HDFCBANK.NS | 61.0 | RSI=42 (need 42–55) · Nifty below 20-EMA ❌ |
+| RELIANCE.NS | -81.0 | RSI=10 (need 42–55) · EMA21 < EMA50 · Price -3.4% from EMA21 (need ±4%) · Nifty below 20-EMA ❌ · Score=-81 (need ≥50) |
 
 #### 📁 Short-Term Fundamentally Strong Watchlist
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| ANGELONE.NS | 82.0 | Nifty below 20-EMA ❌ |
-| BAJFINANCE.NS | 76.0 | Nifty below 20-EMA ❌ |
-| TITAN.NS | 64.0 | RSI=59 (need 42–55) · Nifty below 20-EMA ❌ |
+| ANGELONE.NS | 79.0 | Nifty below 20-EMA ❌ |
+| BAJFINANCE.NS | 73.0 | Nifty below 20-EMA ❌ |
+| TITAN.NS | 61.0 | RSI=59 (need 42–55) · Nifty below 20-EMA ❌ |
 
 ---
 ## 📰 News & Sentiment
@@ -98,17 +98,17 @@ The market is currently in a **"Wait and See"** phase. While the broader indices
 
 | # | Ticker | Score | RSI | EMA Align | Near EMA21 | Vol-Z | Action |
 |---|--------|-------|-----|-----------|------------|-------|--------|
-| 1 | ICICIBANK.NS | 82.0 | 48 | 🟢 | ✅ | -1.4 | 👀 Watch |
-| 2 | ANGELONE.NS | 82.0 | 47 | 🟢 | ✅ | -0.7 | 👀 Watch |
-| 3 | BAJFINANCE.NS | 76.0 | 51 | 🟢 | ✅ | -1.4 | 👀 Watch |
-| 4 | HDFCBANK.NS | 64.0 | 42 | 🟢 | ✅ | -1.1 | 👀 Watch |
-| 5 | TITAN.NS | 64.0 | 59 | 🟢 | ✅ | -1.6 | 👀 Watch |
-| 6 | PIDILITIND.NS | 64.0 | 59 | 🟢 | ✅ | -0.7 | 👀 Watch |
-| 7 | CDSL.NS | -23.0 | 33 | 🟢 | — | -0.6 | ⏸ Skip |
-| 8 | POLYCAB.NS | -60.0 | 40 | 🔴 | — | -1.1 | ⏸ Skip |
-| 9 | KEI.NS | -68.0 | 34 | 🔴 | — | -1.2 | ⏸ Skip |
-| 10 | HAVELLS.NS | -72.0 | 22 | 🔴 | — | -0.4 | ⏸ Skip |
-| 11 | RELIANCE.NS | -78.0 | 10 | 🔴 | — | -1.3 | ⏸ Skip |
+| 1 | ICICIBANK.NS | 79.0 | 48 | 🟢 | ✅ | -1.4 | 👀 Watch |
+| 2 | ANGELONE.NS | 79.0 | 47 | 🟢 | ✅ | -0.7 | 👀 Watch |
+| 3 | BAJFINANCE.NS | 73.0 | 51 | 🟢 | ✅ | -1.4 | 👀 Watch |
+| 4 | HDFCBANK.NS | 61.0 | 42 | 🟢 | ✅ | -1.1 | 👀 Watch |
+| 5 | TITAN.NS | 61.0 | 59 | 🟢 | ✅ | -1.6 | 👀 Watch |
+| 6 | PIDILITIND.NS | 61.0 | 59 | 🟢 | ✅ | -0.7 | 👀 Watch |
+| 7 | CDSL.NS | -26.0 | 33 | 🟢 | — | -0.6 | ⏸ Skip |
+| 8 | POLYCAB.NS | -63.0 | 40 | 🔴 | — | -1.1 | ⏸ Skip |
+| 9 | KEI.NS | -71.0 | 34 | 🔴 | — | -1.2 | ⏸ Skip |
+| 10 | HAVELLS.NS | -75.0 | 22 | 🔴 | — | -0.4 | ⏸ Skip |
+| 11 | RELIANCE.NS | -81.0 | 10 | 🔴 | — | -1.3 | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — Stock Delivery (Closed Trades)
@@ -125,6 +125,6 @@ The market is currently in a **"Wait and See"** phase. While the broader indices
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-28 18:11 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-28 20:29 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
