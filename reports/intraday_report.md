@@ -1,31 +1,34 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-28
+### 📊 Market Summary & Action Plan
 
-The market is currently in a **consolidation phase** following the initial 15-minute opening range. While several banking stocks have breached their opening highs, the strategy is currently in a "wait-and-see" mode as it filters for high-conviction volume confirmation.
+The market is currently in a **"Wait and See"** phase. While several stocks have technically broken above their opening range, the system is filtering for high-conviction volume surges to confirm these breakouts.
 
-#### 🚀 Top Entry Candidates (Watchlist)
-These stocks have broken their opening range and are showing the strongest momentum. Monitor these for a potential entry if volume spikes:
-*   **BAJFINANCE.NS:** Strongest volume surge (2.2×); currently leading the breakout candidates.
-*   **SBIN.NS:** High momentum (75.3) with a solid volume profile (1.9×).
-*   **ICICIBANK.NS:** Consistent momentum; keep an eye on price stability above the opening high.
+#### **Top Entry Candidates (High Momentum)**
+These stocks are showing the strongest technical setup. Monitor these for a sustained move above their opening highs:
+*   **SBIN.NS:** Highest momentum score (75.3) with a strong volume surge (1.9×).
+*   **BAJFINANCE.NS:** Strongest volume confirmation (2.2×) indicating institutional interest.
+*   **ICICIBANK.NS:** Solid momentum (66.9) and currently trading well above the opening range.
 
-#### ⚠️ Critical Rules & Warnings
-*   **No Active Trades:** The system is currently flat. Do not force entries; wait for the 1.8× volume surge requirement to be met.
-*   **Strict Risk Cap:** Max loss is limited to **₹100 per trade**. If a trade hits the -0.4% stop loss, exit immediately—no exceptions.
-*   **Trade Limit:** Do not exceed **2 concurrent positions** to maintain focus and capital protection.
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. The system will auto-liquidate to eliminate overnight risk.
-*   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop loss to breakeven to protect your capital.
+#### **Critical Status Updates**
+*   **No Active Trades:** The system has not triggered an entry yet. It is waiting for the "Volume Surge" criteria (≥1.8× average) to be met alongside the price breakout.
+*   **Watchlist Alert:** **HDFCBANK.NS** is currently "Inside Range." Keep an eye on it; if it breaks above ₹860.00 with volume, it becomes a primary candidate.
+
+#### **⚠️ Essential Risk Rules**
+*   **Strict Exposure:** Limit yourself to a maximum of **2 concurrent trades**.
+*   **Hard Stop-Loss:** If a trade hits the -0.4% threshold, **exit immediately**. Do not hope for a reversal.
+*   **Profit Protection:** Once a trade hits +0.5% profit, move your stop-loss to **breakeven** to protect your capital.
+*   **EOD Discipline:** All positions must be closed by **15:10 IST**. No exceptions.
 
 ***
 
-**Analyst Note:** The banking sector is showing the most activity today. Prioritize **BAJFINANCE** and **SBIN** if they maintain their current momentum, but ensure the volume criteria is strictly met before pulling the trigger.
+**Analyst Note:** *The market is showing broad strength (most stocks are above their average price), but the lack of volume on several breakouts suggests a potential "fake-out." Prioritize stocks with confirmed volume surges (BAJFINANCE/SBIN) over those breaking out on low volume.*
 
 ---
 
 # 📈 Intraday Report — 2026-12-28
 
-> Auto-generated at **20:48 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:49 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
