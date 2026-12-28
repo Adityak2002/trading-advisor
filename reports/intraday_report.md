@@ -1,32 +1,33 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-28
+### 📊 Market Summary & Action Plan
 
-The market is showing strong bullish sentiment with multiple stocks breaking above their opening range. However, the automated system is currently in a "wait-and-see" mode as the specific volume-surge criteria for entry have not been met for the top candidates.
+The market is currently in a **"Wait and See"** phase. While several stocks have technically broken above their opening range, the system is filtering for high-conviction volume surges to confirm the breakout.
 
-#### 🚀 Top Entry Candidates (Watchlist)
-These stocks have broken their opening high and are showing strong momentum. Monitor these for a potential volume spike to trigger an entry:
-*   **BAJFINANCE.NS:** Strongest volume profile (2.2× average).
-*   **SBIN.NS:** Highest momentum score (75.3) with solid volume (1.9×).
-*   **ICICIBANK.NS & AXISBANK.NS:** Solid breakout candidates, though volume is currently lower than the 1.8× threshold.
+#### **Top Entry Candidates (High Momentum)**
+*   **BAJFINANCE.NS:** Strongest breakout candidate with a **2.2× volume surge**. Keep this at the top of your watchlist.
+*   **SBIN.NS:** Showing solid momentum (75.3) and a healthy volume surge (1.9×).
+*   **ICICIBANK.NS:** Currently broken out; monitor for sustained price action above the opening high.
 
-#### ⚠️ Critical Rules & Risk Management
-*   **Entry Trigger:** Do not enter unless volume is **≥1.8× the average**.
-*   **Position Limit:** Maximum of **2 active trades** at any time.
-*   **Risk Cap:** Hard stop at **₹100 loss per trade** (2% of capital).
-*   **Auto-Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Profit Protection:** Once a trade hits +0.5% profit, move the stop loss to breakeven to protect your capital.
+#### **Critical Status Updates**
+*   **No Active Trades:** The system has not triggered an entry yet. Do not force a trade; wait for the volume confirmation.
+*   **Inside Range:** Stocks like **HDFCBANK.NS** and **TCS.NS** are still consolidating. They are not yet ready for a breakout trade.
 
-#### 🛑 Status Update
-*   **Current Action:** **Neutral.** No active trades are currently open.
-*   **Strategy:** Opening Price Breakout (OPB).
-*   **Market Sentiment:** Bullish (most stocks are trading above their opening range).
+#### **⚠️ Risk Management Reminders**
+*   **Hard Stop:** Never risk more than **₹100 (2% of capital)** per trade.
+*   **Strict Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
+*   **Discipline:** Limit yourself to a maximum of **2 concurrent trades**.
+*   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop loss to breakeven to protect your capital.
+
+***
+
+**Analyst Note:** *The current market environment favors patience. Wait for the volume surge to validate the breakout before committing capital to BAJFINANCE or SBIN.*
 
 ---
 
 # 📈 Intraday Report — 2026-12-28
 
-> Auto-generated at **18:13 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **19:21 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
