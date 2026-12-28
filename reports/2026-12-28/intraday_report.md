@@ -1,33 +1,31 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary & Action Plan
+### 📊 Market Summary: 2026-12-28
 
-The market is currently in a **"Wait and See"** phase. While several stocks have technically broken above their opening range, the system is filtering for high-conviction volume surges to confirm the breakout.
+The market is currently in a **consolidation phase** following the initial 15-minute opening range. While several banking stocks have breached their opening highs, the strategy is currently in a "wait-and-see" mode as it filters for high-conviction volume confirmation.
 
-#### **Top Entry Candidates (High Momentum)**
-*   **BAJFINANCE.NS:** Strongest breakout candidate with a **2.2× volume surge**. Keep this at the top of your watchlist.
-*   **SBIN.NS:** Showing solid momentum (75.3) and a healthy volume surge (1.9×).
-*   **ICICIBANK.NS:** Currently broken out; monitor for sustained price action above the opening high.
+#### 🚀 Top Entry Candidates (Watchlist)
+These stocks have broken their opening range and are showing the strongest momentum. Monitor these for a potential entry if volume spikes:
+*   **BAJFINANCE.NS:** Strongest volume surge (2.2×); currently leading the breakout candidates.
+*   **SBIN.NS:** High momentum (75.3) with a solid volume profile (1.9×).
+*   **ICICIBANK.NS:** Consistent momentum; keep an eye on price stability above the opening high.
 
-#### **Critical Status Updates**
-*   **No Active Trades:** The system has not triggered an entry yet. Do not force a trade; wait for the volume confirmation.
-*   **Inside Range:** Stocks like **HDFCBANK.NS** and **TCS.NS** are still consolidating. They are not yet ready for a breakout trade.
-
-#### **⚠️ Risk Management Reminders**
-*   **Hard Stop:** Never risk more than **₹100 (2% of capital)** per trade.
-*   **Strict Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Discipline:** Limit yourself to a maximum of **2 concurrent trades**.
+#### ⚠️ Critical Rules & Warnings
+*   **No Active Trades:** The system is currently flat. Do not force entries; wait for the 1.8× volume surge requirement to be met.
+*   **Strict Risk Cap:** Max loss is limited to **₹100 per trade**. If a trade hits the -0.4% stop loss, exit immediately—no exceptions.
+*   **Trade Limit:** Do not exceed **2 concurrent positions** to maintain focus and capital protection.
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. The system will auto-liquidate to eliminate overnight risk.
 *   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop loss to breakeven to protect your capital.
 
 ***
 
-**Analyst Note:** *The current market environment favors patience. Wait for the volume surge to validate the breakout before committing capital to BAJFINANCE or SBIN.*
+**Analyst Note:** The banking sector is showing the most activity today. Prioritize **BAJFINANCE** and **SBIN** if they maintain their current momentum, but ensure the volume criteria is strictly met before pulling the trigger.
 
 ---
 
 # 📈 Intraday Report — 2026-12-28
 
-> Auto-generated at **19:21 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:48 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
