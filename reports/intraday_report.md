@@ -1,30 +1,33 @@
 # 🤖 Gemini AI Insights
 
-### 📉 Market Analysis & Action Plan
+Here is your high-level executive summary of today's trading report:
 
-**Market Context: Bearish Sentiment**
-The overall market is showing significant weakness. Most heavyweights (Reliance, HDFC Bank, SBIN, ICICI Bank) have **broken below** their opening ranges, indicating a downward trend for the day. There is currently **no bullish momentum** across the broader watchlist.
+### 📉 **Market Context**
+* **Overall Bias:** **Weak / Bearish.** Out of 12 watchlist stocks, **7 have broken down** below their opening range, and **5 remain stuck in a range**. 
+* **Breakout Activity:** **Zero upside breakouts.** Market momentum was too weak to trigger any bullish entries today. Heavyweights like *RELIANCE*, *SBIN*, and *HDFCBANK* showed strong downward pressure.
 
-**Top Entry Candidates (On Watch)**
-While no active "Buy" signals have been triggered, two stocks are showing relative strength by holding within their opening range and trading above their average price:
-*   **WIPRO.NS:** Highest action score (8.4); trading near its ₹183.26 resistance.
-*   **AXISBANK.NS:** Showing stability; needs to clear ₹1402.70 with high volume to trigger an entry.
-*   *Note: All other stocks are currently "No-Go" zones as they are trading below their opening lows.*
+---
 
-**Critical Warnings & Risk Management**
-*   **No Active Trades:** Do not force an entry. The strategy requires a breakout *above* the opening high with a volume surge (1.8x). Currently, no stock meets this criteria.
-*   **Capital Protection:** With a small capital base of ₹5,000, your max loss is strictly capped at **₹100 per trade**.
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. Do not carry any trades overnight, regardless of profit or loss.
-*   **Volume Check:** Ensure any potential breakout is backed by a massive volume spike; otherwise, it is likely a "bull trap."
+### 🎯 **Top Entry Candidates**
+* **Active Signals:** **NONE.** No stocks met the required criteria (price breakout + 1.8x volume surge). 
+* **Near-Term Watchlist (Potential Setups):** Keep an eye on these 3 stocks tomorrow as they maintained positive momentum and held above their average prices:
+  * **INFY.NS:** High momentum (75.0), holding near opening high.
+  * **WIPRO.NS:** Highest action score (8.4), holding near ₹183.26 resistance.
+  * **AXISBANK.NS:** Decent momentum (56.4), consolidating near ₹1,402.70 resistance.
 
-**Summary Verdict:** 
-Stay patient. The market is currently favoring sellers. Wait for **WIPRO** or **AXISBANK** to break their "Opening High" levels before even considering a position. If no breakout occurs, **no trade is the best trade.**
+---
+
+### ⚠️ **Critical Warnings & Takeaways**
+* **No Action Required:** Sitting on cash was the correct move today. **Do not force trades** when breakout and volume rules are not met.
+* **Avoid Weak Names:** Stay away from *SBIN*, *RELIANCE*, and *TMPV*—they showed significant downside momentum and poor action scores.
+* **Risk Reminders:** 
+  * Capital risk remains capped at
 
 ---
 
 # 📈 Intraday Report — 2026-12-29
 
-> Auto-generated at **19:52 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:59 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
