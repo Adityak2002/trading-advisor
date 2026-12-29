@@ -2,29 +2,31 @@
 
 ### 📊 Market Summary: 2026-12-29
 
-The market is currently in a **"Wait-and-See" phase**. The Opening Price Breakout strategy has not triggered any buy signals today, as most stocks are either trading within their initial 15-minute range or have broken below their opening lows.
+The market is currently in a **"Wait-and-See" phase**. Most tracked stocks are either trading within their opening 15-minute range or have broken below it, indicating a lack of immediate bullish momentum. No trades have been triggered yet.
 
-#### 🎯 Top Entry Candidates (Watchlist)
-These stocks are currently holding above their average price and are closest to triggering a breakout:
-*   **WIPRO.NS:** Closest to the opening high (₹183.26).
-*   **AXISBANK.NS:** Showing stable momentum; watch for a move above ₹1,402.70.
-*   **INFY.NS:** Strongest momentum (75.0) among candidates; monitor for a break above ₹1,092.50.
+---
 
-#### ⚠️ Critical Warnings & Risk Management
-*   **No Active Trades:** Do not force entries. The strategy requires a **1.8× volume surge** to confirm a breakout; without this, the risk of a "fakeout" is high.
-*   **Bearish Sentiment:** A significant portion of the watchlist (ADANIENT, TCS, HDFCBANK, RELIANCE, etc.) has broken below their opening lows, indicating weak market breadth.
-*   **Strict Discipline:** 
-    *   **Max Loss:** Never exceed ₹100 loss per trade.
-    *   **Hard Exit:** All positions must be closed by **15:10 IST** regardless of profit/loss.
-    *   **No Averaging:** If a trade hits the stop loss, exit immediately. Do not add to losing positions.
+### 🎯 Top Entry Candidates (Watchlist)
+Keep a close eye on these stocks. They are currently trading above their average price and are closest to breaking their "Opening High":
 
-**Action Plan:** Remain on the sidelines. Only enter if a stock breaks its opening high with a clear, visible spike in trading volume.
+*   **WIPRO.NS:** Closest to the breakout level (Current: ₹182.41 | High: ₹183.26).
+*   **AXISBANK.NS:** Strong candidate with healthy momentum (Current: ₹1,397.50 | High: ₹1,402.70).
+*   **INFY.NS:** High momentum score (75.0), though slightly further from the breakout level.
+
+---
+
+### ⚠️ Critical Warnings & Rules
+*   **No Active Trades:** Do not force entries. Wait for a clear price break above the opening high accompanied by a **volume surge (≥1.8× average)**.
+*   **Risk Control:** If you enter, your maximum loss per trade is capped at **₹100**. Exit immediately if the -0.4% stop loss is hit.
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
+*   **Trade Limit:** Do not exceed **2 concurrent trades** to maintain focus and capital protection.
+*   **Avoid:** Ignore stocks currently showing a "Broken Down" status (e.g., RELIANCE, SBIN, ICICIBANK), as they are currently exhibiting bearish pressure.
 
 ---
 
 # 📈 Intraday Report — 2026-12-29
 
-> Auto-generated at **17:24 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **18:45 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
