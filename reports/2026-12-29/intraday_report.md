@@ -5,27 +5,28 @@
 The market is currently in a **"Wait-and-See" phase**. Most tracked stocks are either trading within their opening range or have broken below it, indicating a lack of immediate bullish momentum required for the Opening Price Breakout strategy.
 
 #### 🎯 Top Entry Candidates (Watchlist)
-These stocks are currently trading above their average price and are closest to triggering a "Buy" signal if they break above their Opening High:
-*   **WIPRO.NS:** Closest to the breakout level (Current: ₹182.41 | High: ₹183.26).
-*   **AXISBANK.NS:** Strong candidate with solid momentum (Current: ₹1,397.50 | High: ₹1,402.70).
-*   **INFY.NS:** High momentum score (75.0), keep a close eye for a volume-backed surge.
+These stocks are holding above their average price and are closest to triggering a buy signal if they break above their "Opening High":
+*   **WIPRO.NS:** Currently trading at ₹182.41; needs to clear **₹183.26** to trigger.
+*   **AXISBANK.NS:** Currently trading at ₹1,397.50; needs to clear **₹1,402.70** to trigger.
+*   **INFY.NS:** Currently trading at ₹1,084.20; needs to clear **₹1,092.50** to trigger.
 
-#### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** The system has not triggered any entries yet. Do not force trades.
-*   **Bearish Bias:** A significant portion of the watchlist (ADANIENT, TCS, HDFCBANK, RELIANCE, etc.) has broken *below* the opening range, signaling weakness in the broader market.
-*   **Strict Risk Cap:** If you do enter, your maximum loss per trade is **₹100**. Exit immediately if the stop loss is hit.
-*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
-*   **Volume Requirement:** Only enter if the price breakout is accompanied by a volume surge of **≥1.8×** the average. Without the volume, the breakout is likely a "fake-out."
+*Note: A trade is only valid if accompanied by a significant volume surge (≥1.8× average).*
 
-***
+#### ⚠️ Critical Warnings & Risk Management
+*   **No Active Trades:** Do not force entries. The strategy requires a specific breakout; currently, no stocks meet the criteria.
+*   **Bearish Bias:** A significant portion of the watchlist (ADANIENT, TCS, HDFCBANK, RELIANCE, etc.) has broken below their opening lows, signaling weakness in the broader market.
+*   **Strict Discipline:**
+    *   **Max Loss:** Never risk more than ₹100 per trade.
+    *   **Hard Exit:** All positions must be closed by **15:10 IST**.
+    *   **No Averaging:** If a trade hits the -0.4% stop loss, exit immediately. Do not add to losing positions.
 
-**Action Plan:** Monitor **WIPRO** and **AXISBANK** for a clean break above their respective Opening Highs with high volume. If the market continues to trend downward, remain in cash.
+**Bottom Line:** The market is currently showing more downside pressure than upside potential. Stay patient and wait for a clear, high-volume breakout above the opening high before committing capital.
 
 ---
 
 # 📈 Intraday Report — 2026-12-29
 
-> Auto-generated at **21:45 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:28 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
