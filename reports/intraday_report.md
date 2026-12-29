@@ -1,33 +1,31 @@
 # 🤖 Gemini AI Insights
 
-Here is your high-level executive summary of today's trading report:
+### 📊 Market Summary: 2026-12-29
 
-### 📉 **Market Context**
-* **Overall Bias:** **Weak / Bearish.** Out of 12 watchlist stocks, **7 have broken down** below their opening range, and **5 remain stuck in a range**. 
-* **Breakout Activity:** **Zero upside breakouts.** Market momentum was too weak to trigger any bullish entries today. Heavyweights like *RELIANCE*, *SBIN*, and *HDFCBANK* showed strong downward pressure.
+The market is currently in a **"Wait-and-See" phase**. Most tracked stocks are either trading within their opening range or have broken below it, indicating a lack of immediate bullish momentum required for the Opening Price Breakout strategy.
 
----
+#### 🎯 Top Entry Candidates (Watchlist)
+These stocks are currently trading above their average price and are closest to triggering a "Buy" signal if they break above their Opening High:
+*   **WIPRO.NS:** Closest to the breakout level (Current: ₹182.41 | High: ₹183.26).
+*   **AXISBANK.NS:** Strong candidate with solid momentum (Current: ₹1,397.50 | High: ₹1,402.70).
+*   **INFY.NS:** High momentum score (75.0), keep a close eye for a volume-backed surge.
 
-### 🎯 **Top Entry Candidates**
-* **Active Signals:** **NONE.** No stocks met the required criteria (price breakout + 1.8x volume surge). 
-* **Near-Term Watchlist (Potential Setups):** Keep an eye on these 3 stocks tomorrow as they maintained positive momentum and held above their average prices:
-  * **INFY.NS:** High momentum (75.0), holding near opening high.
-  * **WIPRO.NS:** Highest action score (8.4), holding near ₹183.26 resistance.
-  * **AXISBANK.NS:** Decent momentum (56.4), consolidating near ₹1,402.70 resistance.
+#### ⚠️ Critical Warnings & Rules
+*   **No Active Trades:** The system has not triggered any entries yet. Do not force trades.
+*   **Bearish Bias:** A significant portion of the watchlist (ADANIENT, TCS, HDFCBANK, RELIANCE, etc.) has broken *below* the opening range, signaling weakness in the broader market.
+*   **Strict Risk Cap:** If you do enter, your maximum loss per trade is **₹100**. Exit immediately if the stop loss is hit.
+*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No exceptions.
+*   **Volume Requirement:** Only enter if the price breakout is accompanied by a volume surge of **≥1.8×** the average. Without the volume, the breakout is likely a "fake-out."
 
----
+***
 
-### ⚠️ **Critical Warnings & Takeaways**
-* **No Action Required:** Sitting on cash was the correct move today. **Do not force trades** when breakout and volume rules are not met.
-* **Avoid Weak Names:** Stay away from *SBIN*, *RELIANCE*, and *TMPV*—they showed significant downside momentum and poor action scores.
-* **Risk Reminders:** 
-  * Capital risk remains capped at
+**Action Plan:** Monitor **WIPRO** and **AXISBANK** for a clean break above their respective Opening Highs with high volume. If the market continues to trend downward, remain in cash.
 
 ---
 
 # 📈 Intraday Report — 2026-12-29
 
-> Auto-generated at **20:59 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:45 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
