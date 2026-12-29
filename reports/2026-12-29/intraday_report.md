@@ -1,32 +1,30 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-29
+### 📉 Market Analysis & Action Plan
 
-The market is currently in a **"Wait-and-See" phase**. Most tracked stocks are either trading within their opening 15-minute range or have broken below it, indicating a lack of immediate bullish momentum. No trades have been triggered yet.
+**Market Context: Bearish Sentiment**
+The overall market is showing significant weakness. Most heavyweights (Reliance, HDFC Bank, SBIN, ICICI Bank) have **broken below** their opening ranges, indicating a downward trend for the day. There is currently **no bullish momentum** across the broader watchlist.
 
----
+**Top Entry Candidates (On Watch)**
+While no active "Buy" signals have been triggered, two stocks are showing relative strength by holding within their opening range and trading above their average price:
+*   **WIPRO.NS:** Highest action score (8.4); trading near its ₹183.26 resistance.
+*   **AXISBANK.NS:** Showing stability; needs to clear ₹1402.70 with high volume to trigger an entry.
+*   *Note: All other stocks are currently "No-Go" zones as they are trading below their opening lows.*
 
-### 🎯 Top Entry Candidates (Watchlist)
-Keep a close eye on these stocks. They are currently trading above their average price and are closest to breaking their "Opening High":
+**Critical Warnings & Risk Management**
+*   **No Active Trades:** Do not force an entry. The strategy requires a breakout *above* the opening high with a volume surge (1.8x). Currently, no stock meets this criteria.
+*   **Capital Protection:** With a small capital base of ₹5,000, your max loss is strictly capped at **₹100 per trade**.
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. Do not carry any trades overnight, regardless of profit or loss.
+*   **Volume Check:** Ensure any potential breakout is backed by a massive volume spike; otherwise, it is likely a "bull trap."
 
-*   **WIPRO.NS:** Closest to the breakout level (Current: ₹182.41 | High: ₹183.26).
-*   **AXISBANK.NS:** Strong candidate with healthy momentum (Current: ₹1,397.50 | High: ₹1,402.70).
-*   **INFY.NS:** High momentum score (75.0), though slightly further from the breakout level.
-
----
-
-### ⚠️ Critical Warnings & Rules
-*   **No Active Trades:** Do not force entries. Wait for a clear price break above the opening high accompanied by a **volume surge (≥1.8× average)**.
-*   **Risk Control:** If you enter, your maximum loss per trade is capped at **₹100**. Exit immediately if the -0.4% stop loss is hit.
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
-*   **Trade Limit:** Do not exceed **2 concurrent trades** to maintain focus and capital protection.
-*   **Avoid:** Ignore stocks currently showing a "Broken Down" status (e.g., RELIANCE, SBIN, ICICIBANK), as they are currently exhibiting bearish pressure.
+**Summary Verdict:** 
+Stay patient. The market is currently favoring sellers. Wait for **WIPRO** or **AXISBANK** to break their "Opening High" levels before even considering a position. If no breakout occurs, **no trade is the best trade.**
 
 ---
 
 # 📈 Intraday Report — 2026-12-29
 
-> Auto-generated at **18:45 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **19:52 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
