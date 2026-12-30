@@ -2,25 +2,26 @@
 
 ### 📊 Market Summary: 2026-12-30
 
-The market is currently in a **bearish consolidation phase**. Most tracked stocks have broken below their opening range, indicating weak buying interest. No trades were triggered today as the "Opening Price Breakout" criteria were not met.
+The market is currently in a **"Wait and See"** phase. The Opening Price Breakout strategy has yielded no actionable buy signals today, as most stocks are either trading within their initial 15-minute range or have broken below their opening lows.
 
 #### 🎯 Top Entry Candidates (Watchlist)
-Keep these on your radar for a potential reversal or breakout if momentum shifts:
-*   **RELIANCE.NS:** Closest to the opening high; shows the strongest momentum (72.5).
-*   **TCS.NS:** Holding steady within the opening range; currently trading above its average price.
+Keep a close eye on these two tickers. They are the only ones holding above their average price with decent momentum:
+*   **TCS.NS:** Trading at ₹2,509.10. Needs a clean break above **₹2,509.90** with high volume to trigger a buy.
+*   **RELIANCE.NS:** Trading at ₹1,224.90. Needs a clean break above **₹1,229.70** with high volume to trigger a buy.
 
-#### ⚠️ Critical Status & Warnings
-*   **No Active Positions:** The strategy remained sidelined today to preserve capital.
-*   **Bearish Sentiment:** The majority of the watchlist (e.g., SBIN, BAJFINANCE, AXISBANK) is showing downward pressure. Do not force entries in a falling market.
-*   **Discipline Check:** The strategy is working as intended—by avoiding trades when the volume/price criteria aren't met, you have successfully avoided potential losses from today's downward trend.
+#### ⚠️ Critical Warnings & Risk Rules
+*   **No Trades Active:** Do not force entries. The current market breadth is weak, with the majority of the watchlist showing downward pressure.
+*   **Strict Risk Cap:** If you do enter, your maximum loss per trade is **₹100**. Never exceed this.
+*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
+*   **Discipline:** Never add to a losing position. If the stop loss (-0.4%) is hit, exit immediately and move on.
 
-**Action Plan:** Maintain current capital. Continue monitoring **RELIANCE** and **TCS** for a clean break above their opening highs with a confirmed volume surge. If the market continues to trend downward, remain in cash.
+**Bottom Line:** The market is currently bearish/neutral. Stay patient and wait for the volume-backed breakout signal before deploying capital.
 
 ---
 
 # 📈 Intraday Report — 2026-12-30
 
-> Auto-generated at **20:15 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **21:19 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
