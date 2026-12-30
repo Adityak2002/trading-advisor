@@ -1,30 +1,14 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary & Action Plan (2026-12-29)
+Here is your quick, high-level summary of today's trading report:
 
-The market is currently in a **"Wait and See"** phase. While indices are showing signs of oversold conditions, the lack of strong volume support (Vol-Z) is preventing new entries.
-
-#### **Market Context**
-*   **Sentiment:** Mildly Bullish but cautious.
-*   **Key Trend:** Nifty is down (-0.46%), and most assets are trading below their 50-day moving averages (EMA50), indicating a weak short-term trend.
-*   **Opportunity:** The low VIX (13.1) suggests a stable environment, but we are waiting for a "volume spike" to confirm a genuine bounce before deploying capital.
-
-#### **Top Entry Candidates (Watchlist)**
-*   **BANKBEES.NS:** The strongest candidate. It is holding above its EMA50, but we need to see a surge in buying volume (Vol-Z ≥ 1.5) before pulling the trigger.
-*   **JUNIORBEES.NS & MAFANG.NS:** Currently oversold (low RSI), but they are technically weak (below EMA50). Keep these on your radar for a potential trend reversal.
-
-#### **Critical Warnings & Strategy**
-*   **Capital Preservation:** 100% of your ₹10,000 capital remains in cash. **Do not force a trade.** The current lack of volume suggests the "bounce" hasn't started yet.
-*   **Avoid "Falling Knives":** Many stocks on the list (like ABFRL or SUZLON) are significantly down from their 52-week highs and are trading below key moving averages. Avoid these until they show a clear recovery pattern.
-*   **Action:** Continue monitoring the **Vol-Z** metric. If the market turns green tomorrow and volume spikes, **BANKBEES** is your primary target.
-
----
-*Disclaimer: This is a quantitative analysis report. Ensure you verify all data on your brokerage platform before executing trades.*
+### 🌍 Market Context
+* **Overall Bias:** **Mildly Bullish / Proceed with
 
 ---
 
-# 📊 ETF/MF Daily Report — 2026-12-29
-> *Auto-generated at 16:07 IST | Daily 08:30 IST*  
+# 📊 ETF/MF Daily Report — 2026-12-30
+> *Auto-generated at 15:56 IST | Daily 08:30 IST*  
 > *Strategy: Oversold Bounce | Capital: ₹10,000 | Hold: ~10 days | Manual execution on Groww*
 
 ---
@@ -34,19 +18,19 @@ The market is currently in a **"Wait and See"** phase. While indices are showing
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,274.85 | 📉 -0.46% |
-| India VIX | 13.10 | 📈 +1.14% |
-| S&P 500 (overnight) | 7,418.97 | 📉 -0.16% |
-| NASDAQ | 25,090.63 | 📉 -0.38% |
-| WTI Crude Oil | $80.85 | 📈 +1.20% |
-| USD / INR | 93.5725 | 📈 +0.79% |
+| Nifty 50 | 25,078.65 | 📉 -0.78% |
+| India VIX | 13.39 | 📈 +2.19% |
+| S&P 500 (overnight) | 7,393.40 | 📉 -0.34% |
+| NASDAQ | 24,936.33 | 📉 -0.61% |
+| WTI Crude Oil | $77.23 | 📉 -2.15% |
+| USD / INR | 93.6750 | 📈 +0.19% |
 
 **Key Factors:**
-- VIX 13.1 — Low fear 🟢 (full sizing)
-- S&P 500 -0.16% — Neutral
-- Nifty -0.46% — Domestic market bearish
-- WTI Crude $80.85 (+1.20%) — Neutral for OILIETF
-- USD/INR 93.57 (+0.790%) — Dollar rising → intl ETFs gain in INR terms 📈
+- VIX 13.4 — Low fear 🟢 (full sizing)
+- S&P 500 -0.34% — Neutral
+- Nifty -0.78% — Domestic market bearish
+- WTI Crude $77.23 (-2.15%) — Bearish for OILIETF 📉
+- USD/INR 93.67 (+0.187%) — USD stable
 
 ---
 ## 💼 Portfolio Status — ETF/MF Swing
@@ -74,11 +58,11 @@ The market is currently in a **"Wait and See"** phase. While indices are showing
 
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| BANKBEES.NS | 40.8 | VolZ=-0.8 (need ≥1.5) |
-| JUNIORBEES.NS | 28.8 | Below EMA50 · VolZ=-0.3 (need ≥1.5) · Score=29 (need ≥40) |
-| MAFANG.NS | 23.2 | Below EMA50 · VolZ=-1.0 (need ≥1.5) · Score=23 (need ≥40) |
-| PSUBNKBEES.NS | 22.0 | Below EMA50 · VolZ=-1.3 (need ≥1.5) · Score=22 (need ≥40) |
-| ABFRL.NS | 19.8 | Below EMA50 · Score=20 (need ≥40) |
+| BANKBEES.NS | 38.5 | VolZ=0.3 (need ≥1.5) · Score=38 (need ≥40) |
+| JUNIORBEES.NS | 36.2 | Below EMA50 · VolZ=0.1 (need ≥1.5) · Score=36 (need ≥40) |
+| RVNL.NS | 28.8 | Below EMA50 · Score=29 (need ≥40) |
+| NHPC.NS | 28.5 | RSI=51 (need <38) · VolZ=0.8 (need ≥1.5) · Score=28 (need ≥40) |
+| IRFC.NS | 25.0 | Below EMA50 · Score=25 (need ≥40) |
 
 ---
 ## 📰 News & Sentiment
@@ -90,27 +74,27 @@ The market is currently in a **"Wait and See"** phase. While indices are showing
 
 | # | Ticker | Score | RSI | EMA | Vol-Z | 52W High | Action |
 |---|--------|-------|-----|-----|-------|----------|--------|
-| 1 | BANKBEES.NS | 40.8 | 34 | 🟢 | -0.8 | -3.0% | 👀 Watch |
-| 2 | JUNIORBEES.NS | 28.8 | 19 | 🔴 | -0.3 | -4.5% | 👀 Watch |
-| 3 | MAFANG.NS | 23.2 | 26 | 🔴 | -1.0 | -25.0% | 👀 Watch |
-| 4 | PSUBNKBEES.NS | 22.0 | 24 | 🔴 | -1.3 | -8.1% | 👀 Watch |
-| 5 | ABFRL.NS | 19.8 | 23 | 🔴 | 2.4 | -47.7% | ⏸ Skip |
-| 6 | BANKBARODA.NS | 19.2 | 49 | 🟢 | -1.3 | -4.1% | ⏸ Skip |
-| 7 | OILIETF.NS | 19.1 | 22 | 🔴 | -0.9 | -5.1% | ⏸ Skip |
-| 8 | ITETF.NS | 16.8 | 23 | 🔴 | -1.0 | -10.3% | ⏸ Skip |
-| 9 | IRFC.NS | 15.2 | 20 | 🔴 | 0.8 | -16.0% | ⏸ Skip |
-| 10 | TATAPOWER.NS | 15.2 | 29 | 🔴 | 0.7 | -18.2% | ⏸ Skip |
-| 11 | NHPC.NS | 11.8 | 30 | 🔴 | -0.7 | -6.8% | ⏸ Skip |
-| 12 | CANBK.NS | 10.8 | 28 | 🔴 | -0.9 | -12.9% | ⏸ Skip |
-| 13 | HNGSNGBEES.NS | 10.5 | 23 | 🔴 | -0.9 | -14.9% | ⏸ Skip |
-| 14 | HDFCAMC.NS | 10.5 | 57 | 🟢 | -0.6 | -4.6% | ⏸ Skip |
-| 15 | RVNL.NS | 10.2 | 32 | 🔴 | 1.0 | -24.1% | ⏸ Skip |
-| 16 | SUZLON.NS | 8.5 | 29 | 🔴 | -0.4 | -45.7% | ⏸ Skip |
-| 17 | RECLTD.NS | 5.5 | 29 | 🔴 | -0.9 | -23.8% | ⏸ Skip |
-| 18 | UNIONBANK.NS | 5.5 | 36 | 🔴 | -0.6 | -10.4% | ⏸ Skip |
-| 19 | IREDA.NS | 3.8 | 43 | 🔴 | 0.8 | -10.8% | ⏸ Skip |
-| 20 | PHARMABEES.NS | -14.0 | 71 | 🟢 | -0.7 | -0.5% | ⏸ Skip |
-| 21 | AUTOBEES.NS | -20.8 | 47 | 🔴 | -0.8 | -6.3% | ⏸ Skip |
+| 1 | BANKBEES.NS | 38.5 | 30 | 🟢 | 0.3 | -3.1% | 👀 Watch |
+| 2 | JUNIORBEES.NS | 36.2 | 13 | 🔴 | 0.1 | -5.1% | 👀 Watch |
+| 3 | RVNL.NS | 28.8 | 23 | 🔴 | 1.5 | -27.1% | 👀 Watch |
+| 4 | NHPC.NS | 28.5 | 51 | 🟢 | 0.8 | -4.3% | 👀 Watch |
+| 5 | IRFC.NS | 25.0 | 19 | 🔴 | 1.9 | -16.9% | 👀 Watch |
+| 6 | HDFCAMC.NS | 23.8 | 47 | 🟢 | 1.2 | -5.8% | 👀 Watch |
+| 7 | OILIETF.NS | 19.2 | 17 | 🔴 | -0.3 | -5.3% | ⏸ Skip |
+| 8 | MAFANG.NS | 18.2 | 24 | 🔴 | -0.6 | -26.3% | ⏸ Skip |
+| 9 | PSUBNKBEES.NS | 16.8 | 22 | 🔴 | -1.4 | -8.4% | ⏸ Skip |
+| 10 | ITETF.NS | 16.8 | 27 | 🔴 | -0.7 | -9.1% | ⏸ Skip |
+| 11 | BANKBARODA.NS | 15.5 | 50 | 🟢 | -0.8 | -3.0% | ⏸ Skip |
+| 12 | RECLTD.NS | 15.2 | 29 | 🔴 | 1.0 | -25.1% | ⏸ Skip |
+| 13 | SUZLON.NS | 13.8 | 24 | 🔴 | 0.1 | -48.2% | ⏸ Skip |
+| 14 | HNGSNGBEES.NS | 12.2 | 6 | 🔴 | -0.1 | -15.0% | ⏸ Skip |
+| 15 | ABFRL.NS | 8.5 | 22 | 🔴 | -0.1 | -48.9% | ⏸ Skip |
+| 16 | CANBK.NS | 5.5 | 21 | 🔴 | -0.9 | -12.6% | ⏸ Skip |
+| 17 | PHARMABEES.NS | 4.8 | 67 | 🟢 | -0.1 | -1.0% | ⏸ Skip |
+| 18 | AUTOBEES.NS | 4.5 | 39 | 🔴 | -0.6 | -6.5% | ⏸ Skip |
+| 19 | IREDA.NS | 2.2 | 40 | 🔴 | -0.3 | -13.8% | ⏸ Skip |
+| 20 | UNIONBANK.NS | 2.2 | 39 | 🔴 | 0.3 | -9.3% | ⏸ Skip |
+| 21 | TATAPOWER.NS | -15.0 | 52 | 🔴 | 0.8 | -15.4% | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — ETF/MF Swing (Closed Trades)
@@ -118,6 +102,6 @@ The market is currently in a **"Wait and See"** phase. While indices are showing
 *No closed trades yet — performance data will populate after first trade cycle.*
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-29 16:07 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-30 15:56 IST*  
 *Mode: ETF/MF Swing | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
