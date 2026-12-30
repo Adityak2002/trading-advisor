@@ -1,33 +1,12 @@
 # 🤖 Gemini AI Insights
 
-Here is your high-level executive summary of today's trading report:
-
-### 📉 Market Context
-* **Overall Bias:** **Bearish / Subdued.** 9 out of 12 stocks on the watchlist broke below their opening range (downside pressure), while the remaining 3 stayed stuck inside their opening range.
-* **Relative Strength:** **TCS** and **RELIANCE** were the only major stocks showing mild strength, holding above their average price with decent momentum.
-
----
-
-### 🎯 Top Entry Candidates
-* **Active Signals:** **NONE.** No stocks met the strict breakout and volume surge criteria (≥1.8× average volume) today. 
-* **Key Stocks on Watchlist (For Next Session):**
-  * **TCS.NS** — Holding inside range; solid momentum (68.0).
-  * **RELIANCE.NS** — Holding inside range; highest momentum on the board (72.5).
-
----
-
-### ⚠️ Critical Takeaways & Warnings
-* **Capital Preserved:** Zero trades were taken today. The system's strict filters protected capital during a weak market environment where most stocks broke down.
-* **Broad Market Weakness:** Avoid forcing long trades when 75% of the watchlist (e.g., SBIN, BAJFINANCE, ICICIBANK) is breaking down below opening lows.
-* **Risk Reminders:** 
-  * Stick to the **15:10 IST auto-square-off** to eliminate overnight gap risk.
-  * Cap maximum risk at **₹100 per trade** (2% of capital) once setups trigger.
+AI Summary unavailable (All Gemini models failed).
 
 ---
 
 # 📈 Intraday Report — 2026-12-30
 
-> Auto-generated at **17:59 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **18:59 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
