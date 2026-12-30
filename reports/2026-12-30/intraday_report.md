@@ -1,27 +1,33 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-30
+Here is your high-level executive summary of today's trading report:
 
-The market is currently exhibiting a **bearish bias**, with the majority of the watchlist failing to hold their opening range highs. No trades were triggered today as the "Opening Price Breakout" criteria were not met.
+### 📉 Market Context
+* **Overall Bias:** **Bearish / Subdued.** 9 out of 12 stocks on the watchlist broke below their opening range (downside pressure), while the remaining 3 stayed stuck inside their opening range.
+* **Relative Strength:** **TCS** and **RELIANCE** were the only major stocks showing mild strength, holding above their average price with decent momentum.
 
-#### 🎯 Top Entry Candidates (Watchlist)
-*   **TCS.NS:** Closest to a breakout; currently trading just ₹0.80 below its opening high.
-*   **RELIANCE.NS:** Strong momentum (72.5); keep a close eye for a move above ₹1,229.70.
-*   *Note: Both stocks are currently trading above their average price, making them the only viable candidates if volume surges.*
+---
 
-#### ⚠️ Critical Status & Warnings
-*   **No Active Trades:** The strategy remained sidelined today due to lack of confirmed volume-backed breakouts.
-*   **Bearish Trend:** Most tracked stocks (ICICIBANK, HDFCBANK, SBIN, etc.) broke below their opening lows, signaling a lack of buying interest.
-*   **Risk Discipline:** The strategy successfully avoided "false breakouts" by strictly adhering to the 1.8× volume surge requirement.
-*   **Capital Preservation:** With no entry signals, the full ₹5,000 capital remains protected.
+### 🎯 Top Entry Candidates
+* **Active Signals:** **NONE.** No stocks met the strict breakout and volume surge criteria (≥1.8× average volume) today. 
+* **Key Stocks on Watchlist (For Next Session):**
+  * **TCS.NS** — Holding inside range; solid momentum (68.0).
+  * **RELIANCE.NS** — Holding inside range; highest momentum on the board (72.5).
 
-**Action Plan:** Maintain current watchlist. If TCS or RELIANCE do not break their opening highs with significant volume, remain in cash to avoid capital erosion in a weak market.
+---
+
+### ⚠️ Critical Takeaways & Warnings
+* **Capital Preserved:** Zero trades were taken today. The system's strict filters protected capital during a weak market environment where most stocks broke down.
+* **Broad Market Weakness:** Avoid forcing long trades when 75% of the watchlist (e.g., SBIN, BAJFINANCE, ICICIBANK) is breaking down below opening lows.
+* **Risk Reminders:** 
+  * Stick to the **15:10 IST auto-square-off** to eliminate overnight gap risk.
+  * Cap maximum risk at **₹100 per trade** (2% of capital) once setups trigger.
 
 ---
 
 # 📈 Intraday Report — 2026-12-30
 
-> Auto-generated at **16:58 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **17:59 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
