@@ -1,27 +1,24 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-30
+Here is a high-level, actionable summary of today’s automated trading report:
 
-The market is currently in a **"Wait and See"** phase. The Opening Price Breakout strategy has yielded no actionable buy signals today, as most stocks are either trading within their initial 15-minute range or have broken below their opening lows.
+### 📉 Market Context
+* **Overall Market Sentiment:** **Bearish / Weak.** Out of 12 watchlist stocks, **9 broke down** below their opening low, signaling broad selling pressure.
+* **No Bullish Breakouts:** Zero stocks triggered a buy signal today. None of the candidates met the required price breakout and volume surge criteria (≥1.8× average volume).
 
-#### 🎯 Top Entry Candidates (Watchlist)
-Keep a close eye on these two tickers. They are the only ones holding above their average price with decent momentum:
-*   **TCS.NS:** Trading at ₹2,509.10. Needs a clean break above **₹2,509.90** with high volume to trigger a buy.
-*   **RELIANCE.NS:** Trading at ₹1,224.90. Needs a clean break above **₹1,229.70** with high volume to trigger a buy.
+---
 
-#### ⚠️ Critical Warnings & Risk Rules
-*   **No Trades Active:** Do not force entries. The current market breadth is weak, with the majority of the watchlist showing downward pressure.
-*   **Strict Risk Cap:** If you do enter, your maximum loss per trade is **₹100**. Never exceed this.
-*   **Hard Exit:** All positions must be closed by **15:10 IST**. No exceptions.
-*   **Discipline:** Never add to a losing position. If the stop loss (-0.4%) is hit, exit immediately and move on.
-
-**Bottom Line:** The market is currently bearish/neutral. Stay patient and wait for the volume-backed breakout signal before deploying capital.
+### 🎯 Top Entry Candidates
+* **Active Buy Signals:** **NONE** (No trades were taken today).
+* **Stocks to Watch for Tomorrow:**
+  * **TCS (`TCS.NS`):** Strongest setup. Trading right near its opening high (₹2,509.10 vs ₹2,509.90 high) with good momentum and above its average price.
+  * **RELIANCE (`RELIANCE.NS`):** Holding inside its range (₹1,224.9
 
 ---
 
 # 📈 Intraday Report — 2026-12-30
 
-> Auto-generated at **21:19 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:20 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
