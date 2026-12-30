@@ -1,21 +1,32 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: December 30, 2026
+### 📊 Market Summary: 2026-12-30
 
-The market is currently in a "Wait and See" phase. While the long-term outlook remains mildly bullish, short-term domestic weakness is keeping us on the sidelines.
+The market is currently in a **"Wait and See"** phase. With the Nifty trading below its 20-day EMA and negative global cues, the system is prioritizing capital preservation over aggressive entry.
 
-#### **🌍 Market Context**
-*   **Nifty 50 Under Pressure:** The index dropped **-0.78%**, falling below its 20-day moving average. This is a technical "red light" for new momentum entries.
-*   **Volatility Check:** The India VIX rose **+2.19%** to 13.39. While still low (indicating no panic), the upward trend suggests increasing nervousness.
-*   **Currency Headwind:** USD/INR has climbed to **93.67**. A stronger dollar typically puts pressure on Indian equities.
+#### 🌍 Market Context
+*   **Sentiment:** Mildly Bearish. Nifty (-0.78%) and US markets are showing weakness.
+*   **Volatility:** India VIX is low (13.39), suggesting no immediate panic, but the lack of upward momentum keeps the strategy in "Cash-Only" mode.
+*   **Strategy Status:** 100% Cash (₹10,000 idle). No active positions.
 
-#### **🎯 Top Entry Candidates (On the Radar)**
-No trades were executed today because the market environment didn't meet our safety criteria. However, these three
+#### 🎯 Top Entry Candidates (Watchlist)
+*These stocks are fundamentally strong and technically sound, but are currently blocked by the broader market trend (Nifty < 20-EMA).*
+*   **ANGELONE.NS (Score: 84.0):** Top candidate; waiting for a Nifty recovery.
+*   **TITAN.NS (Score: 78.0):** Strong technical setup; ready for entry if the index stabilizes.
+*   **PIDILITIND.NS (Score: 72.0):** Solid momentum; currently on standby.
+
+#### ⚠️ Critical Warnings & Exits
+*   **Market Filter:** The system has a strict "Nifty > 20-EMA" rule. **Do not force entries** while the index is below this level, as the probability of a "momentum pullback" succeeding is significantly lower.
+*   **Performance Note:** The portfolio is currently 0/1 on closed trades (-₹243.50 loss). The strategy is currently in a "recovery/recalibration" phase—patience is required to avoid further stop-loss hits.
+*   **Avoid:** Stay away from **RELIANCE, HAVELLS, and POLYCAB**. These are showing poor technical health (low RSI, broken EMA alignment) and are currently excluded from the buy list.
+
+---
+**Action Plan:** Keep capital idle. Monitor the Nifty 20-EMA. If the index closes above the 20-EMA tomorrow, re-evaluate the top 3 candidates for potential deployment.
 
 ---
 
 # 📈 Stock Delivery Report — 2026-12-30
-> *Auto-generated at 21:10 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
+> *Auto-generated at 22:56 IST | 2-hour scan during market hours (9:30–15:30 IST)*  
 > *Strategy: Momentum Pullback | Capital: ₹10,000 | Hold: ~20 days | Manual execution on Groww*
 
 ---
@@ -27,16 +38,14 @@ No trades were executed today because the market environment didn't meet our saf
 |---------------|-------|--------|
 | Nifty 50 | 25,078.65 | 📉 -0.78% |
 | India VIX | 13.39 | 📈 +2.19% |
-| S&P 500 (overnight) | 7,370.74 | 📉 -0.31% |
-| NASDAQ | 24,848.58 | 📉 -0.35% |
-| WTI Crude Oil | $76.93 | 📉 -2.53% |
+| S&P 500 (overnight) | 7,347.39 | 📉 -0.62% |
+| NASDAQ | 24,771.73 | 📉 -0.66% |
 | USD / INR | 93.6750 | 📈 +0.19% |
 
 **Key Factors:**
 - VIX 13.4 — Low fear 🟢 (full sizing)
-- S&P 500 -0.31% — Neutral
+- S&P 500 -0.62% — Negative overnight cues 📉
 - Nifty -0.78% — Domestic market bearish
-- WTI Crude $76.93 (-2.53%) — Bearish for OILIETF 📉
 - USD/INR 93.67 (+0.187%) — USD stable
 
 ---
@@ -66,16 +75,16 @@ No trades were executed today because the market environment didn't meet our saf
 #### 📁 Long-Term Hold Watchlist
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| ICICIBANK.NS | 59.2 | RSI=37 (need 42–55) · Nifty below 20-EMA ❌ |
-| HDFCBANK.NS | 51.8 | RSI=30 (need 42–55) · Nifty below 20-EMA ❌ |
-| RELIANCE.NS | -71.8 | RSI=10 (need 42–55) · EMA21 < EMA50 · Price -3.5% from EMA21 (need ±4%) · Nifty below 20-EMA ❌ · Score=-72 (need ≥50) |
+| ICICIBANK.NS | 58.0 | RSI=37 (need 42–55) · Nifty below 20-EMA ❌ |
+| HDFCBANK.NS | 50.5 | RSI=30 (need 42–55) · Nifty below 20-EMA ❌ |
+| RELIANCE.NS | -73.0 | RSI=10 (need 42–55) · EMA21 < EMA50 · Price -3.5% from EMA21 (need ±4%) · Nifty below 20-EMA ❌ · Score=-73 (need ≥50) |
 
 #### 📁 Short-Term Fundamentally Strong Watchlist
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| ANGELONE.NS | 85.2 | Nifty below 20-EMA ❌ |
-| TITAN.NS | 79.2 | Nifty below 20-EMA ❌ |
-| PIDILITIND.NS | 73.2 | Nifty below 20-EMA ❌ |
+| ANGELONE.NS | 84.0 | Nifty below 20-EMA ❌ |
+| TITAN.NS | 78.0 | Nifty below 20-EMA ❌ |
+| PIDILITIND.NS | 72.0 | Nifty below 20-EMA ❌ |
 
 ---
 ## 📰 News & Sentiment
@@ -87,17 +96,17 @@ No trades were executed today because the market environment didn't meet our saf
 
 | # | Ticker | Score | RSI | EMA Align | Near EMA21 | Vol-Z | Action |
 |---|--------|-------|-----|-----------|------------|-------|--------|
-| 1 | ANGELONE.NS | 85.2 | 42 | 🟢 | ✅ | -0.4 | 👀 Watch |
-| 2 | TITAN.NS | 79.2 | 53 | 🟢 | ✅ | -0.4 | 👀 Watch |
-| 3 | PIDILITIND.NS | 73.2 | 54 | 🟢 | ✅ | -1.0 | 👀 Watch |
-| 4 | ICICIBANK.NS | 59.2 | 37 | 🟢 | ✅ | -0.4 | 👀 Watch |
-| 5 | HDFCBANK.NS | 51.8 | 30 | 🟢 | ✅ | 0.2 | 👀 Watch |
-| 6 | BAJFINANCE.NS | 42.2 | 57 | 🟢 | ✅ | 2.4 | 👀 Watch |
-| 7 | CDSL.NS | -29.8 | 23 | 🟢 | — | -0.3 | ⏸ Skip |
-| 8 | RELIANCE.NS | -71.8 | 10 | 🔴 | — | 1.0 | ⏸ Skip |
-| 9 | HAVELLS.NS | -80.8 | 17 | 🔴 | — | -1.0 | ⏸ Skip |
-| 10 | POLYCAB.NS | -95.8 | 10 | 🔴 | — | 3.8 | ⏸ Skip |
-| 11 | KEI.NS | -95.8 | 23 | 🔴 | — | 3.0 | ⏸ Skip |
+| 1 | ANGELONE.NS | 84.0 | 42 | 🟢 | ✅ | -0.4 | 👀 Watch |
+| 2 | TITAN.NS | 78.0 | 53 | 🟢 | ✅ | -0.4 | 👀 Watch |
+| 3 | PIDILITIND.NS | 72.0 | 54 | 🟢 | ✅ | -1.0 | 👀 Watch |
+| 4 | ICICIBANK.NS | 58.0 | 37 | 🟢 | ✅ | -0.4 | 👀 Watch |
+| 5 | HDFCBANK.NS | 50.5 | 30 | 🟢 | ✅ | 0.2 | 👀 Watch |
+| 6 | BAJFINANCE.NS | 41.0 | 57 | 🟢 | ✅ | 2.4 | 👀 Watch |
+| 7 | CDSL.NS | -31.0 | 23 | 🟢 | — | -0.3 | ⏸ Skip |
+| 8 | RELIANCE.NS | -73.0 | 10 | 🔴 | — | 1.0 | ⏸ Skip |
+| 9 | HAVELLS.NS | -82.0 | 17 | 🔴 | — | -1.0 | ⏸ Skip |
+| 10 | POLYCAB.NS | -97.0 | 10 | 🔴 | — | 3.8 | ⏸ Skip |
+| 11 | KEI.NS | -97.0 | 23 | 🔴 | — | 3.0 | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — Stock Delivery (Closed Trades)
@@ -114,6 +123,6 @@ No trades were executed today because the market environment didn't meet our saf
 | Exit Breakdown | STOP_HIT: 1 |
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-30 21:10 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-30 22:56 IST*  
 *Mode: Stock Delivery | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
