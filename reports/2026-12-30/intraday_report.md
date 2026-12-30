@@ -1,12 +1,26 @@
 # 🤖 Gemini AI Insights
 
-AI Summary unavailable (All Gemini models failed).
+### 📊 Market Summary: 2026-12-30
+
+The market is currently in a **bearish consolidation phase**. Most tracked stocks have broken below their opening range, indicating weak buying interest. No trades were triggered today as the "Opening Price Breakout" criteria were not met.
+
+#### 🎯 Top Entry Candidates (Watchlist)
+Keep these on your radar for a potential reversal or breakout if momentum shifts:
+*   **RELIANCE.NS:** Closest to the opening high; shows the strongest momentum (72.5).
+*   **TCS.NS:** Holding steady within the opening range; currently trading above its average price.
+
+#### ⚠️ Critical Status & Warnings
+*   **No Active Positions:** The strategy remained sidelined today to preserve capital.
+*   **Bearish Sentiment:** The majority of the watchlist (e.g., SBIN, BAJFINANCE, AXISBANK) is showing downward pressure. Do not force entries in a falling market.
+*   **Discipline Check:** The strategy is working as intended—by avoiding trades when the volume/price criteria aren't met, you have successfully avoided potential losses from today's downward trend.
+
+**Action Plan:** Maintain current capital. Continue monitoring **RELIANCE** and **TCS** for a clean break above their opening highs with a confirmed volume surge. If the market continues to trend downward, remain in cash.
 
 ---
 
 # 📈 Intraday Report — 2026-12-30
 
-> Auto-generated at **18:59 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:15 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
