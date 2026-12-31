@@ -1,15 +1,15 @@
 # 🤖 Gemini AI Insights
 
-### 📌 Executive Summary — Intraday Strategy Report
+Here is a high-level summary of the intraday trading report:
 
-#### 📊 Market Context
-* **Bullish Bias:** Most tracked stocks broke above their 15-minute opening range and traded above
+### 🌐 **Market Context**
+* **Post-Market Snapshot (18:20 IST):** The market
 
 ---
 
 # 📈 Intraday Report — 2026-12-31
 
-> Auto-generated at **17:19 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **18:20 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
