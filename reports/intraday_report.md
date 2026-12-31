@@ -1,15 +1,28 @@
 # 🤖 Gemini AI Insights
 
-Here is a high-level summary of the intraday trading report:
+### 📊 Market Summary: 2026-12-31
 
-### 🌐 **Market Context**
-* **Post-Market Snapshot (18:20 IST):** The market
+The market shows strong bullish momentum with multiple stocks clearing their opening price ranges. While several tickers have triggered technical breakouts, the system is currently in a "wait-and-see" mode for new entries.
+
+#### **Top Entry Candidates (High Momentum)**
+*   **TCS.NS (Momentum: 79.7):** Strongest momentum score; currently trading well above its opening high.
+*   **ADANIENT.NS (Momentum: 76.4):** High volatility candidate with a significant volume surge (2.5×).
+*   **POWERGRID.NS (Momentum: 67.7):** Notable volume spike (6.4×), indicating strong institutional interest.
+
+#### **Critical Status & Warnings**
+*   **No Active Positions:** The system is currently flat. No trades are open.
+*   **Breakout Alert:** Several stocks (POWERGRID, HDFCBANK, RELIANCE, TCS, ADANIENT) have already cleared their opening range. Monitor these for pullbacks or sustained strength.
+*   **Risk Management:** 
+    *   **Strict Limit:** Max 2 concurrent trades allowed.
+    *   **Hard Stop:** Risk is capped at ₹100 per trade.
+    *   **Auto-Exit:** All positions must be closed by **15:10 IST**—no exceptions.
+*   **Actionable Advice:** Do not chase stocks that have already moved significantly past their opening high. Wait for a consolidation or a retest of the breakout level before entering.
 
 ---
 
 # 📈 Intraday Report — 2026-12-31
 
-> Auto-generated at **18:20 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **19:15 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
