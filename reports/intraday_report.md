@@ -2,27 +2,31 @@
 
 ### 📊 Market Summary: 2026-12-31
 
-The market shows strong bullish momentum with multiple stocks clearing their opening price ranges. While several tickers have triggered technical breakouts, the system is currently in a "wait-and-see" mode for new entries.
+The market is showing strong bullish momentum with several key stocks clearing their opening range highs. While the system is currently in a "wait-and-see" mode for new entries, the setup is primed for potential breakouts.
 
-#### **Top Entry Candidates (High Momentum)**
-*   **TCS.NS (Momentum: 79.7):** Strongest momentum score; currently trading well above its opening high.
-*   **ADANIENT.NS (Momentum: 76.4):** High volatility candidate with a significant volume surge (2.5×).
-*   **POWERGRID.NS (Momentum: 67.7):** Notable volume spike (6.4×), indicating strong institutional interest.
+#### **Top Entry Candidates (Watchlist)**
+These stocks have cleared their opening highs with significant volume, making them the primary focus for potential long positions:
+*   **POWERGRID.NS:** Strongest volume surge (6.4×), indicating high conviction.
+*   **ADANIENT.NS:** High momentum (76.4) with a solid volume spike (2.5×).
+*   **HDFCBANK.NS & RELIANCE.NS:** Both showing stable breakout patterns with healthy volume (2.1× and 2.0× respectively).
+*   **TCS.NS:** Highest momentum score (79.7) in the group.
 
-#### **Critical Status & Warnings**
-*   **No Active Positions:** The system is currently flat. No trades are open.
-*   **Breakout Alert:** Several stocks (POWERGRID, HDFCBANK, RELIANCE, TCS, ADANIENT) have already cleared their opening range. Monitor these for pullbacks or sustained strength.
-*   **Risk Management:** 
-    *   **Strict Limit:** Max 2 concurrent trades allowed.
-    *   **Hard Stop:** Risk is capped at ₹100 per trade.
-    *   **Auto-Exit:** All positions must be closed by **15:10 IST**—no exceptions.
-*   **Actionable Advice:** Do not chase stocks that have already moved significantly past their opening high. Wait for a consolidation or a retest of the breakout level before entering.
+#### **Critical Rules & Risk Management**
+*   **Strict Exit:** All positions must be closed by **15:10 IST**. No exceptions.
+*   **Risk Cap:** Maximum loss is limited to **₹100 per trade** (2% of total capital).
+*   **Trade Limit:** Do not exceed **2 concurrent trades** to maintain focus.
+*   **Stop-Loss Discipline:** Exit immediately if the stop-loss is hit. Never "average down" or add to a losing position.
+*   **Profit Protection:** Once a trade hits +0.5% profit, move the stop-loss to breakeven to protect your capital.
+
+***
+
+**Analyst Note:** The market is currently in a "Building Setup" phase. Monitor the top candidates closely; enter only if the price sustains above the opening high with continued volume support. **Do not force trades if the volume surge is absent.**
 
 ---
 
 # 📈 Intraday Report — 2026-12-31
 
-> Auto-generated at **19:15 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:27 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
