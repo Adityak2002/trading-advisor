@@ -1,14 +1,21 @@
 # 🤖 Gemini AI Insights
 
-Here is your quick, high-level summary of today's trading report:
+Here is your concise daily executive summary:
 
 ### 🌍 Market Context
-* **Overall Bias:** **Mildly Bullish / Proceed with
+* **Overall Stance:** 🟡 **Mildly Bullish (Domestic)** — Proceed with caution.
+* **India Strong:** Nifty jumped **+0.92%**, and low volatility (India VIX at **13.39**) indicates low market fear—ideal for full position sizing once setups trigger.
+* **Global Headwinds:** US markets closed down (S&P 500 **-0.84%**, NASDAQ **-0.83%**), creating drag on global and tech-oriented sectors.
 
 ---
 
-# 📊 ETF/MF Daily Report — 2026-12-30
-> *Auto-generated at 15:56 IST | Daily 08:30 IST*  
+### 🎯 Top Entry Candidates (On Radar)
+* **
+
+---
+
+# 📊 ETF/MF Daily Report — 2026-12-31
+> *Auto-generated at 15:55 IST | Daily 08:30 IST*  
 > *Strategy: Oversold Bounce | Capital: ₹10,000 | Hold: ~10 days | Manual execution on Groww*
 
 ---
@@ -18,19 +25,18 @@ Here is your quick, high-level summary of today's trading report:
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,078.65 | 📉 -0.78% |
-| India VIX | 13.39 | 📈 +2.19% |
-| S&P 500 (overnight) | 7,393.40 | 📉 -0.34% |
-| NASDAQ | 24,936.33 | 📉 -0.61% |
-| WTI Crude Oil | $77.23 | 📉 -2.15% |
-| USD / INR | 93.6750 | 📈 +0.19% |
+| Nifty 50 | 25,309.90 | 📈 +0.92% |
+| India VIX | 13.39 | 📉 -0.02% |
+| S&P 500 (overnight) | 7,331.44 | 📉 -0.84% |
+| NASDAQ | 24,729.82 | 📉 -0.83% |
+| USD / INR | 93.4600 | 📉 -0.12% |
 
 **Key Factors:**
 - VIX 13.4 — Low fear 🟢 (full sizing)
-- S&P 500 -0.34% — Neutral
-- Nifty -0.78% — Domestic market bearish
-- WTI Crude $77.23 (-2.15%) — Bearish for OILIETF 📉
-- USD/INR 93.67 (+0.187%) — USD stable
+- S&P 500 -0.84% — Negative overnight cues 📉
+- NASDAQ -0.83% — Tech bearish
+- Nifty +0.92% — Domestic market bullish
+- USD/INR 93.46 (-0.120%) — USD stable
 
 ---
 ## 💼 Portfolio Status — ETF/MF Swing
@@ -58,11 +64,11 @@ Here is your quick, high-level summary of today's trading report:
 
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| BANKBEES.NS | 38.5 | VolZ=0.3 (need ≥1.5) · Score=38 (need ≥40) |
-| JUNIORBEES.NS | 36.2 | Below EMA50 · VolZ=0.1 (need ≥1.5) · Score=36 (need ≥40) |
-| RVNL.NS | 28.8 | Below EMA50 · Score=29 (need ≥40) |
-| NHPC.NS | 28.5 | RSI=51 (need <38) · VolZ=0.8 (need ≥1.5) · Score=28 (need ≥40) |
-| IRFC.NS | 25.0 | Below EMA50 · Score=25 (need ≥40) |
+| BANKBEES.NS | 35.0 | VolZ=-1.0 (need ≥1.5) · Score=35 (need ≥40) |
+| ITETF.NS | 23.0 | Below EMA50 · VolZ=-0.4 (need ≥1.5) · Score=23 (need ≥40) |
+| MAFANG.NS | 21.5 | Below EMA50 · VolZ=-0.8 (need ≥1.5) · Score=22 (need ≥40) |
+| RVNL.NS | 20.8 | Below EMA50 · VolZ=-0.3 (need ≥1.5) · Score=21 (need ≥40) |
+| JUNIORBEES.NS | 19.2 | Below EMA50 · VolZ=-0.1 (need ≥1.5) · Score=19 (need ≥40) |
 
 ---
 ## 📰 News & Sentiment
@@ -74,27 +80,27 @@ Here is your quick, high-level summary of today's trading report:
 
 | # | Ticker | Score | RSI | EMA | Vol-Z | 52W High | Action |
 |---|--------|-------|-----|-----|-------|----------|--------|
-| 1 | BANKBEES.NS | 38.5 | 30 | 🟢 | 0.3 | -3.1% | 👀 Watch |
-| 2 | JUNIORBEES.NS | 36.2 | 13 | 🔴 | 0.1 | -5.1% | 👀 Watch |
-| 3 | RVNL.NS | 28.8 | 23 | 🔴 | 1.5 | -27.1% | 👀 Watch |
-| 4 | NHPC.NS | 28.5 | 51 | 🟢 | 0.8 | -4.3% | 👀 Watch |
-| 5 | IRFC.NS | 25.0 | 19 | 🔴 | 1.9 | -16.9% | 👀 Watch |
-| 6 | HDFCAMC.NS | 23.8 | 47 | 🟢 | 1.2 | -5.8% | 👀 Watch |
-| 7 | OILIETF.NS | 19.2 | 17 | 🔴 | -0.3 | -5.3% | ⏸ Skip |
-| 8 | MAFANG.NS | 18.2 | 24 | 🔴 | -0.6 | -26.3% | ⏸ Skip |
-| 9 | PSUBNKBEES.NS | 16.8 | 22 | 🔴 | -1.4 | -8.4% | ⏸ Skip |
-| 10 | ITETF.NS | 16.8 | 27 | 🔴 | -0.7 | -9.1% | ⏸ Skip |
-| 11 | BANKBARODA.NS | 15.5 | 50 | 🟢 | -0.8 | -3.0% | ⏸ Skip |
-| 12 | RECLTD.NS | 15.2 | 29 | 🔴 | 1.0 | -25.1% | ⏸ Skip |
-| 13 | SUZLON.NS | 13.8 | 24 | 🔴 | 0.1 | -48.2% | ⏸ Skip |
-| 14 | HNGSNGBEES.NS | 12.2 | 6 | 🔴 | -0.1 | -15.0% | ⏸ Skip |
-| 15 | ABFRL.NS | 8.5 | 22 | 🔴 | -0.1 | -48.9% | ⏸ Skip |
-| 16 | CANBK.NS | 5.5 | 21 | 🔴 | -0.9 | -12.6% | ⏸ Skip |
-| 17 | PHARMABEES.NS | 4.8 | 67 | 🟢 | -0.1 | -1.0% | ⏸ Skip |
-| 18 | AUTOBEES.NS | 4.5 | 39 | 🔴 | -0.6 | -6.5% | ⏸ Skip |
-| 19 | IREDA.NS | 2.2 | 40 | 🔴 | -0.3 | -13.8% | ⏸ Skip |
-| 20 | UNIONBANK.NS | 2.2 | 39 | 🔴 | 0.3 | -9.3% | ⏸ Skip |
-| 21 | TATAPOWER.NS | -15.0 | 52 | 🔴 | 0.8 | -15.4% | ⏸ Skip |
+| 1 | BANKBEES.NS | 35.0 | 35 | 🟢 | -1.0 | -2.8% | 👀 Watch |
+| 2 | ITETF.NS | 23.0 | 20 | 🔴 | -0.4 | -9.0% | 👀 Watch |
+| 3 | MAFANG.NS | 21.5 | 16 | 🔴 | -0.8 | -26.6% | 👀 Watch |
+| 4 | RVNL.NS | 20.8 | 29 | 🔴 | -0.3 | -26.2% | 👀 Watch |
+| 5 | JUNIORBEES.NS | 19.2 | 27 | 🔴 | -0.1 | -4.2% | ⏸ Skip |
+| 6 | BANKBARODA.NS | 18.8 | 46 | 🟢 | -1.1 | -4.4% | ⏸ Skip |
+| 7 | NHPC.NS | 18.0 | 47 | 🟢 | -0.3 | -5.6% | ⏸ Skip |
+| 8 | PSUBNKBEES.NS | 16.2 | 22 | 🔴 | -0.9 | -7.7% | ⏸ Skip |
+| 9 | HDFCAMC.NS | 15.0 | 51 | 🟢 | -1.4 | -4.1% | ⏸ Skip |
+| 10 | IRFC.NS | 13.2 | 20 | 🔴 | -0.4 | -16.8% | ⏸ Skip |
+| 11 | AUTOBEES.NS | 9.2 | 48 | 🔴 | 2.3 | -5.3% | ⏸ Skip |
+| 12 | HNGSNGBEES.NS | 8.8 | 7 | 🔴 | -0.7 | -15.1% | ⏸ Skip |
+| 13 | SUZLON.NS | 8.0 | 28 | 🔴 | -0.4 | -47.7% | ⏸ Skip |
+| 14 | OILIETF.NS | 5.0 | 27 | 🔴 | -0.8 | -4.5% | ⏸ Skip |
+| 15 | CANBK.NS | 5.0 | 20 | 🔴 | -1.3 | -13.3% | ⏸ Skip |
+| 16 | UNIONBANK.NS | 5.0 | 35 | 🔴 | -0.8 | -9.9% | ⏸ Skip |
+| 17 | ABFRL.NS | 5.0 | 27 | 🔴 | -1.0 | -48.0% | ⏸ Skip |
+| 18 | PHARMABEES.NS | 4.2 | 63 | 🟢 | 0.4 | -1.8% | ⏸ Skip |
+| 19 | IREDA.NS | 1.8 | 41 | 🔴 | -0.4 | -13.7% | ⏸ Skip |
+| 20 | RECLTD.NS | 0.0 | 33 | 🔴 | -1.0 | -24.4% | ⏸ Skip |
+| 21 | TATAPOWER.NS | -12.5 | 44 | 🔴 | -0.8 | -16.7% | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — ETF/MF Swing (Closed Trades)
@@ -102,6 +108,6 @@ Here is your quick, high-level summary of today's trading report:
 *No closed trades yet — performance data will populate after first trade cycle.*
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-30 15:56 IST*  
+*Generated by Trading Advisory System v2.0 | 2026-12-31 15:55 IST*  
 *Mode: ETF/MF Swing | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
