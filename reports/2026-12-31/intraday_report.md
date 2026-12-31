@@ -2,30 +2,19 @@
 
 ### 📊 Market Summary: 2026-12-31
 
-The market is showing strong bullish sentiment with multiple stocks clearing their opening range highs. While volume is supportive, the system is currently in a "wait-and-see" mode for new entries.
+The market is showing strong bullish intent with multiple stocks clearing their opening price ranges on high volume. While the strategy is primed for action, no trades were triggered by the automated system at the time of this report.
 
-#### **Top Entry Candidates (High Momentum & Volume)**
-*   **POWERGRID.NS:** Strongest volume surge (6.4×). Currently trading above its opening high (₹271.50 vs ₹271.00).
-*   **ADANIENT.NS:** High momentum (76.4) with a solid volume breakout (2.5×).
-*   **TCS.NS:** Highest momentum score (79.7) among candidates; steady breakout above ₹2496.90.
-*   **HDFCBANK.NS & RELIANCE.NS:** Both showing healthy volume confirmation (2.1× and 2.0× respectively) and trading above opening highs.
-
-#### **Critical Warnings & Risk Management**
-*   **No Active Trades:** The system has not triggered an automated entry yet. Do not force trades; wait for the specific volume/price criteria to align.
-*   **Strict Risk Cap:** Limit losses to **₹100 per trade** (2% of your ₹5,000 capital).
-*   **Position Limit:** Never hold more than **2 trades simultaneously**.
-*   **Hard Exit:** All positions must be closed by **15:10 IST**—no exceptions.
-*   **Trailing Stop:** Once a trade hits +0.5% profit, move your stop-loss to breakeven to protect your capital.
-
-***
-
-**Action Plan:** Monitor the top 5 candidates listed above. If volume remains high and price holds above the opening high, prepare for entry. If the price dips back into the opening range, ignore the signal.
+#### 🚀 Top Entry Candidates (Watchlist)
+These stocks have broken their opening highs with significant volume surges, indicating strong momentum:
+*   **POWERGRID.NS:** Highest volume surge (6.4×), showing the strongest institutional interest.
+*   **ADANIENT.NS:** Strong momentum (76.4) and solid volume (2.5×).
+*   **HDFCBANK.NS & RELIANCE.NS:** Both showing reliable breakout patterns with volume >2×.
 
 ---
 
 # 📈 Intraday Report — 2026-12-31
 
-> Auto-generated at **21:31 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:29 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
