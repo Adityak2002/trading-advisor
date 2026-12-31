@@ -1,24 +1,15 @@
 # 🤖 Gemini AI Insights
 
-Here is a high-level, actionable summary of today’s automated trading report:
+### 📌 Executive Summary — Intraday Strategy Report
 
-### 📉 Market Context
-* **Overall Market Sentiment:** **Bearish / Weak.** Out of 12 watchlist stocks, **9 broke down** below their opening low, signaling broad selling pressure.
-* **No Bullish Breakouts:** Zero stocks triggered a buy signal today. None of the candidates met the required price breakout and volume surge criteria (≥1.8× average volume).
-
----
-
-### 🎯 Top Entry Candidates
-* **Active Buy Signals:** **NONE** (No trades were taken today).
-* **Stocks to Watch for Tomorrow:**
-  * **TCS (`TCS.NS`):** Strongest setup. Trading right near its opening high (₹2,509.10 vs ₹2,509.90 high) with good momentum and above its average price.
-  * **RELIANCE (`RELIANCE.NS`):** Holding inside its range (₹1,224.9
+#### 📊 Market Context
+* **Bullish Bias:** Most tracked stocks broke above their 15-minute opening range and traded above
 
 ---
 
-# 📈 Intraday Report — 2026-12-30
+# 📈 Intraday Report — 2026-12-31
 
-> Auto-generated at **22:20 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **17:19 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -35,18 +26,18 @@ Here is a high-level, actionable summary of today’s automated trading report:
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **TCS.NS** | ₹2,509.10 | ▶ Inside Range ▶ | 12.8/100 | 68 | ✅ Yes | — | — |
-| **RELIANCE.NS** | ₹1,224.90 | ▶ Inside Range ▶ | 9.0/100 | 73 | ✅ Yes | — | — |
-| **POWERGRID.NS** | ₹266.55 | ▶ Inside Range ▶ | -1.4/100 | 60 | ❌ No | — | — |
-| **ICICIBANK.NS** | ₹1,635.90 | 🔽 Broken Down 🔽 | -15.2/100 | 61 | ❌ No | 0.7× | — |
-| **INFY.NS** | ₹1,088.00 | 🔽 Broken Down 🔽 | -15.2/100 | 62 | ❌ No | 0.8× | — |
-| **WIPRO.NS** | ₹182.93 | 🔽 Broken Down 🔽 | -16.0/100 | 47 | ❌ No | 1.5× | — |
-| **HDFCBANK.NS** | ₹835.75 | 🔽 Broken Down 🔽 | -16.2/100 | 52 | ❌ No | 1.1× | — |
-| **ADANIENT.NS** | ₹2,218.50 | 🔽 Broken Down 🔽 | -16.2/100 | 59 | ❌ No | 1.1× | — |
-| **AXISBANK.NS** | ₹1,393.30 | 🔽 Broken Down 🔽 | -17.0/100 | 52 | ❌ No | 0.5× | — |
-| **TMPV.NS** | ₹242.50 | 🔽 Broken Down 🔽 | -20.2/100 | 51 | ❌ No | 0.9× | — |
-| **BAJFINANCE.NS** | ₹1,081.50 | 🔽 Broken Down 🔽 | -20.2/100 | 51 | ❌ No | 0.5× | — |
-| **SBIN.NS** | ₹1,076.10 | 🔽 Broken Down 🔽 | -23.6/100 | 38 | ❌ No | 0.9× | — |
+| **POWERGRID.NS** | ₹271.50 | 🔼 Broken Out 🔼 | 35.1/100 | 68 | ✅ Yes | 6.4× | — |
+| **HDFCBANK.NS** | ₹846.25 | 🔼 Broken Out 🔼 | 30.4/100 | 62 | ✅ Yes | 2.1× | — |
+| **RELIANCE.NS** | ₹1,226.00 | 🔼 Broken Out 🔼 | 29.6/100 | 68 | ✅ Yes | 2.0× | — |
+| **TCS.NS** | ₹2,514.70 | 🔼 Broken Out 🔼 | 23.0/100 | 80 | ✅ Yes | 1.8× | — |
+| **ADANIENT.NS** | ₹2,245.00 | 🔼 Broken Out 🔼 | 22.8/100 | 76 | ✅ Yes | 2.5× | — |
+| **BAJFINANCE.NS** | ₹1,097.30 | 🔼 Broken Out 🔼 | 20.8/100 | 57 | ✅ Yes | 0.7× | — |
+| **TMPV.NS** | ₹245.50 | ▶ Inside Range ▶ | 15.8/100 | 64 | ✅ Yes | — | — |
+| **WIPRO.NS** | ₹185.26 | ▶ Inside Range ▶ | 13.3/100 | 66 | ✅ Yes | — | — |
+| **SBIN.NS** | ₹1,080.60 | ▶ Inside Range ▶ | 10.9/100 | 51 | ✅ Yes | — | — |
+| **AXISBANK.NS** | ₹1,394.90 | ▶ Inside Range ▶ | 5.5/100 | 46 | ✅ Yes | — | — |
+| **ICICIBANK.NS** | ₹1,627.00 | ▶ Inside Range ▶ | 3.0/100 | 55 | ✅ Yes | — | — |
+| **INFY.NS** | ₹1,086.80 | ▶ Inside Range ▶ | 2.4/100 | 70 | ✅ Yes | — | — |
 
 ---
 
@@ -60,9 +51,12 @@ Here is a high-level, actionable summary of today’s automated trading report:
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| TCS.NS | ₹2,509.10 | ₹2509.90 | ₹2478.20 | 68.0 | 🟢 Yes |
-| RELIANCE.NS | ₹1,224.90 | ₹1229.70 | ₹1219.30 | 72.5 | 🟢 Yes |
-| POWERGRID.NS | ₹266.55 | ₹271.50 | ₹266.75 | 60.5 | 🔴 No |
+| POWERGRID.NS | ₹271.50 | ₹271.00 | ₹267.65 | 67.7 | 🟢 Yes |
+| HDFCBANK.NS | ₹846.25 | ₹842.30 | ₹831.15 | 61.9 | 🟢 Yes |
+| RELIANCE.NS | ₹1,226.00 | ₹1223.00 | ₹1215.70 | 67.6 | 🟢 Yes |
+| TCS.NS | ₹2,514.70 | ₹2496.90 | ₹2465.00 | 79.7 | 🟢 Yes |
+| ADANIENT.NS | ₹2,245.00 | ₹2238.10 | ₹2218.00 | 76.4 | 🟢 Yes |
+| BAJFINANCE.NS | ₹1,097.30 | ₹1095.30 | ₹1076.80 | 56.6 | 🟢 Yes |
 
 ---
 
