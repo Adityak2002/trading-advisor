@@ -1,20 +1,29 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: 2026-12-31
+### 📊 Market Summary & Action Plan
 
-The market is showing strong bullish intent with multiple stocks clearing their opening price ranges on high volume. While the strategy is primed for action, no trades were triggered by the automated system at the time of this report.
+The market shows strong bullish momentum, with several key stocks clearing their opening range highs. However, despite the breakout signals, the system has flagged **no active entries** at this time, likely due to strict volume or momentum filtering.
 
-#### 🚀 Top Entry Candidates (Watchlist)
-These stocks have broken their opening highs with significant volume surges, indicating strong momentum:
-*   **POWERGRID.NS:** Highest volume surge (6.4×), showing the strongest institutional interest.
-*   **ADANIENT.NS:** Strong momentum (76.4) and solid volume (2.5×).
-*   **HDFCBANK.NS & RELIANCE.NS:** Both showing reliable breakout patterns with volume >2×.
+#### **Top Entry Candidates (Watchlist)**
+These stocks have broken their opening highs and are showing the strongest momentum:
+*   **RELIANCE.NS:** Highest momentum (82.3) and strong volume; currently trading above the opening high.
+*   **AXISBANK.NS:** Strongest momentum score (84.8); keep a close eye for a potential volume-backed move.
+*   **BAJFINANCE.NS:** Solid breakout with significant volume (2.6× average); currently sitting at a high-probability setup.
+
+#### **Critical Warnings & Risk Management**
+*   **Strict Discipline:** Do not force trades. The system is currently in a "wait-and-see" mode; only enter if your specific volume and momentum criteria are met.
+*   **Risk Cap:** You are limited to a **maximum of 2 concurrent trades**. Never risk more than ₹100 per trade.
+*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. Do not carry any positions overnight.
+*   **Stop-Loss Protocol:** If a trade hits your -0.4% stop-loss, exit immediately. Do not "hope" for a reversal.
+*   **Profit Protection:** Once a trade hits +0.5% profit, move your stop-loss to breakeven to protect your capital.
+
+**Bottom Line:** The market is trending upward, but wait for the system to confirm a high-conviction entry before deploying your ₹5,000 capital. **Patience is your primary tool today.**
 
 ---
 
-# 📈 Intraday Report — 2026-12-31
+# 📈 Intraday Report — 2027-01-01
 
-> Auto-generated at **22:29 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **17:31 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
@@ -31,18 +40,18 @@ These stocks have broken their opening highs with significant volume surges, ind
 
 | Ticker | Price (₹) | Breakout Status | Action Score | Momentum | Above Average Price? | Volume Surge | Entry? |
 |--------|-----------|-----------------|--------------|----------|----------------------|--------------|--------|
-| **POWERGRID.NS** | ₹271.50 | 🔼 Broken Out 🔼 | 35.1/100 | 68 | ✅ Yes | 6.4× | — |
-| **HDFCBANK.NS** | ₹846.25 | 🔼 Broken Out 🔼 | 30.4/100 | 62 | ✅ Yes | 2.1× | — |
-| **RELIANCE.NS** | ₹1,226.00 | 🔼 Broken Out 🔼 | 29.6/100 | 68 | ✅ Yes | 2.0× | — |
-| **TCS.NS** | ₹2,514.70 | 🔼 Broken Out 🔼 | 23.0/100 | 80 | ✅ Yes | 1.8× | — |
-| **ADANIENT.NS** | ₹2,245.00 | 🔼 Broken Out 🔼 | 22.8/100 | 76 | ✅ Yes | 2.5× | — |
-| **BAJFINANCE.NS** | ₹1,097.30 | 🔼 Broken Out 🔼 | 20.8/100 | 57 | ✅ Yes | 0.7× | — |
-| **TMPV.NS** | ₹245.50 | ▶ Inside Range ▶ | 15.8/100 | 64 | ✅ Yes | — | — |
-| **WIPRO.NS** | ₹185.26 | ▶ Inside Range ▶ | 13.3/100 | 66 | ✅ Yes | — | — |
-| **SBIN.NS** | ₹1,080.60 | ▶ Inside Range ▶ | 10.9/100 | 51 | ✅ Yes | — | — |
-| **AXISBANK.NS** | ₹1,394.90 | ▶ Inside Range ▶ | 5.5/100 | 46 | ✅ Yes | — | — |
-| **ICICIBANK.NS** | ₹1,627.00 | ▶ Inside Range ▶ | 3.0/100 | 55 | ✅ Yes | — | — |
-| **INFY.NS** | ₹1,086.80 | ▶ Inside Range ▶ | 2.4/100 | 70 | ✅ Yes | — | — |
+| **BAJFINANCE.NS** | ₹1,105.00 | 🔼 Broken Out 🔼 | 30.7/100 | 58 | ✅ Yes | 2.6× | — |
+| **RELIANCE.NS** | ₹1,227.40 | 🔼 Broken Out 🔼 | 22.3/100 | 82 | ✅ Yes | 2.8× | — |
+| **ADANIENT.NS** | ₹2,242.70 | 🔼 Broken Out 🔼 | 21.6/100 | 61 | ✅ Yes | 0.3× | — |
+| **TMPV.NS** | ₹248.41 | 🔼 Broken Out 🔼 | 19.2/100 | 62 | ✅ Yes | 0.8× | — |
+| **POWERGRID.NS** | ₹272.50 | 🔼 Broken Out 🔼 | 16.8/100 | 57 | ✅ Yes | 0.6× | — |
+| **AXISBANK.NS** | ₹1,424.90 | 🔼 Broken Out 🔼 | 11.4/100 | 85 | ✅ Yes | 0.5× | — |
+| **HDFCBANK.NS** | ₹842.55 | ▶ Inside Range ▶ | 1.4/100 | 43 | ❌ No | — | — |
+| **ICICIBANK.NS** | ₹1,629.20 | ▶ Inside Range ▶ | 1.3/100 | 45 | ❌ No | — | — |
+| **TCS.NS** | ₹2,504.60 | ▶ Inside Range ▶ | -4.1/100 | 95 | ✅ Yes | — | — |
+| **SBIN.NS** | ₹1,069.50 | 🔽 Broken Down 🔽 | -9.0/100 | 48 | ❌ No | 2.8× | — |
+| **WIPRO.NS** | ₹184.20 | 🔽 Broken Down 🔽 | -12.6/100 | 36 | ❌ No | 2.1× | — |
+| **INFY.NS** | ₹1,076.80 | 🔽 Broken Down 🔽 | -15.2/100 | 66 | ❌ No | 0.7× | — |
 
 ---
 
@@ -56,12 +65,12 @@ These stocks have broken their opening highs with significant volume surges, ind
 
 | Ticker | Current Price | Opening High | Opening Low | Momentum | Above Average Price? |
 |--------|--------------|--------------|-------------|----------|----------------------|
-| POWERGRID.NS | ₹271.50 | ₹271.00 | ₹267.65 | 67.7 | 🟢 Yes |
-| HDFCBANK.NS | ₹846.25 | ₹842.30 | ₹831.15 | 61.9 | 🟢 Yes |
-| RELIANCE.NS | ₹1,226.00 | ₹1223.00 | ₹1215.70 | 67.6 | 🟢 Yes |
-| TCS.NS | ₹2,514.70 | ₹2496.90 | ₹2465.00 | 79.7 | 🟢 Yes |
-| ADANIENT.NS | ₹2,245.00 | ₹2238.10 | ₹2218.00 | 76.4 | 🟢 Yes |
-| BAJFINANCE.NS | ₹1,097.30 | ₹1095.30 | ₹1076.80 | 56.6 | 🟢 Yes |
+| BAJFINANCE.NS | ₹1,105.00 | ₹1095.00 | ₹1087.50 | 58.0 | 🟢 Yes |
+| RELIANCE.NS | ₹1,227.40 | ₹1226.00 | ₹1220.20 | 82.3 | 🟢 Yes |
+| ADANIENT.NS | ₹2,242.70 | ₹2237.00 | ₹2221.00 | 61.2 | 🟢 Yes |
+| TMPV.NS | ₹248.41 | ₹246.44 | ₹243.74 | 61.6 | 🟢 Yes |
+| POWERGRID.NS | ₹272.50 | ₹271.00 | ₹269.60 | 56.8 | 🟢 Yes |
+| AXISBANK.NS | ₹1,424.90 | ₹1395.90 | ₹1388.50 | 84.8 | 🟢 Yes |
 
 ---
 
