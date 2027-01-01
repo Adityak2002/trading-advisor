@@ -1,29 +1,36 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary & Action Plan
+### 📊 Market Summary: 2027-01-01
 
-The market shows strong bullish momentum, with several key stocks clearing their opening range highs. However, despite the breakout signals, the system has flagged **no active entries** at this time, likely due to strict volume or momentum filtering.
+The market shows strong bullish sentiment with several stocks clearing their opening range highs. However, despite the breakout activity, the system has **not triggered any automated entries** as of the 18:51 IST report, likely due to strict volume or momentum filters.
 
-#### **Top Entry Candidates (Watchlist)**
-These stocks have broken their opening highs and are showing the strongest momentum:
-*   **RELIANCE.NS:** Highest momentum (82.3) and strong volume; currently trading above the opening high.
-*   **AXISBANK.NS:** Strongest momentum score (84.8); keep a close eye for a potential volume-backed move.
-*   **BAJFINANCE.NS:** Solid breakout with significant volume (2.6× average); currently sitting at a high-probability setup.
+---
 
-#### **Critical Warnings & Risk Management**
-*   **Strict Discipline:** Do not force trades. The system is currently in a "wait-and-see" mode; only enter if your specific volume and momentum criteria are met.
-*   **Risk Cap:** You are limited to a **maximum of 2 concurrent trades**. Never risk more than ₹100 per trade.
-*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. Do not carry any positions overnight.
-*   **Stop-Loss Protocol:** If a trade hits your -0.4% stop-loss, exit immediately. Do not "hope" for a reversal.
-*   **Profit Protection:** Once a trade hits +0.5% profit, move your stop-loss to breakeven to protect your capital.
+### 🚀 Top Entry Candidates
+These stocks have broken above their opening range and are currently showing the strongest momentum:
 
-**Bottom Line:** The market is trending upward, but wait for the system to confirm a high-conviction entry before deploying your ₹5,000 capital. **Patience is your primary tool today.**
+*   **AXISBANK.NS:** Highest momentum score (84.8); strong breakout potential.
+*   **RELIANCE.NS:** High momentum (82.3) with a significant volume surge (2.8×).
+*   **BAJFINANCE.NS:** Solid breakout with a 2.6× volume surge.
+
+---
+
+### ⚠️ Critical Warnings & Risk Rules
+*   **No Active Positions:** The system is currently in a "wait-and-watch" mode. Do not force entries.
+*   **Strict Risk Cap:** If you enter a trade, your maximum loss is capped at **₹100 per trade** (2% of your ₹5,000 capital).
+*   **Hard Exit:** All positions **must** be closed by **15:10 IST**. No overnight holding is permitted under any circumstances.
+*   **Trade Limit:** Do not exceed **2 concurrent trades** to maintain focus and capital protection.
+*   **Stop-Loss Discipline:** Never add to a losing position. If the -0.4% stop-loss is hit, exit immediately.
+
+---
+
+**Analyst Note:** The market is currently biased toward the upside, but wait for the system to confirm an entry signal before deploying capital. Focus on **AXISBANK** and **RELIANCE** for the highest probability setups.
 
 ---
 
 # 📈 Intraday Report — 2027-01-01
 
-> Auto-generated at **17:31 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **18:51 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
