@@ -1,21 +1,26 @@
 # 🤖 Gemini AI Insights
 
-Here is your concise daily executive summary:
+### 📊 Market Summary: 2027-01-01
 
-### 🌍 Market Context
-* **Overall Stance:** 🟡 **Mildly Bullish (Domestic)** — Proceed with caution.
-* **India Strong:** Nifty jumped **+0.92%**, and low volatility (India VIX at **13.39**) indicates low market fear—ideal for full position sizing once setups trigger.
-* **Global Headwinds:** US markets closed down (S&P 500 **-0.84%**, NASDAQ **-0.83%**), creating drag on global and tech-oriented sectors.
+The market is currently in a **"Wait and See"** phase. Despite low volatility (VIX 13.4), negative overnight cues from US markets (S&P 500 and NASDAQ down ~1%) suggest potential downward pressure on the Indian indices today.
+
+#### 🎯 Top Entry Candidates (Watchlist)
+No trades are currently active as no assets meet the strict "Oversold Bounce" criteria (Score ≥ 40). Keep a close eye on these three for potential entry if they drop further:
+*   **AUTOBEES.NS:** Closest to the threshold (Score 29.5). Needs a sharper price drop to trigger.
+*   **BANKBEES.NS:** Strong candidate (Score 27.2); currently showing healthy support above the 50-day EMA.
+*   **BANKBARODA.NS:** Monitoring for a dip in RSI below 38 to confirm an oversold entry.
+
+#### ⚠️ Critical Warnings & Strategy Notes
+*   **Capital Preservation:** With 100% of your ₹10,000 capital idle, **do not force a trade.** The current market environment is "Mildly Bullish" but fragile due to global tech weakness.
+*   **Strict Discipline:** Your strategy requires a Volatility Z-score (VolZ) of ≥ 1.5 to confirm a panic-selling event. Currently, none of the candidates show sufficient volume spikes.
+*   **Avoid "Falling Knives":** Several stocks (like PSUBNKBEES and ITETF) are trading below their 50-day EMA. Avoid these until they show signs of stabilizing; they are currently in a downtrend, not just an oversold bounce.
+
+**Action Plan:** Stay on the sidelines. Wait for a broader market dip that pushes the "Score" of the top 3 candidates above 40 before deploying any capital.
 
 ---
 
-### 🎯 Top Entry Candidates (On Radar)
-* **
-
----
-
-# 📊 ETF/MF Daily Report — 2026-12-31
-> *Auto-generated at 15:55 IST | Daily 08:30 IST*  
+# 📊 ETF/MF Daily Report — 2027-01-01
+> *Auto-generated at 16:20 IST | Daily 08:30 IST*  
 > *Strategy: Oversold Bounce | Capital: ₹10,000 | Hold: ~10 days | Manual execution on Groww*
 
 ---
@@ -25,18 +30,17 @@ Here is your concise daily executive summary:
 
 | Index / Asset | Level | Change |
 |---------------|-------|--------|
-| Nifty 50 | 25,309.90 | 📈 +0.92% |
-| India VIX | 13.39 | 📉 -0.02% |
-| S&P 500 (overnight) | 7,331.44 | 📉 -0.84% |
-| NASDAQ | 24,729.82 | 📉 -0.83% |
-| USD / INR | 93.4600 | 📉 -0.12% |
+| Nifty 50 | 25,275.50 | 📉 -0.14% |
+| India VIX | 13.37 | 📉 -0.04% |
+| S&P 500 (overnight) | 7,265.61 | 📉 -0.90% |
+| NASDAQ | 24,493.17 | 📉 -0.96% |
+| USD / INR | 93.5550 | 📉 -0.14% |
 
 **Key Factors:**
 - VIX 13.4 — Low fear 🟢 (full sizing)
-- S&P 500 -0.84% — Negative overnight cues 📉
-- NASDAQ -0.83% — Tech bearish
-- Nifty +0.92% — Domestic market bullish
-- USD/INR 93.46 (-0.120%) — USD stable
+- S&P 500 -0.90% — Negative overnight cues 📉
+- NASDAQ -0.96% — Tech bearish
+- USD/INR 93.56 (-0.135%) — USD stable
 
 ---
 ## 💼 Portfolio Status — ETF/MF Swing
@@ -64,11 +68,11 @@ Here is your concise daily executive summary:
 
 | Ticker | Score | Blocking Reason |
 |--------|-------|-----------------|
-| BANKBEES.NS | 35.0 | VolZ=-1.0 (need ≥1.5) · Score=35 (need ≥40) |
-| ITETF.NS | 23.0 | Below EMA50 · VolZ=-0.4 (need ≥1.5) · Score=23 (need ≥40) |
-| MAFANG.NS | 21.5 | Below EMA50 · VolZ=-0.8 (need ≥1.5) · Score=22 (need ≥40) |
-| RVNL.NS | 20.8 | Below EMA50 · VolZ=-0.3 (need ≥1.5) · Score=21 (need ≥40) |
-| JUNIORBEES.NS | 19.2 | Below EMA50 · VolZ=-0.1 (need ≥1.5) · Score=19 (need ≥40) |
+| AUTOBEES.NS | 29.5 | RSI=53 (need <38) · VolZ=-0.2 (need ≥1.5) · Score=30 (need ≥40) |
+| BANKBEES.NS | 27.2 | VolZ=-1.3 (need ≥1.5) · Score=27 (need ≥40) |
+| BANKBARODA.NS | 26.2 | RSI=40 (need <38) · VolZ=-1.3 (need ≥1.5) · Score=26 (need ≥40) |
+| PSUBNKBEES.NS | 23.0 | Below EMA50 · VolZ=1.0 (need ≥1.5) · Score=23 (need ≥40) |
+| NHPC.NS | 17.2 | RSI=48 (need <38) · Below EMA50 · VolZ=-1.0 (need ≥1.5) · Score=17 (need ≥40) |
 
 ---
 ## 📰 News & Sentiment
@@ -80,27 +84,27 @@ Here is your concise daily executive summary:
 
 | # | Ticker | Score | RSI | EMA | Vol-Z | 52W High | Action |
 |---|--------|-------|-----|-----|-------|----------|--------|
-| 1 | BANKBEES.NS | 35.0 | 35 | 🟢 | -1.0 | -2.8% | 👀 Watch |
-| 2 | ITETF.NS | 23.0 | 20 | 🔴 | -0.4 | -9.0% | 👀 Watch |
-| 3 | MAFANG.NS | 21.5 | 16 | 🔴 | -0.8 | -26.6% | 👀 Watch |
-| 4 | RVNL.NS | 20.8 | 29 | 🔴 | -0.3 | -26.2% | 👀 Watch |
-| 5 | JUNIORBEES.NS | 19.2 | 27 | 🔴 | -0.1 | -4.2% | ⏸ Skip |
-| 6 | BANKBARODA.NS | 18.8 | 46 | 🟢 | -1.1 | -4.4% | ⏸ Skip |
-| 7 | NHPC.NS | 18.0 | 47 | 🟢 | -0.3 | -5.6% | ⏸ Skip |
-| 8 | PSUBNKBEES.NS | 16.2 | 22 | 🔴 | -0.9 | -7.7% | ⏸ Skip |
-| 9 | HDFCAMC.NS | 15.0 | 51 | 🟢 | -1.4 | -4.1% | ⏸ Skip |
-| 10 | IRFC.NS | 13.2 | 20 | 🔴 | -0.4 | -16.8% | ⏸ Skip |
-| 11 | AUTOBEES.NS | 9.2 | 48 | 🔴 | 2.3 | -5.3% | ⏸ Skip |
-| 12 | HNGSNGBEES.NS | 8.8 | 7 | 🔴 | -0.7 | -15.1% | ⏸ Skip |
-| 13 | SUZLON.NS | 8.0 | 28 | 🔴 | -0.4 | -47.7% | ⏸ Skip |
-| 14 | OILIETF.NS | 5.0 | 27 | 🔴 | -0.8 | -4.5% | ⏸ Skip |
-| 15 | CANBK.NS | 5.0 | 20 | 🔴 | -1.3 | -13.3% | ⏸ Skip |
-| 16 | UNIONBANK.NS | 5.0 | 35 | 🔴 | -0.8 | -9.9% | ⏸ Skip |
-| 17 | ABFRL.NS | 5.0 | 27 | 🔴 | -1.0 | -48.0% | ⏸ Skip |
-| 18 | PHARMABEES.NS | 4.2 | 63 | 🟢 | 0.4 | -1.8% | ⏸ Skip |
-| 19 | IREDA.NS | 1.8 | 41 | 🔴 | -0.4 | -13.7% | ⏸ Skip |
-| 20 | RECLTD.NS | 0.0 | 33 | 🔴 | -1.0 | -24.4% | ⏸ Skip |
-| 21 | TATAPOWER.NS | -12.5 | 44 | 🔴 | -0.8 | -16.7% | ⏸ Skip |
+| 1 | AUTOBEES.NS | 29.5 | 53 | 🟢 | -0.2 | -4.6% | 👀 Watch |
+| 2 | BANKBEES.NS | 27.2 | 38 | 🟢 | -1.3 | -2.6% | 👀 Watch |
+| 3 | BANKBARODA.NS | 26.2 | 40 | 🟢 | -1.3 | -5.3% | 👀 Watch |
+| 4 | PSUBNKBEES.NS | 23.0 | 18 | 🔴 | 1.0 | -8.4% | 👀 Watch |
+| 5 | NHPC.NS | 17.2 | 48 | 🟢 | -1.0 | -6.5% | ⏸ Skip |
+| 6 | ITETF.NS | 14.8 | 22 | 🔴 | -0.7 | -9.2% | ⏸ Skip |
+| 7 | JUNIORBEES.NS | 14.8 | 27 | 🔴 | -0.8 | -4.3% | ⏸ Skip |
+| 8 | HDFCAMC.NS | 13.5 | 49 | 🟢 | -1.6 | -4.4% | ⏸ Skip |
+| 9 | RVNL.NS | 11.8 | 29 | 🔴 | -0.4 | -26.3% | ⏸ Skip |
+| 10 | IRFC.NS | 10.2 | 19 | 🔴 | -0.4 | -16.5% | ⏸ Skip |
+| 11 | UNIONBANK.NS | 9.8 | 34 | 🔴 | -1.1 | -10.8% | ⏸ Skip |
+| 12 | HNGSNGBEES.NS | 3.5 | 28 | 🔴 | -0.7 | -13.9% | ⏸ Skip |
+| 13 | CANBK.NS | 3.5 | 20 | 🔴 | -1.7 | -13.2% | ⏸ Skip |
+| 14 | ABFRL.NS | 1.5 | 34 | 🔴 | -0.3 | -47.4% | ⏸ Skip |
+| 15 | IREDA.NS | 0.2 | 44 | 🔴 | -0.4 | -13.9% | ⏸ Skip |
+| 16 | PHARMABEES.NS | -0.2 | 64 | 🟢 | -0.6 | -1.4% | ⏸ Skip |
+| 17 | OILIETF.NS | -1.5 | 31 | 🔴 | -1.2 | -4.9% | ⏸ Skip |
+| 18 | MAFANG.NS | -1.5 | 32 | 🔴 | -0.5 | -22.9% | ⏸ Skip |
+| 19 | SUZLON.NS | -1.5 | 32 | 🔴 | -1.0 | -46.8% | ⏸ Skip |
+| 20 | RECLTD.NS | -14.0 | 39 | 🔴 | -1.8 | -23.9% | ⏸ Skip |
+| 21 | TATAPOWER.NS | -21.5 | 46 | 🔴 | -1.4 | -15.5% | ⏸ Skip |
 
 ---
 ## 📈 Strategy Performance — ETF/MF Swing (Closed Trades)
@@ -108,6 +112,6 @@ Here is your concise daily executive summary:
 *No closed trades yet — performance data will populate after first trade cycle.*
 
 ---
-*Generated by Trading Advisory System v2.0 | 2026-12-31 15:55 IST*  
+*Generated by Trading Advisory System v2.0 | 2027-01-01 16:20 IST*  
 *Mode: ETF/MF Swing | ⚠️ Personal research tool only. Not SEBI-registered advice.*  
 *All decisions are manual. STCG tax (20%) applies on gains held < 1 year.*
