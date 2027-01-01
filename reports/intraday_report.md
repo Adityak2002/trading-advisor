@@ -1,33 +1,31 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary: Opening Range Breakout (ORB) Report
+### 📊 Market Analysis Summary: 2027-01-01
 
-The market is showing strong bullish sentiment with several stocks clearing their opening range highs. However, despite the breakout activity, the system has **not triggered an entry** yet, likely due to strict volume confirmation filters.
+The market is showing strong bullish momentum in the opening session, with several key stocks clearing their opening range highs. However, the system is currently in a "wait-and-see" mode as it filters for the highest-quality volume confirmations.
 
-#### 🚀 Top Entry Candidates (High Momentum & Volume)
-*   **BAJFINANCE.NS:** Strongest candidate with a 2.6× volume surge and clear breakout above the opening high.
-*   **RELIANCE.NS:** High momentum (82.3) combined with a 2.8× volume surge; currently trading above the opening range.
+#### **Top Entry Candidates (High Momentum)**
+*   **BAJFINANCE.NS:** Strongest candidate with a **2.6× volume surge** and clear breakout above the opening high (₹1,095).
+*   **RELIANCE.NS:** High momentum (82.3) and significant volume (2.8×) confirm a strong breakout above ₹1,226.
+*   **ADANIENT.NS:** Currently trading above the opening high (₹2,237); monitor for a potential volume spike to confirm entry.
 
-#### ⚠️ Critical Observations & Warnings
-*   **Volume Filter:** Many stocks (ADANIENT, TMPV, POWERGRID) have broken out but lack the required 1.8× volume surge. **Do not chase these** until volume confirms the move.
-*   **Bearish Divergence:** SBIN and WIPRO have broken *down* with high volume; avoid any long positions in these tickers.
-*   **Risk Management:** 
-    *   **Strict Stop-Loss:** Max loss per trade is capped at ₹100.
-    *   **Position Limit:** Never exceed 2 active trades simultaneously.
-    *   **Hard Exit:** All positions must be closed by **15:10 IST** regardless of profit/loss.
+#### **Market Context**
+*   **Trend:** Bullish bias; multiple stocks have successfully broken above their 15-minute opening range.
+*   **Volume:** High-conviction breakouts are being prioritized. Stocks like ADANIENT, TMPV, and AXISBANK have broken out but currently lack the required volume surge (≥1.8×) for an automated entry.
+*   **Status:** No active positions currently held.
 
-#### 💡 Action Plan
-1.  **Monitor:** Keep a close watch on **BAJFINANCE** and **RELIANCE**.
-2.  **Wait for Confirmation:** Only enter if the price holds above the opening high *and* volume remains elevated.
-3.  **Trailing:** If a trade triggers, move the stop-loss to breakeven once you hit +0.5% profit to protect your capital.
-
-***Disclaimer:** This is an automated analysis. Ensure your trading platform is synced and verify all execution parameters before placing orders.*
+#### **Critical Warnings & Risk Rules**
+*   **Strict Discipline:** Do not force trades. Only enter if the **1.8× volume surge** criteria is met.
+*   **Risk Cap:** Max loss is strictly limited to **₹100 per trade**. Exit immediately if the -0.4% stop loss is hit.
+*   **No Overnight Risk:** All positions must be closed by **15:10 IST**.
+*   **Position Sizing:** Limit to a maximum of **2 concurrent trades** to maintain focus and capital protection.
+*   **Trailing Stop:** Once a trade hits +0.5% profit, move the stop loss to breakeven to protect your capital.
 
 ---
 
 # 📈 Intraday Report — 2027-01-01
 
-> Auto-generated at **19:49 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **20:56 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
