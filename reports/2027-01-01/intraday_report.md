@@ -1,12 +1,31 @@
 # 🤖 Gemini AI Insights
 
-### 📊 Market Summary
+### 📊 Market Summary & Action Plan
+
+The market is showing strong bullish intent with several stocks clearing their opening range highs. However, despite the breakouts, the system has not triggered an automated entry, likely due to strict volume confirmation filters.
+
+#### **Top Entry Candidates (Watchlist)**
+These stocks have broken their opening highs and are showing strong momentum. Monitor these for a potential volume-backed entry:
+*   **RELIANCE.NS:** Highest momentum (82.3) with a significant volume surge (2.8×). This is your primary candidate.
+*   **BAJFINANCE.NS:** Strong breakout with a healthy volume surge (2.6×).
+*   **AXISBANK.NS:** Highest momentum score (84.8), though volume is currently lagging.
+
+#### **Critical Status & Warnings**
+*   **No Active Trades:** The system is currently in "Wait Mode." Do not force entries; wait for the volume surge (≥1.8× average) to confirm the breakout.
+*   **Risk Control:** You are capped at **2 concurrent trades**. Do not exceed this limit to maintain capital safety.
+*   **Strict Exit Policy:** 
+    *   **Stop Loss:** If a trade hits -0.4%, exit immediately. 
+    *   **Profit Taking:** Aim for +1.2% target.
+    *   **Hard Deadline:** All positions must be closed by **15:10 IST**—no exceptions.
+*   **Avoid:** Do not touch **SBIN, WIPRO, or INFY**; these are currently breaking down (trading below their opening range).
+
+**Bottom Line:** The setup is primed for a breakout play. Focus exclusively on **RELIANCE** and **BAJFINANCE** if they maintain their momentum and volume levels.
 
 ---
 
 # 📈 Intraday Report — 2027-01-01
 
-> Auto-generated at **21:55 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
+> Auto-generated at **22:37 IST** | Strategy: Opening Price Breakout | Capital: ₹5,000 | Square-Off Time: 15:10 IST
 
 ---
 
